@@ -66,6 +66,13 @@ python -I -S -B -m unittest discover -s tests -p test_package_observer.py -v
 
 These two suites passed from a clean extraction, along with scope registration, source inventory, and plan creation for the custody example.
 
+## Credits
+
+Built with ChatGPT, directed by zerovexz, over many sessions. Packaged for
+GitHub by ChatGPT. Before this publish, Claude checked the package for
+secrets, ran the commands this README names, and removed one line that only
+worked on the original author's own machine.
+
 ## Licensing
 
 The project has no repository-wide license. Included third-party source retains its file-level terms and [license notices](docs/THIRD_PARTY_NOTICES.md).

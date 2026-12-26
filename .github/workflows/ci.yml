@@ -1,0 +1,18 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  self-contained-checks:
+    name: smoke check and self-contained tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - run: python -I -S -B src/foundation.py smoke
+      - run: python -I -S -B -m unittest discover -s tests -p test_foundation.py -v
+      - run: python -I -S -B -m unittest discover -s tests -p test_package_observer.py -v
