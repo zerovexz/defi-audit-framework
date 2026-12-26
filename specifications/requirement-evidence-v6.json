@@ -1,0 +1,23 @@
+{
+  "schema": 6,
+  "anchors": [
+    {
+      "requirement": "weighted-trade-output-bound",
+      "property": "G19-EXACT-OUTPUT",
+      "job": "4ee36d67f9044acaa139de384596858a",
+      "sha256": "0beabec5d67c215b85b837d76edb77fc5586bd260b5c486680e32f53a1dd0621",
+      "tool": "implementation_observation",
+      "checks": 1,
+      "support": "implementation"
+    },
+    {
+      "requirement": "weighted-lp-fee-conservation",
+      "property": "G19-CUMULATIVE-FEE",
+      "job": "4ee36d67f9044acaa139de384596858a",
+      "sha256": "0beabec5d67c215b85b837d76edb77fc5586bd260b5c486680e32f53a1dd0621",
+      "tool": "implementation_observation",
+      "checks": 1,
+      "support": "implementation"
+    }
+  ]
+}

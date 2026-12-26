@@ -1,0 +1,327 @@
+{
+  "cases": [
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "normal",
+      "mode": "normal"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "missing-signer",
+      "mode": "missing-signer"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "wrong-authority",
+      "mode": "wrong-authority"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "readonly",
+      "mode": "readonly"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "destination-readonly",
+      "mode": "destination-readonly"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "alias",
+      "mode": "alias"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "missing-account",
+      "mode": "missing-account"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "extra-account",
+      "mode": "extra-account"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "wrong-owner",
+      "mode": "wrong-owner"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "destination-owner",
+      "mode": "destination-owner"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "wrong-type",
+      "mode": "wrong-type"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "destination-type",
+      "mode": "destination-type"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "short-data",
+      "mode": "short-data"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "destination-short",
+      "mode": "destination-short"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "long-data",
+      "mode": "long-data"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "executable",
+      "mode": "executable"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "destination-executable",
+      "mode": "destination-executable"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "bad-framing",
+      "mode": "bad-framing"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "short-framing",
+      "mode": "short-framing"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "wrong-version",
+      "mode": "wrong-version"
+    },
+    {
+      "amounts": [
+        17
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "different-destination-authority",
+      "mode": "different-destination-authority"
+    },
+    {
+      "amounts": [
+        0
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "zero",
+      "mode": "normal"
+    },
+    {
+      "amounts": [
+        101
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "insufficient",
+      "mode": "normal"
+    },
+    {
+      "amounts": [
+        1
+      ],
+      "balances": [
+        100,
+        18446744073709551615
+      ],
+      "id": "overflow",
+      "mode": "normal"
+    },
+    {
+      "amounts": [
+        17,
+        9
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "multi-success",
+      "mode": "normal"
+    },
+    {
+      "amounts": [
+        17,
+        100
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "rollback-second",
+      "mode": "normal"
+    },
+    {
+      "amounts": [
+        17,
+        4
+      ],
+      "balances": [
+        100,
+        18446744073709551596
+      ],
+      "id": "rollback-overflow",
+      "mode": "normal"
+    },
+    {
+      "amounts": [
+        100
+      ],
+      "balances": [
+        100,
+        20
+      ],
+      "id": "drain-source",
+      "mode": "normal"
+    },
+    {
+      "amounts": [
+        18446744073709551615
+      ],
+      "balances": [
+        18446744073709551615,
+        0
+      ],
+      "id": "u64-boundary",
+      "mode": "normal"
+    }
+  ],
+  "schema": 1
+}

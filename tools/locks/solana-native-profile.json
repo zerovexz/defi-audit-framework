@@ -1,0 +1,6 @@
+{
+  "fixtures/solana-native/Cargo.lock": "99dbb057fb911fd3f99190f28ec419619e2d707380c1ac8acd8c368407f49a41",
+  "fixtures/solana-native/Cargo.toml": "9caa4c46639b2181e20f8b8a02a2d730df5a62ec7aea342e2b8e8f16702c098c",
+  "fixtures/solana-native/harness.rs": "85c02043dfed9444f8767420d03b2a8755e8d967649a166b4a978c5dcc0cd09a",
+  "tools/locks/solana-native-linux.json": "2053b07b0329c989916c1ba9a97353c50936516feadbc806b4cc3f7f1d7d081d"
+}

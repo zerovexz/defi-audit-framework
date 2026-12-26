@@ -1,0 +1,36 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "balance"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "A compiling package is required for this assertion.",
+      "id": "initial-balance",
+      "limit": "Initial local balance only.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    }
+  ],
+  "description": "Compiler failure control with one deliberately unobservable balance.",
+  "measurements": {
+    "balance": {
+      "origin": "independent_reference",
+      "property": "CONTROL-01",
+      "unit": "cash-unit"
+    }
+  },
+  "provenance": "Project-owned prototype tool-error fixture with an expected initial balance of zero.",
+  "recording_order": [
+    "balance"
+  ],
+  "route": "solidity",
+  "schema": 1
+}

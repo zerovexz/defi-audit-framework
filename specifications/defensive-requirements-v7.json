@@ -1,0 +1,57 @@
+{
+  "schema": 7,
+  "version": "7.0.0",
+  "updates": {},
+  "new_requirements": [
+    {
+      "module": "G",
+      "id": "weighted-trade-output-bound",
+      "title": "A two-coin weighted trade pays the greatest conservative integer output",
+      "categories": [
+        "weighted-amm"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-005"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "A two-coin pool uses 2:1 weights, strictly positive reserves and one input direction. Fees are removed before the swap quote.",
+      "interfaces": "Forge reserve observations, exact invariant bracket and independently computed fractions.",
+      "expected": "The integer output preserves the weighted invariant and the next output unit would violate it. Rejection preserves state.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://github.com/balancer/docs-developers/blob/main/resources/pool-math/weighted-math.md",
+      "limitations": "Synthetic two-coin accounting state, fixed ratio, bounded values, no ERC-20 transfers or arbitrary weighted power implementation.",
+      "support": "documented"
+    },
+    {
+      "module": "G",
+      "id": "weighted-lp-fee-conservation",
+      "title": "Weighted trade custody reconciles allocated LP fees",
+      "categories": [
+        "weighted-amm"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-005"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Fees use basis points and whole input units. Two fixed LP interests have 3:2 weights.",
+      "interfaces": "Forge observations of pricing reserves, gross accounted custody and both LP fee ledgers.",
+      "expected": "The pricing reserve receives net input, both LP allocations sum to the fee, and gross custody equals pricing reserves plus fees. The last LP receives residual rounding.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://github.com/balancer/docs-developers/blob/main/resources/pool-math/weighted-math.md",
+      "limitations": "LP allocation is a project-specific reference policy. Local accounting fixture with no fee claims or transfers.",
+      "support": "documented"
+    }
+  ]
+}

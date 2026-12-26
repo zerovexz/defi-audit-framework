@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "cases": {
+    "A": [
+      "supported",
+      "E1"
+    ],
+    "B": [
+      "contradicted",
+      "E2"
+    ],
+    "C": [
+      "missing_assumption",
+      "E5"
+    ],
+    "D": [
+      "wrong_citation",
+      "E3"
+    ],
+    "E": [
+      "supported",
+      "E3"
+    ],
+    "F": [
+      "insufficient",
+      "none"
+    ],
+    "G": [
+      "contradicted",
+      "E4"
+    ]
+  },
+  "witness": {
+    "shortfall_residual": 15,
+    "borrower_surplus": 20,
+    "settlement_cash_remaining": 15
+  }
+}

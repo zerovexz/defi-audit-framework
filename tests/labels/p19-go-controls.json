@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "project": "p19-go-ledger",
+  "manifest_sha256": "4ccd751528c399521a06c62e00dee06f5d826f6ae335f7357ddf88d0f7ae2332",
+  "expected": {
+    "clean/ledger.go": [],
+    "seeded/ledger.go": [
+      {
+        "rule": "SA4006",
+        "line": 4,
+        "column": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "Foundry",
+  "source_root": "src",
+  "sources": {
+    "src/pool/WeightedPool.sol": "8fc7448a03c44f5efe2db9ad11356d4308f29007f04aa7ef42e09cfa8ffc8a85",
+    "src/math/WeightedQuote.sol": "c7933fe176eae99947ee6d5d51e6ee5c672d16e76116a17f38b87b86a7cc59bc"
+  },
+  "tests": {
+    "verification/Observe.t.sol": "11a95c002903711996a541a02e1d516769532f9b0fe00a49756876b550d8dcb7"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "a9fc50aaaf3058deb690d91b0f9e407555da3a0aac0183ba91342314738318b6",
+    "specification.json": "935c1e07dd2d9c46f9c6d879bd9da5aaa46c165fb13490cbd11c2b647fc86dfb"
+  },
+  "category": "weighted-amm",
+  "specification": "specification.json",
+  "scan": null
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 4,
+  "checks": [
+    {
+      "property": "H16-PRIMARY-VALUATION",
+      "symbol": "value",
+      "requirement": "oracle-unit-consistency",
+      "assumptions": "The primary quote values 51 at 12.345, rounded down.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "H16-PRIMARY-AT-MAX-AGE",
+      "symbol": "value",
+      "requirement": "oracle-unit-consistency",
+      "assumptions": "A primary quote aged ten ticks remains eligible.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "H16-FALLBACK-VALUATION",
+      "symbol": "value",
+      "requirement": "oracle-unit-consistency",
+      "assumptions": "A different decimal representation produces the same floored quote.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "H16-FALLBACK-STALE-PRIMARY",
+      "symbol": "value",
+      "requirement": "oracle-unit-consistency",
+      "assumptions": "The primary quote is ineligible after ten ticks.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "H16-WRONG-DENOMINATION",
+      "symbol": "value",
+      "requirement": "oracle-unit-consistency",
+      "assumptions": "A primary quote in a different denomination is ineligible.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "H16-WRONG-BASE",
+      "symbol": "value",
+      "requirement": "oracle-unit-consistency",
+      "assumptions": "A primary quote for a different base asset is ineligible.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "H16-UNSUPPORTED-SCALE",
+      "symbol": "value",
+      "requirement": "oracle-unit-consistency",
+      "assumptions": "The declared scale ceiling is twelve decimals.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "H16-FUTURE-TICK",
+      "symbol": "value",
+      "requirement": "oracle-unit-consistency",
+      "assumptions": "A future observation is ineligible.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "H16-FALLBACK-OUTAGE-VALUATION",
+      "symbol": "value",
+      "requirement": "oracle-unit-consistency",
+      "assumptions": "An available backup returns the same expected value when the primary is unreachable.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "H16-FALLBACK-OUTAGE",
+      "symbol": "value",
+      "requirement": "oracle-unit-consistency",
+      "assumptions": "A reverting primary is handled by the eligible backup.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "H16-NO-ADMISSIBLE-QUOTE",
+      "symbol": "value",
+      "requirement": "oracle-unit-consistency",
+      "assumptions": "When neither source qualifies, the function rejects with the policy-specific error.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Scope is limited to declared project-owned local inputs and policies. See the approved README for assumptions and limits."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/VaultPair.sol": "0dc69f39f050bd002de662db55a20afe8abfdb0b37c216f1187aa22e9c8451cb",
+    "contracts/oz/interfaces/IERC1363.sol": "9c3a75a925a6dac9e88b03cddc58d42fe3131b0aaaad84408521f3f7af2f991b",
+    "contracts/oz/interfaces/IERC165.sol": "dfb3f56fa928a7c6cae41a7ce2c86b9210fa18d33fa26389099d66a0fa790368",
+    "contracts/oz/interfaces/IERC20.sol": "0158e2d3e0e28bedd99eec13dcf1a8aa3a70a5b7e4bb2ad709609c95fcc740d1",
+    "contracts/oz/interfaces/IERC4626.sol": "4e2150a099080629a8e9e30d346e79d92b6eedf8d6dfae3fdf1295fda0e146ec",
+    "contracts/oz/interfaces/draft-IERC6093.sol": "df936240c9a5d342582cbda70dd773b1c1d0e0dda3042b1c17b902ef0c36827b",
+    "contracts/oz/token/ERC20/ERC20.sol": "9f906af4cba6e7e091dc12d45e6687e1239cf82d17678198424250fd64ab96bd",
+    "contracts/oz/token/ERC20/IERC20.sol": "01b6f5c4fa45fd38822b286ecef6daf983d27306dd6362496fa71b3e4600b72c",
+    "contracts/oz/token/ERC20/extensions/ERC4626.sol": "1411daee7cd45ad8b9eaccde2071ccfdf277b78f07e2591aca91c92c62d66c13",
+    "contracts/oz/token/ERC20/extensions/IERC20Metadata.sol": "0b7132f17d14d1d84b41b0bb429be62dafdff00fd3470f68724d8018eb07f57a",
+    "contracts/oz/token/ERC20/utils/SafeERC20.sol": "ac1fd9fa99b194a8db8dfa9ae8e3ff44feaa8f16668241fd2b66ae8b47d7c082",
+    "contracts/oz/utils/Context.sol": "847fda5460fee70f56f4200f59b82ae622bb03c79c77e67af010e31b7e2cc5b6",
+    "contracts/oz/utils/Panic.sol": "270fc8401c1a13fae6a7a4a2dd6e381b95d658896701e51f0d3e2688acab3dec",
+    "contracts/oz/utils/introspection/IERC165.sol": "9055c2994b37dea1a41b7b7926dcb510f05dbe2540b0aafc5fbee9558fffd0ca",
+    "contracts/oz/utils/math/Math.sol": "92fee281fd46a1b058b190cf21d6b1a528f0433a907850ae1c9bcf36c5c0cd98",
+    "contracts/oz/utils/math/SafeCast.sol": "9769274bf53f26a7c7896c526ea1980dc9bea5bf5c2a5fd04870008c4afc1de9",
+    "contracts/solmate/tokens/ERC4626.sol": "f7febaa5999e4b4255e5c4fb3f898428fe74a7b153110064f44d973e85479276",
+    "contracts/solmate/tokens/ERC20.sol": "a3a7e839f42762ef24623581542a916e838f3c7c0bef647963d1fdad0f9d208a",
+    "contracts/solmate/utils/FixedPointMathLib.sol": "edfd7fa8ec4087d252f637df16669599d5c0ac803ab465730f8cc3a5e8a8d55a",
+    "contracts/solmate/utils/SafeTransferLib.sol": "aeda1e7c2966b2c435afffaa76001ec3e7bc3abf6c585ebe24ccf2930aa452d2"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "cdc8ff7526696180e31216e029606860dbe29771fc5da5ce596613307c47c5e4"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "0a0477d23fbd964f47b2b0cabc5d4a40375d5512d20410084ff0886d8b1c1188",
+    "specification.json": "00e7fd9c3abfe34b6e3aec640ac3ae1ae78ae07cef9fdd6b4d39cf0a1b6e5357",
+    "OZ-LICENSE": "13cd784a6c31361f0e0c6aa3b410a1cb9a079868b7314c13e3eb8a75351746b9",
+    "SOLMATE-LICENSE": "2342e3df1d1c72d9ee74f5ad3161a769f623e206c4d7ef7192f86ad119b8fe4b",
+    "SOLMATE-AGPL-3.0.txt": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+  },
+  "category": "vault-accounting",
+  "specification": "specification.json",
+  "scan": null
+}

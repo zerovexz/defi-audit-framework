@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "property": "R10-PRINCIPAL",
+      "operator": "sum",
+      "origin": "independent_reference",
+      "symbol": "stake",
+      "assumptions": "Initial aggregate principal must equal two equal deposits."
+    },
+    {
+      "property": "R10-DURATION-ROLE",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "setRewardsDuration",
+      "assumptions": "An actor other than the owner cannot set the duration."
+    },
+    {
+      "property": "R10-FIRST-RATE",
+      "operator": "floor_mul_div",
+      "origin": "benchmark_specification",
+      "symbol": "notifyRewardAmount",
+      "assumptions": "First period emits funded rewards over the owner-set duration."
+    },
+    {
+      "property": "R10-FIRST-MID",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference",
+      "symbol": "earned",
+      "assumptions": "At the midpoint, two equal parties share constant emissions equally."
+    },
+    {
+      "property": "R10-FIRST-END",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference",
+      "symbol": "earned",
+      "assumptions": "At the exact boundary the full elapsed duration contributes to pro rata rewards."
+    },
+    {
+      "property": "R10-CLOCK-CAP",
+      "operator": "sum",
+      "origin": "benchmark_specification",
+      "symbol": "lastTimeRewardApplicable",
+      "assumptions": "The first epoch is capped at its start plus duration."
+    },
+    {
+      "property": "R10-FIRST-CLAIMS",
+      "operator": "sum",
+      "origin": "independent_reference",
+      "symbol": "getReward",
+      "assumptions": "Two equal claimants together receive the first period funding."
+    },
+    {
+      "property": "R10-SECOND-MID",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference",
+      "symbol": "earned",
+      "assumptions": "With no remaining first-period balance, second-period accrual uses its own rate."
+    },
+    {
+      "property": "R10-TOTAL-CLAIMS",
+      "operator": "sum",
+      "origin": "independent_reference",
+      "symbol": "getReward",
+      "assumptions": "Claims from two fully funded periods conserve funded rewards."
+    },
+    {
+      "property": "R10-CASH-RECONCILE",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "symbol": "getReward",
+      "assumptions": "Exactly divisible funding is depleted after both participants claim."
+    },
+    {
+      "property": "R10-FUNDING-GATE",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "notifyRewardAmount",
+      "assumptions": "With no reward balance the owner cannot schedule a positive distribution."
+    },
+    {
+      "property": "R10-TOKEN-BOUNDARY",
+      "operator": "sum",
+      "origin": "independent_reference",
+      "symbol": "stake",
+      "assumptions": "Rewards and claims do not change custody of the two ordinary principal deposits."
+    },
+    {
+      "property": "R10-RECORDER-CONTROL",
+      "operator": "sum",
+      "origin": "calibration_control",
+      "symbol": "stake",
+      "assumptions": "Independent principal reconciliation checks one locally varied observation."
+    }
+  ],
+  "limitations": [
+    "Two isolated reward epochs, two equal participants and ordinary distinct mock tokens.",
+    "No rebasing, fee-on-transfer behavior, real assets, incentive modeling or protocol-wide security claims."
+  ]
+}

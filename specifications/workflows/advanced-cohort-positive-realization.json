@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/advanced-cohort-positive-realization.json",
+    "sha256": "c8f804c43f9e7b174d3130a1e25a95f51868b61c8cd269c8d11ed323c8d42e3d"
+  },
+  "description": "Approved educational signed portfolio accounting observation.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "fa822ca0f89728a980a72111351436d987473874d3084a02a4847bb0a96443af",
+      "mode": "execute",
+      "source": "assessments/advanced-cohort-positive-realization"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Real collateral, authorization, oracle truth, liquidation liquidity and production deployment."
+  ]
+}

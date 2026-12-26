@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/interfaces/IERC1363.sol": "9c3a75a925a6dac9e88b03cddc58d42fe3131b0aaaad84408521f3f7af2f991b",
+    "contracts/interfaces/IERC165.sol": "dfb3f56fa928a7c6cae41a7ce2c86b9210fa18d33fa26389099d66a0fa790368",
+    "contracts/interfaces/IERC20.sol": "0158e2d3e0e28bedd99eec13dcf1a8aa3a70a5b7e4bb2ad709609c95fcc740d1",
+    "contracts/ReceiptVault.sol": "3b3f4751742c36005804db961c81dfef41dee0b7681467993ff75628783f19f3",
+    "contracts/token/ERC20/IERC20.sol": "01b6f5c4fa45fd38822b286ecef6daf983d27306dd6362496fa71b3e4600b72c",
+    "contracts/token/ERC20/utils/SafeERC20.sol": "ac1fd9fa99b194a8db8dfa9ae8e3ff44feaa8f16668241fd2b66ae8b47d7c082",
+    "contracts/utils/introspection/IERC165.sol": "9055c2994b37dea1a41b7b7926dcb510f05dbe2540b0aafc5fbee9558fffd0ca",
+    "contracts/utils/ReentrancyGuard.sol": "32fbb1c908ec1b4de85cc1bb10091aebd5816ffe80dfdd5ca5e084fbea67a462"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "7135dd41f131d36760bd3577f694853bb4b499068d163cef154765cecf4aad80"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "46b48c8cc44690d9afad56f428e8722fdf8e6a8459825b7a97aee7bed77cb1a5",
+    "specification.json": "194b6941fbe0665370373e18832ed5950515aff694a5b96e438d566fd311fb8f",
+    "LICENSE": "13cd784a6c31361f0e0c6aa3b410a1cb9a079868b7314c13e3eb8a75351746b9"
+  },
+  "category": "token-integration",
+  "specification": "specification.json",
+  "scan": null
+}

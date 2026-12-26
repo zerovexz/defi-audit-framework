@@ -1,0 +1,10 @@
+[profile.default]
+src = "src"
+test = "test"
+evm_version = "cancun"
+optimizer = false
+ffi = false
+fs_permissions = []
+offline = true
+auto_detect_solc = false
+libs = []

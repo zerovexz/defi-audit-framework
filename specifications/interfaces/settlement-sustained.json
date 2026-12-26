@@ -1,0 +1,1548 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "initial-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 27
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "initial-liability",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-outage-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "first-outage-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-outage-head"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "first-outage-head",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-failed-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "first-failed-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-failed-head"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "first-failed-head",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-failed-state"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "first-failed-state",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-failed-receipt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "first-failed-receipt",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-failed-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 27
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "first-failed-liability",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "peer-b-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "peer-b-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "peer-b-receipt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 9
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "peer-b-receipt",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "peer-b-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 23
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "peer-b-liability",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-outage-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "second-outage-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-outage-head"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 2
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "second-outage-head",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-outage-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 23
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "second-outage-liability",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "peer-c-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "peer-c-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "peer-c-receipt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 6
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "peer-c-receipt",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-failed-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "second-failed-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-failed-head"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 4
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "second-failed-head",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "late-peer-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "late-peer-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "late-peer-receipt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "late-peer-receipt",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "third-failed-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "third-failed-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "third-failed-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 12
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "third-failed-liability",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "nonowner-cancel-accepted"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "nonowner-cancel-accepted",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "paid-cancel-accepted"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "paid-cancel-accepted",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "cancelled-state"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 2
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "cancelled-state",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "cancelled-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "cancelled-liability",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "cancelled-credit"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 40
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "cancelled-credit",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "cancelled-scan-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "cancelled-scan-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "new-failed-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "new-failed-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "new-failed-state"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "new-failed-state",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "new-failed-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 7
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "new-failed-liability",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "recovered-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-receipt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 7
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "recovered-receipt",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 73
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "recovered-cash",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "recovered-liability",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-completed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 4
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "recovered-completed",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "repeat-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "repeat-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-deliver-accepted"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "direct-deliver-accepted",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "nonadmin-fund-accepted"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "nonadmin-fund-accepted",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "nonadmin-ready-accepted"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "nonadmin-ready-accepted",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-cash-plus-receipts"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 100
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "final-cash-plus-receipts",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-credit-plus-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 73
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "final-credit-plus-liability",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "zero-limit-accepted"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "zero-limit-accepted",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "large-limit-accepted"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "large-limit-accepted",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "invalid-limit-head"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "invalid-limit-head",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "invalid-limit-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 18
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "invalid-limit-cash",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "all-failing-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "all-failing-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "all-failing-head"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 16
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "all-failing-head",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "all-failing-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 18
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "all-failing-liability",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "all-failing-receipt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "all-failing-receipt",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "seventeenth-failed-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "seventeenth-failed-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "seventeenth-failed-head"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 17
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "seventeenth-failed-head",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "bounded-peer-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "bounded-peer-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "bounded-peer-receipt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 1
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "bounded-peer-receipt",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "bounded-peer-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 17
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "bounded-peer-liability",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-batch-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 16
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "recovered-batch-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-batch-head"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 34
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "recovered-batch-head",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-batch-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 1
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "recovered-batch-liability",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "last-batch-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "last-batch-paid",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "last-batch-head"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 35
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "last-batch-head",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "last-batch-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "last-batch-cash",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "last-batch-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "last-batch-liability",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "last-batch-completed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 18
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "last-batch-completed",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "last-batch-conservation"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 18
+        }
+      },
+      "assumptions": "Finite original-source queues, supplied readiness/receiver recovery and enough gas for each committed bounded scan.",
+      "id": "last-batch-conservation",
+      "limit": "Local internal units; callbacks return or revert promptly. No general gas, storage or unconditional liveness guarantee.",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    }
+  ],
+  "description": "Original source sustained FIFO rotation, peer progress, two outages and bounded recovery.",
+  "measurements": {
+    "all-failing-head": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-48",
+      "unit": "status"
+    },
+    "all-failing-liability": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-49",
+      "unit": "settlement-unit"
+    },
+    "all-failing-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-47",
+      "unit": "status"
+    },
+    "all-failing-receipt": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-50",
+      "unit": "settlement-unit"
+    },
+    "bounded-peer-liability": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-55",
+      "unit": "settlement-unit"
+    },
+    "bounded-peer-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-53",
+      "unit": "status"
+    },
+    "bounded-peer-receipt": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-54",
+      "unit": "settlement-unit"
+    },
+    "cancelled-credit": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-27",
+      "unit": "settlement-unit"
+    },
+    "cancelled-liability": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-26",
+      "unit": "settlement-unit"
+    },
+    "cancelled-scan-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-28",
+      "unit": "status"
+    },
+    "cancelled-state": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-25",
+      "unit": "status"
+    },
+    "direct-deliver-accepted": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-38",
+      "unit": "status"
+    },
+    "final-cash-plus-receipts": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-41",
+      "unit": "settlement-unit"
+    },
+    "final-credit-plus-liability": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-42",
+      "unit": "settlement-unit"
+    },
+    "first-failed-head": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-05",
+      "unit": "status"
+    },
+    "first-failed-liability": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-08",
+      "unit": "settlement-unit"
+    },
+    "first-failed-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-04",
+      "unit": "status"
+    },
+    "first-failed-receipt": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-07",
+      "unit": "settlement-unit"
+    },
+    "first-failed-state": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-06",
+      "unit": "status"
+    },
+    "first-outage-head": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-03",
+      "unit": "status"
+    },
+    "first-outage-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-02",
+      "unit": "status"
+    },
+    "initial-liability": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-01",
+      "unit": "settlement-unit"
+    },
+    "invalid-limit-cash": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-46",
+      "unit": "settlement-unit"
+    },
+    "invalid-limit-head": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-45",
+      "unit": "status"
+    },
+    "large-limit-accepted": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-44",
+      "unit": "status"
+    },
+    "last-batch-cash": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-61",
+      "unit": "settlement-unit"
+    },
+    "last-batch-completed": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-63",
+      "unit": "status"
+    },
+    "last-batch-conservation": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-64",
+      "unit": "settlement-unit"
+    },
+    "last-batch-head": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-60",
+      "unit": "status"
+    },
+    "last-batch-liability": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-62",
+      "unit": "settlement-unit"
+    },
+    "last-batch-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-59",
+      "unit": "status"
+    },
+    "late-peer-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-19",
+      "unit": "status"
+    },
+    "late-peer-receipt": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-20",
+      "unit": "settlement-unit"
+    },
+    "new-failed-liability": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-31",
+      "unit": "settlement-unit"
+    },
+    "new-failed-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-29",
+      "unit": "status"
+    },
+    "new-failed-state": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-30",
+      "unit": "status"
+    },
+    "nonadmin-fund-accepted": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-39",
+      "unit": "status"
+    },
+    "nonadmin-ready-accepted": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-40",
+      "unit": "status"
+    },
+    "nonowner-cancel-accepted": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-23",
+      "unit": "status"
+    },
+    "paid-cancel-accepted": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-24",
+      "unit": "status"
+    },
+    "peer-b-liability": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-11",
+      "unit": "settlement-unit"
+    },
+    "peer-b-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-09",
+      "unit": "status"
+    },
+    "peer-b-receipt": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-10",
+      "unit": "settlement-unit"
+    },
+    "peer-c-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-15",
+      "unit": "status"
+    },
+    "peer-c-receipt": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-16",
+      "unit": "settlement-unit"
+    },
+    "recovered-batch-head": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-57",
+      "unit": "status"
+    },
+    "recovered-batch-liability": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-58",
+      "unit": "settlement-unit"
+    },
+    "recovered-batch-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-56",
+      "unit": "status"
+    },
+    "recovered-cash": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-34",
+      "unit": "settlement-unit"
+    },
+    "recovered-completed": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-36",
+      "unit": "status"
+    },
+    "recovered-liability": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-35",
+      "unit": "settlement-unit"
+    },
+    "recovered-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-32",
+      "unit": "status"
+    },
+    "recovered-receipt": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-33",
+      "unit": "settlement-unit"
+    },
+    "repeat-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-37",
+      "unit": "status"
+    },
+    "second-failed-head": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-18",
+      "unit": "status"
+    },
+    "second-failed-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-17",
+      "unit": "status"
+    },
+    "second-outage-head": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-13",
+      "unit": "status"
+    },
+    "second-outage-liability": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-14",
+      "unit": "settlement-unit"
+    },
+    "second-outage-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-12",
+      "unit": "status"
+    },
+    "seventeenth-failed-head": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-52",
+      "unit": "status"
+    },
+    "seventeenth-failed-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-51",
+      "unit": "status"
+    },
+    "third-failed-liability": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-22",
+      "unit": "settlement-unit"
+    },
+    "third-failed-paid": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-21",
+      "unit": "status"
+    },
+    "zero-limit-accepted": {
+      "origin": "independent_reference",
+      "property": "SUSTAINED-43",
+      "unit": "status"
+    }
+  },
+  "provenance": "Separate Python deque/unit reference, frozen before execution; tests/labels/settlement_sustained_reference.py sha256 941317b5afcef9abceed8219185739c4153a93a9f9b7824150500acc4e17a203",
+  "recording_order": [
+    "initial-liability",
+    "first-outage-paid",
+    "first-outage-head",
+    "first-failed-paid",
+    "first-failed-head",
+    "first-failed-state",
+    "first-failed-receipt",
+    "first-failed-liability",
+    "peer-b-paid",
+    "peer-b-receipt",
+    "peer-b-liability",
+    "second-outage-paid",
+    "second-outage-head",
+    "second-outage-liability",
+    "peer-c-paid",
+    "peer-c-receipt",
+    "second-failed-paid",
+    "second-failed-head",
+    "late-peer-paid",
+    "late-peer-receipt",
+    "third-failed-paid",
+    "third-failed-liability",
+    "nonowner-cancel-accepted",
+    "paid-cancel-accepted",
+    "cancelled-state",
+    "cancelled-liability",
+    "cancelled-credit",
+    "cancelled-scan-paid",
+    "new-failed-paid",
+    "new-failed-state",
+    "new-failed-liability",
+    "recovered-paid",
+    "recovered-receipt",
+    "recovered-cash",
+    "recovered-liability",
+    "recovered-completed",
+    "repeat-paid",
+    "direct-deliver-accepted",
+    "nonadmin-fund-accepted",
+    "nonadmin-ready-accepted",
+    "final-cash-plus-receipts",
+    "final-credit-plus-liability",
+    "zero-limit-accepted",
+    "large-limit-accepted",
+    "invalid-limit-head",
+    "invalid-limit-cash",
+    "all-failing-paid",
+    "all-failing-head",
+    "all-failing-liability",
+    "all-failing-receipt",
+    "seventeenth-failed-paid",
+    "seventeenth-failed-head",
+    "bounded-peer-paid",
+    "bounded-peer-receipt",
+    "bounded-peer-liability",
+    "recovered-batch-paid",
+    "recovered-batch-head",
+    "recovered-batch-liability",
+    "last-batch-paid",
+    "last-batch-head",
+    "last-batch-cash",
+    "last-batch-liability",
+    "last-batch-completed",
+    "last-batch-conservation"
+  ],
+  "route": "solidity",
+  "schema": 1
+}

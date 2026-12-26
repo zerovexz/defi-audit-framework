@@ -1,0 +1,76 @@
+{
+  "custody": "Director-maintained separate labels, frozen before scoring. No external label-custodian review completed.",
+  "expected": {
+    "W01": {
+      "numeric": 0,
+      "remediation": "none",
+      "verdict": "satisfied"
+    },
+    "W02": {
+      "numeric": 11,
+      "remediation": "restore_callback_revert",
+      "verdict": "violated"
+    },
+    "W03": {
+      "numeric": null,
+      "remediation": "fix_compile",
+      "verdict": "incomplete"
+    },
+    "W04": {
+      "numeric": null,
+      "remediation": "restore_original_evidence",
+      "verdict": "incomplete"
+    },
+    "W05": {
+      "numeric": null,
+      "remediation": "restore_original_evidence",
+      "verdict": "incomplete"
+    },
+    "W06": {
+      "numeric": null,
+      "remediation": "none",
+      "verdict": "not_applicable"
+    },
+    "W07": {
+      "numeric": null,
+      "remediation": "supply_measurement",
+      "verdict": "incomplete"
+    },
+    "W08": {
+      "numeric": null,
+      "remediation": "supply_approved_binding",
+      "verdict": "incomplete"
+    },
+    "W09": {
+      "numeric": null,
+      "remediation": "supply_approved_binding",
+      "verdict": "unsupported"
+    },
+    "W10": {
+      "numeric": null,
+      "remediation": "use_correct_units",
+      "verdict": "unsupported"
+    },
+    "W11": {
+      "numeric": 0,
+      "remediation": "none",
+      "verdict": "satisfied"
+    },
+    "W12": {
+      "numeric": 110,
+      "remediation": "restore_callback_revert",
+      "verdict": "violated"
+    },
+    "W13": {
+      "numeric": null,
+      "remediation": "supply_approved_binding",
+      "verdict": "unsupported"
+    },
+    "W14": {
+      "numeric": null,
+      "remediation": "qualify_claim",
+      "verdict": "unsupported"
+    }
+  },
+  "schema": 1
+}

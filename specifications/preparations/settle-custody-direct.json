@@ -1,0 +1,33 @@
+{
+  "alias": "package",
+  "description": "Approved local educational reserve settlement.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/Settlement.sol"
+    ],
+    "tests": [
+      "contracts/Recorder.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/reserve-settlement.json",
+    "sha256": "2723b2f0cfcc3ed0d9e934366de97021069f9dec4850a8367944f843d485d01b"
+  },
+  "name": "settle-custody-direct",
+  "profile": "recorded-relations",
+  "project": "settle-custody-direct",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/settle-custody-direct",
+  "source_root": "contracts",
+  "unassessed": [
+    "Market accuracy, external token behavior and real custody are unassessed."
+  ]
+}

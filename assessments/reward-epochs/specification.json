@@ -1,0 +1,415 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "property": "EPOCH-01",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "first-cash under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-02",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "first-liability under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-03",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "first-accrued_a under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-04",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "first-accrued_b under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-05",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "first-paid_a under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-06",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "first-paid_b under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-07",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "first-epoch under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-08",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "reweight-cash under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-09",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "reweight-liability under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-10",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "reweight-accrued_a under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-11",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "reweight-accrued_b under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-12",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "reweight-paid_a under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-13",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "reweight-paid_b under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-14",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "reweight-epoch under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-15",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "second-cash under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-16",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "second-liability under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-17",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "second-accrued_a under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-18",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "second-accrued_b under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-19",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "second-paid_a under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-20",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "second-paid_b under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-21",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "second-epoch under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-22",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "overallocate-rejected under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-23",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "reject-liability under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-24",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "reject-epoch under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-25",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "unauthorized-rejected under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-26",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "weight-unchanged under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-27",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "claim-a-cash under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-28",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "claim-a-liability under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-29",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "claim-a-accrued_a under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-30",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "claim-a-accrued_b under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-31",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "claim-a-paid_a under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-32",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "claim-a-paid_b under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-33",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "claim-a-epoch under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-34",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "replay-rejected under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-35",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "replay-paid-a under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-36",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "third-cash under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-37",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "third-liability under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-38",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "third-accrued_a under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-39",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "third-accrued_b under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-40",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "third-paid_a under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-41",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "third-paid_b under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-42",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "third-epoch under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-43",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "claim-b-cash under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-44",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "claim-b-liability under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-45",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "claim-b-accrued_a under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-46",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "claim-b-accrued_b under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-47",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "claim-b-paid_a under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-48",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "claim-b-paid_b under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-49",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "claim-b-epoch under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-50",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "closed-cash under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-51",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "closed-liability under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-52",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "closed-accrued_a under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-53",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "closed-accrued_b under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-54",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "closed-paid_a under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-55",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "closed-paid_b under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-56",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "closed-epoch under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-57",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "opposed-a under fixed two-participant synthetic epoch sequence."
+    },
+    {
+      "property": "EPOCH-58",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "rewards",
+      "assumptions": "opposed-b under fixed two-participant synthetic epoch sequence."
+    }
+  ],
+  "limitations": [
+    "Internal funded units with two participants; no external token behavior.",
+    "Opposed contract is an actual source defect; no recorder alteration."
+  ]
+}

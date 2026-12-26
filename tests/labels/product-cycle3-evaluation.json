@@ -1,0 +1,96 @@
+{
+  "custody": "Separate local labels; new basket numeric expectations were frozen before execution. Case assembly is post-development acceptance, not external or blinded evaluation.",
+  "labels": {
+    "C301": {
+      "numeric": 5,
+      "stratum": "clean-implementation",
+      "verdict": "satisfied"
+    },
+    "C302": {
+      "numeric": 0,
+      "stratum": "implementation-defect",
+      "verdict": "violated"
+    },
+    "C303": {
+      "numeric": 69,
+      "stratum": "implementation-defect",
+      "verdict": "violated"
+    },
+    "C304": {
+      "numeric": 0,
+      "stratum": "clean-implementation",
+      "verdict": "satisfied"
+    },
+    "C305": {
+      "numeric": null,
+      "stratum": "compiler-rejection",
+      "verdict": "incomplete"
+    },
+    "C306": {
+      "numeric": 65,
+      "stratum": "clean-implementation",
+      "verdict": "satisfied"
+    },
+    "C307": {
+      "numeric": 0,
+      "stratum": "implementation-defect",
+      "verdict": "violated"
+    },
+    "C308": {
+      "numeric": 5,
+      "stratum": "specification-error",
+      "verdict": "violated"
+    },
+    "C309": {
+      "numeric": null,
+      "stratum": "altered-measurement",
+      "verdict": "incomplete"
+    },
+    "C310": {
+      "numeric": null,
+      "stratum": "specification-error",
+      "verdict": "unsupported"
+    },
+    "C311": {
+      "numeric": 18446744073709551614,
+      "stratum": "clean-implementation",
+      "verdict": "satisfied"
+    },
+    "C312": {
+      "numeric": null,
+      "stratum": "unsupported-claim",
+      "verdict": "unsupported"
+    },
+    "C313": {
+      "numeric": 5000,
+      "stratum": "clean-implementation",
+      "verdict": "satisfied"
+    },
+    "C314": {
+      "numeric": null,
+      "stratum": "unsupported-claim",
+      "verdict": "unsupported"
+    },
+    "C315": {
+      "numeric": 110,
+      "stratum": "implementation-defect",
+      "verdict": "violated"
+    },
+    "C316": {
+      "numeric": null,
+      "stratum": "not-applicable",
+      "verdict": "not_applicable"
+    },
+    "C317": {
+      "numeric": null,
+      "stratum": "unsupported-claim",
+      "verdict": "unsupported"
+    },
+    "C318": {
+      "numeric": 0,
+      "stratum": "specification-error",
+      "verdict": "violated"
+    }
+  },
+  "schema": 1
+}

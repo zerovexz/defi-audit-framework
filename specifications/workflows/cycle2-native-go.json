@@ -1,0 +1,19 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/cycle2-native-go.json",
+    "sha256": "54898ceb136b9d65b8f8a30a5a4ebb054ffb137b26dde0ad28e3edea983b121a"
+  },
+  "description": "Prepared educational cycle2-native-go execution.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "6bbd2a06d8ca42a171241ee724e50ad6e9ad911a1b8d5011873251e816e01e63",
+      "mode": "execute",
+      "profile": "three-account-u64",
+      "source": "assessments/cycle2-native"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "External specification review, production behavior and unobserved lifecycle paths remain incomplete."
+  ]
+}

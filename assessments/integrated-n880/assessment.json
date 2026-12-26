@@ -1,0 +1,19 @@
+{
+  "build": "solc",
+  "category": "raw-measurements",
+  "compiler": "0.8.30",
+  "documentation": {
+    "recording-schema.json": "7df0b91f894a3eefec793ac42bfa72242e54c9200bd511c604bdd859f480c759"
+  },
+  "review": "recorded_relations",
+  "scan": null,
+  "schema": 2,
+  "source_root": "contracts",
+  "sources": {
+    "contracts/Book.sol": "c24638194ae3bdd5039504b628cb612a7c9d70c5dd78d4c1ecf451023e9413c7"
+  },
+  "specification": "recording-schema.json",
+  "tests": {
+    "contracts/Recorder.sol": "b4eb9c6b734b8f58ddfbe4b6e548d317b444e1db9225b9a3b73a0313f0df2246"
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+  "contract": "Facility",
+  "entry": "contracts/Facility.sol",
+  "hints": [
+    "cash-receipt"
+  ],
+  "name": "fresh-custody",
+  "observations": [
+    {
+      "args": [
+        0
+      ],
+      "at": "opening",
+      "expected": 100,
+      "method": "balance(uint256)",
+      "name": "opening-pool",
+      "requirement": "temporary-liquidity-close",
+      "target": "ledger",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [
+        1
+      ],
+      "at": "opening",
+      "expected": 20,
+      "method": "balance(uint256)",
+      "name": "opening-borrower",
+      "requirement": "temporary-liquidity-close",
+      "target": "ledger",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "paid",
+      "expected": 1,
+      "method": null,
+      "name": "paid-commit",
+      "requirement": "temporary-liquidity-close",
+      "target": "main",
+      "unit": "status"
+    },
+    {
+      "args": [
+        0
+      ],
+      "at": "paid",
+      "expected": 101,
+      "method": "balance(uint256)",
+      "name": "paid-pool",
+      "requirement": "temporary-liquidity-close",
+      "target": "ledger",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [
+        1
+      ],
+      "at": "paid",
+      "expected": 19,
+      "method": "balance(uint256)",
+      "name": "paid-borrower",
+      "requirement": "temporary-liquidity-close",
+      "target": "ledger",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "paid",
+      "expected": 30,
+      "method": "sent()",
+      "name": "paid-sent",
+      "requirement": "temporary-liquidity-close",
+      "target": "ledger",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "paid",
+      "expected": 31,
+      "method": "returned()",
+      "name": "paid-returned",
+      "requirement": "temporary-liquidity-close",
+      "target": "ledger",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "paid",
+      "expected": 30,
+      "method": "receiptSent()",
+      "name": "paid-receipt-sent",
+      "requirement": "temporary-liquidity-close",
+      "target": "main",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "paid",
+      "expected": 31,
+      "method": "receiptReturned()",
+      "name": "paid-receipt-returned",
+      "requirement": "temporary-liquidity-close",
+      "target": "main",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "underpaid",
+      "expected": 0,
+      "method": null,
+      "name": "underpaid-commit",
+      "requirement": "temporary-liquidity-close",
+      "target": "main",
+      "unit": "status"
+    },
+    {
+      "args": [
+        0
+      ],
+      "at": "underpaid",
+      "expected": 101,
+      "method": "balance(uint256)",
+      "name": "underpaid-pool",
+      "requirement": "temporary-liquidity-close",
+      "target": "ledger",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [
+        1
+      ],
+      "at": "underpaid",
+      "expected": 19,
+      "method": "balance(uint256)",
+      "name": "underpaid-borrower",
+      "requirement": "temporary-liquidity-close",
+      "target": "ledger",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "underpaid",
+      "expected": 30,
+      "method": "sent()",
+      "name": "underpaid-sent",
+      "requirement": "temporary-liquidity-close",
+      "target": "ledger",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "underpaid",
+      "expected": 31,
+      "method": "returned()",
+      "name": "underpaid-returned",
+      "requirement": "temporary-liquidity-close",
+      "target": "ledger",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "underpaid",
+      "expected": 30,
+      "method": "receiptSent()",
+      "name": "underpaid-receipt-sent",
+      "requirement": "temporary-liquidity-close",
+      "target": "main",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "underpaid",
+      "expected": 31,
+      "method": "receiptReturned()",
+      "name": "underpaid-receipt-returned",
+      "requirement": "temporary-liquidity-close",
+      "target": "main",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "settled",
+      "expected": 1,
+      "method": null,
+      "name": "settled-commit",
+      "requirement": "temporary-liquidity-close",
+      "target": "main",
+      "unit": "status"
+    },
+    {
+      "args": [
+        0
+      ],
+      "at": "settled",
+      "expected": 103,
+      "method": "balance(uint256)",
+      "name": "settled-pool",
+      "requirement": "temporary-liquidity-close",
+      "target": "ledger",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [
+        1
+      ],
+      "at": "settled",
+      "expected": 17,
+      "method": "balance(uint256)",
+      "name": "settled-borrower",
+      "requirement": "temporary-liquidity-close",
+      "target": "ledger",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "settled",
+      "expected": 47,
+      "method": "sent()",
+      "name": "settled-sent",
+      "requirement": "temporary-liquidity-close",
+      "target": "ledger",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "settled",
+      "expected": 50,
+      "method": "returned()",
+      "name": "settled-returned",
+      "requirement": "temporary-liquidity-close",
+      "target": "ledger",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "settled",
+      "expected": 17,
+      "method": "receiptSent()",
+      "name": "settled-receipt-sent",
+      "requirement": "temporary-liquidity-close",
+      "target": "main",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "settled",
+      "expected": 19,
+      "method": "receiptReturned()",
+      "name": "settled-receipt-returned",
+      "requirement": "temporary-liquidity-close",
+      "target": "main",
+      "unit": "cash-unit"
+    }
+  ],
+  "policy": {
+    "path": "specifications/financial/fresh-source-transfer.md",
+    "sha256": "0d707b9d5220c9875bb9c0a5ca66c687d454ac9edeca92675abcfd9a6a4cbcea"
+  },
+  "relations": [
+    {
+      "facts": [
+        "paid-pool",
+        "underpaid-pool"
+      ],
+      "name": "pool-rollback",
+      "requirement": "temporary-liquidity-close",
+      "template": "rollback",
+      "total": null,
+      "unit": "cash-unit"
+    },
+    {
+      "facts": [
+        "paid-borrower",
+        "underpaid-borrower"
+      ],
+      "name": "borrower-rollback",
+      "requirement": "temporary-liquidity-close",
+      "template": "rollback",
+      "total": null,
+      "unit": "cash-unit"
+    },
+    {
+      "facts": [
+        "settled-returned",
+        "paid-returned",
+        "settled-receipt-returned"
+      ],
+      "name": "repayment-accounted",
+      "requirement": "temporary-liquidity-close",
+      "template": "partition",
+      "total": null,
+      "unit": "cash-unit"
+    },
+    {
+      "facts": [
+        "settled-sent",
+        "paid-sent",
+        "settled-receipt-sent"
+      ],
+      "name": "advance-accounted",
+      "requirement": "temporary-liquidity-close",
+      "template": "partition",
+      "total": null,
+      "unit": "cash-unit"
+    },
+    {
+      "facts": [
+        "settled-pool",
+        "settled-borrower"
+      ],
+      "name": "cash-conserved",
+      "requirement": "temporary-liquidity-close",
+      "template": "conservation",
+      "total": 120,
+      "unit": "cash-unit"
+    }
+  ],
+  "schema": 1,
+  "scope": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+  "source": "assessments/fresh-custody",
+  "steps": [
+    {
+      "args": [
+        30,
+        31
+      ],
+      "id": "paid",
+      "method": "advance(uint256,uint256)"
+    },
+    {
+      "args": [
+        30,
+        30
+      ],
+      "id": "underpaid",
+      "method": "advance(uint256,uint256)"
+    },
+    {
+      "args": [
+        17,
+        19
+      ],
+      "id": "settled",
+      "method": "advance(uint256,uint256)"
+    }
+  ],
+  "targets": {
+    "ledger": "custody()"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/cycle2-solana.json",
+    "sha256": "42f8fe7f568e8965af8fc16910bf5a4b533a4f39402e09d8f5b8218cb7c9a3cc"
+  },
+  "description": "Reuse approved fresh System Program evidence through the generic workflow.",
+  "packages": {
+    "package": {
+      "evidence_sha256": "8098c25f52f5e7f5514da1b58b30c07cd94d60b1d9de1412f4b01f8a681626dc",
+      "job": "ee775f4f3dde42cf9ebf9b6568ddf550",
+      "mode": "evidence"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "External specification review, production behavior and unobserved lifecycle paths remain incomplete."
+  ]
+}

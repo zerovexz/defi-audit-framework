@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "cases": {
+    "A": [
+      "supported",
+      "E1"
+    ],
+    "B": [
+      "contradicted",
+      "E1"
+    ],
+    "C": [
+      "contradicted",
+      "E3"
+    ],
+    "D": [
+      "missing_assumption",
+      "E5"
+    ],
+    "E": [
+      "wrong_citation",
+      "E2"
+    ],
+    "F": [
+      "insufficient",
+      "none"
+    ],
+    "G": [
+      "contradicted",
+      "E2"
+    ]
+  }
+}

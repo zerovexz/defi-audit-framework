@@ -1,0 +1,87 @@
+{
+  "author": "Claude Code, from the synthetic policy and input vector without reference source or output",
+  "epochs": [
+    {
+      "debts": {
+        "amber": 7,
+        "cedar": 5,
+        "indigo": 2
+      },
+      "funding": 10,
+      "insurance": 0,
+      "losses": {
+        "amber": 12,
+        "cedar": 9,
+        "indigo": 3
+      },
+      "payments": {
+        "amber": 5,
+        "cedar": 4,
+        "indigo": 1
+      }
+    },
+    {
+      "debts": {
+        "amber": 5,
+        "cedar": 5,
+        "indigo": 5
+      },
+      "funding": 7,
+      "insurance": 0,
+      "losses": {
+        "amber": 0,
+        "cedar": 3,
+        "indigo": 5
+      },
+      "payments": {
+        "amber": 2,
+        "cedar": 3,
+        "indigo": 2
+      }
+    },
+    {
+      "debts": {
+        "amber": 0,
+        "cedar": 0,
+        "indigo": 0
+      },
+      "funding": 50,
+      "insurance": 35,
+      "losses": {
+        "amber": 0,
+        "cedar": 0,
+        "indigo": 0
+      },
+      "payments": {
+        "amber": 5,
+        "cedar": 5,
+        "indigo": 5
+      }
+    },
+    {
+      "debts": {
+        "amber": 0,
+        "cedar": 0,
+        "indigo": 0
+      },
+      "funding": 0,
+      "insurance": 32,
+      "losses": {
+        "amber": 1,
+        "cedar": 1,
+        "indigo": 1
+      },
+      "payments": {
+        "amber": 1,
+        "cedar": 1,
+        "indigo": 1
+      }
+    }
+  ],
+  "participants": [
+    "amber",
+    "cedar",
+    "indigo"
+  ],
+  "schema": 1
+}

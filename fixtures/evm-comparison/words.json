@@ -1,0 +1,26 @@
+{
+  "half": "60026000350460005260206000f3",
+  "reject": "63554e495460e01b60005260046000fd",
+  "cases": [
+    {
+      "id": "zero",
+      "program": "half",
+      "input": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "id": "odd",
+      "program": "half",
+      "input": "0000000000000000000000000000000000000000000000000000000000000015"
+    },
+    {
+      "id": "max-word",
+      "program": "half",
+      "input": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    {
+      "id": "declared-revert",
+      "program": "reject",
+      "input": ""
+    }
+  ]
+}

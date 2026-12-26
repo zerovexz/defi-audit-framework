@@ -1,0 +1,456 @@
+{
+  "checks": [
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-01",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-02",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-03",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-04",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-05",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-06",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-07",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-08",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-09",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-10",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-11",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-12",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-13",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-14",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-15",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-16",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-17",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-18",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-19",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-20",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-21",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-22",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-23",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-24",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-25",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-26",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-27",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-28",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-29",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-30",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-31",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-32",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-33",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-34",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-35",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-36",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-37",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-38",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-39",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-40",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-41",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-42",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-43",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-44",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-45",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-46",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-47",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-48",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-49",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-50",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-51",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-52",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-53",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-54",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-55",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-56",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-57",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-58",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-59",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-60",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-61",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-62",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-63",
+      "symbol": "settle"
+    },
+    {
+      "assumptions": "Recording schema only. Policy comparison is in the separately approved workflow plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "FLOW-64",
+      "symbol": "settle"
+    }
+  ],
+  "limitations": [
+    "Raw quantities only; recorder operands do not define expected behavior."
+  ],
+  "schema": 1
+}

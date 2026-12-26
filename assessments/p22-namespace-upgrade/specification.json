@@ -1,0 +1,128 @@
+{
+  "schema": 8,
+  "checks": [
+    {
+      "property": "B22-POLICY-BEFORE",
+      "symbol": "policy",
+      "operator": "equal",
+      "requirement": "namespace-retention",
+      "origin": "independent_reference",
+      "assumptions": "Reviewed two-namespace control with fixed openings and one authorized migration."
+    },
+    {
+      "property": "B22-LIMIT-BEFORE",
+      "symbol": "policy",
+      "operator": "equal",
+      "requirement": "namespace-retention",
+      "origin": "independent_reference",
+      "assumptions": "Reviewed two-namespace control with fixed openings and one authorized migration."
+    },
+    {
+      "property": "B22-RESERVE-BEFORE",
+      "symbol": "balances",
+      "operator": "equal",
+      "requirement": "namespace-retention",
+      "origin": "independent_reference",
+      "assumptions": "Reviewed two-namespace control with fixed openings and one authorized migration."
+    },
+    {
+      "property": "B22-PAYABLE-BEFORE",
+      "symbol": "balances",
+      "operator": "equal",
+      "requirement": "namespace-retention",
+      "origin": "independent_reference",
+      "assumptions": "Reviewed two-namespace control with fixed openings and one authorized migration."
+    },
+    {
+      "property": "B22-UNAUTHORIZED-UPGRADE",
+      "symbol": "upgradeToAndCall",
+      "operator": "equal",
+      "requirement": "namespace-retention",
+      "origin": "independent_reference",
+      "assumptions": "Reviewed two-namespace control with fixed openings and one authorized migration."
+    },
+    {
+      "property": "B22-POLICY-AFTER",
+      "symbol": "policy",
+      "operator": "equal",
+      "requirement": "namespace-retention",
+      "origin": "independent_reference",
+      "assumptions": "Reviewed two-namespace control with fixed openings and one authorized migration."
+    },
+    {
+      "property": "B22-LIMIT-AFTER",
+      "symbol": "policy",
+      "operator": "equal",
+      "requirement": "namespace-retention",
+      "origin": "independent_reference",
+      "assumptions": "Reviewed two-namespace control with fixed openings and one authorized migration."
+    },
+    {
+      "property": "B22-FLOOR-AFTER",
+      "symbol": "policy",
+      "operator": "equal",
+      "requirement": "namespace-retention",
+      "origin": "independent_reference",
+      "assumptions": "Reviewed two-namespace control with fixed openings and one authorized migration."
+    },
+    {
+      "property": "B22-RESERVE-AFTER",
+      "symbol": "balances",
+      "operator": "equal",
+      "requirement": "namespace-retention",
+      "origin": "independent_reference",
+      "assumptions": "Reviewed two-namespace control with fixed openings and one authorized migration."
+    },
+    {
+      "property": "B22-PAYABLE-AFTER",
+      "symbol": "balances",
+      "operator": "equal",
+      "requirement": "namespace-retention",
+      "origin": "independent_reference",
+      "assumptions": "Reviewed two-namespace control with fixed openings and one authorized migration."
+    },
+    {
+      "property": "B22-REPEAT-MIGRATION",
+      "symbol": "migrate",
+      "operator": "equal",
+      "requirement": "namespace-retention",
+      "origin": "independent_reference",
+      "assumptions": "Reviewed two-namespace control with fixed openings and one authorized migration."
+    },
+    {
+      "property": "B22-PAYABLE-AFTER-WRITE",
+      "symbol": "balances",
+      "operator": "difference",
+      "requirement": "namespace-retention",
+      "origin": "independent_reference",
+      "assumptions": "Reviewed two-namespace control with fixed openings and one authorized migration."
+    },
+    {
+      "property": "B22-POLICY-AFTER-WRITE",
+      "symbol": "policy",
+      "operator": "equal",
+      "requirement": "namespace-retention",
+      "origin": "independent_reference",
+      "assumptions": "Reviewed two-namespace control with fixed openings and one authorized migration."
+    },
+    {
+      "property": "B22-BALANCE-WORD",
+      "symbol": "balances",
+      "operator": "equal",
+      "requirement": "namespace-retention",
+      "origin": "independent_reference",
+      "assumptions": "Reviewed two-namespace control with fixed openings and one authorized migration."
+    },
+    {
+      "property": "B22-DISTINCT-ROOTS",
+      "symbol": "policy",
+      "operator": "equal",
+      "requirement": "namespace-retention",
+      "origin": "independent_reference",
+      "assumptions": "Reviewed two-namespace control with fixed openings and one authorized migration."
+    }
+  ],
+  "limitations": [
+    "Fixed project-owned UUPS upgrade and reserved policy field. Compiler layout projection and runtime retention are separate observations."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/cycle2-vyper.json",
+    "sha256": "87ee7071215347afb87217bac9211a647825335d3e3a27e0e8223f246aa914f6"
+  },
+  "description": "Prepared educational cycle2-vyper execution.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "313dcecbf11ea4640873c0f77167788803e93c13406364b4d56b086dc15a7833",
+      "mode": "execute",
+      "profile": "settlement-v1",
+      "source": "assessments/cycle2-vyper"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "External specification review, production behavior and unobserved lifecycle paths remain incomplete."
+  ]
+}

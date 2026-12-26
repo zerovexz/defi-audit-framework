@@ -1,0 +1,81 @@
+{
+  "schema": 2,
+  "checks": [
+    {
+      "property": "G13-BALANCED",
+      "symbol": "quote",
+      "requirement": "stableswap-invariant",
+      "assumptions": "Compare the emitted quote to the independently bracketed cubic root within one normalized unit.",
+      "operator": "stable_d",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G13-SKEW",
+      "symbol": "quote",
+      "requirement": "stableswap-invariant",
+      "assumptions": "Compare the emitted quote to the independently bracketed cubic root within one normalized unit.",
+      "operator": "stable_d",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G13-SYMMETRY",
+      "symbol": "quote",
+      "requirement": "stableswap-invariant",
+      "assumptions": "Compare the emitted quote to the independently bracketed cubic root within one normalized unit.",
+      "operator": "stable_d",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G13-LOW-AMPLIFICATION",
+      "symbol": "quote",
+      "requirement": "stableswap-invariant",
+      "assumptions": "Compare the emitted quote to the independently bracketed cubic root within one normalized unit.",
+      "operator": "stable_d",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G13-NEAR-EQUALITY",
+      "symbol": "quote",
+      "requirement": "stableswap-invariant",
+      "assumptions": "Compare the emitted quote to the independently bracketed cubic root within one normalized unit.",
+      "operator": "stable_d",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G13-WIDTH-BOUNDARY",
+      "symbol": "quote",
+      "requirement": "stableswap-invariant",
+      "assumptions": "Compare the emitted quote to the independently bracketed cubic root within one normalized unit.",
+      "operator": "stable_d",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G13-ZERO-RESERVE",
+      "symbol": "quote",
+      "requirement": "stableswap-domain",
+      "assumptions": "The declared invariant requires two positive reserves.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G13-ZERO-AMPLIFICATION",
+      "symbol": "quote",
+      "requirement": "stableswap-domain",
+      "assumptions": "The declared invariant requires a positive amplification.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G13-CONTROL",
+      "symbol": "quote",
+      "requirement": "stableswap-invariant",
+      "assumptions": "Known wrong recorded measurement calibrates the independent reference reviewer.",
+      "operator": "stable_d",
+      "origin": "calibration_control"
+    }
+  ],
+  "limitations": [
+    "Two nonzero normalized uint64 reserves and amplification 1 through 1,000. Six selected valid numerical observations.",
+    "Arithmetic only. Fees, actual swaps, concentrated liquidity, depeg and general convergence remain outside this fixture."
+  ]
+}

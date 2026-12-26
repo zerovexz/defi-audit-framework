@@ -1,0 +1,64 @@
+{
+  "schema": 4,
+  "checks": [
+    {
+      "property": "M16-BEFORE-READY",
+      "symbol": "execute",
+      "requirement": "governance-expiry-window",
+      "assumptions": "Tick 24 is before the declared readiness boundary.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M16-LAST-TICK",
+      "symbol": "execute",
+      "requirement": "governance-expiry-window",
+      "assumptions": "The end of the declared execution window is inclusive at tick 35.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M16-APPROVED-LIMIT",
+      "symbol": "limit",
+      "requirement": "governance-expiry-window",
+      "assumptions": "The admitted proposal updates the treasury limit to 70.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M16-CANCELLED-ON-TIME",
+      "symbol": "execute",
+      "requirement": "governance-expiry-window",
+      "assumptions": "A cancelled proposal remains non-executable even inside the window.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M16-AFTER-EXPIRY",
+      "symbol": "execute",
+      "requirement": "governance-expiry-window",
+      "assumptions": "A ready proposal with no cancellation is rejected at tick 36.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M16-EXPIRED-LIMIT",
+      "symbol": "limit",
+      "requirement": "governance-expiry-window",
+      "assumptions": "An expired proposal preserves the last applied limit.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M16-EXPIRED-PROPOSAL-PRESERVED",
+      "symbol": "proposals",
+      "requirement": "governance-expiry-window",
+      "assumptions": "Rejected execution preserves the proposal's recorded state.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Scope is limited to declared project-owned local inputs and policies. See the approved README for assumptions and limits."
+  ]
+}

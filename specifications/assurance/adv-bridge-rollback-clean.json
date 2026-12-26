@@ -1,0 +1,568 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-01"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-01",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-02"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-02",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-03"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-03",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-04"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-04",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-05"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-05",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-06"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-06",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-07"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-07",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-08"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-08",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-09"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-09",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-10"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-10",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-11"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-11",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-12"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-12",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-13"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-13",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-14"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-14",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-15"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-15",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-16"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-16",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-17"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-17",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-18"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-18",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-19"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-19",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-20"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-20",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-21"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-21",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-22"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-22",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-23"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Trusted virtual clock and canonical decisions; two same-VM books and fixed internal units.",
+      "id": "accepted-23",
+      "limit": "Only frozen educational transitions; full accounting state and identities are graded separately.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "bridge-finality-rollback",
+      "when": null
+    }
+  ],
+  "description": "Tentative bridge lifecycle acceptance observations.",
+  "packages": {
+    "pool": {
+      "input_sha256": "44986c725a2e2c8e1c559289314bf1f9d0251a5ac8d006e7b5d0c1c151c9fac5",
+      "manifest_sha256": "ef57127d2bfad7f39a9061895e8ede4fab6c957f9ad03d58ab7eb02fa27b8c78",
+      "measurements": {
+        "accepted-01": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-01",
+          "unit": "status"
+        },
+        "accepted-02": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-02",
+          "unit": "status"
+        },
+        "accepted-03": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-03",
+          "unit": "status"
+        },
+        "accepted-04": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-04",
+          "unit": "status"
+        },
+        "accepted-05": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-05",
+          "unit": "status"
+        },
+        "accepted-06": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-06",
+          "unit": "status"
+        },
+        "accepted-07": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-07",
+          "unit": "status"
+        },
+        "accepted-08": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-08",
+          "unit": "status"
+        },
+        "accepted-09": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-09",
+          "unit": "status"
+        },
+        "accepted-10": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-10",
+          "unit": "status"
+        },
+        "accepted-11": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-11",
+          "unit": "status"
+        },
+        "accepted-12": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-12",
+          "unit": "status"
+        },
+        "accepted-13": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-13",
+          "unit": "status"
+        },
+        "accepted-14": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-14",
+          "unit": "status"
+        },
+        "accepted-15": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-15",
+          "unit": "status"
+        },
+        "accepted-16": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-16",
+          "unit": "status"
+        },
+        "accepted-17": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-17",
+          "unit": "status"
+        },
+        "accepted-18": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-18",
+          "unit": "status"
+        },
+        "accepted-19": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-19",
+          "unit": "status"
+        },
+        "accepted-20": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-20",
+          "unit": "status"
+        },
+        "accepted-21": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-21",
+          "unit": "status"
+        },
+        "accepted-22": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-22",
+          "unit": "status"
+        },
+        "accepted-23": {
+          "origin": "independent_reference",
+          "property": "BRIDGE-23",
+          "unit": "status"
+        }
+      },
+      "project": "adv-bridge-rollback-clean",
+      "route": "solidity"
+    }
+  },
+  "schema": 2
+}

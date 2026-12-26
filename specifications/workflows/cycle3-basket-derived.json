@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/cycle3-basket-derived.json",
+    "sha256": "54f6301d1d3439308f3b5904537ce009eb33678b20ad377fe430d77196ef6045"
+  },
+  "description": "Separately authored derived-supply and computed-pending basket ledger.",
+  "packages": {
+    "basket": {
+      "manifest_sha256": "1f30a6fab0c64edff2fe0e32fd2cb918de44bf14b38bbdc7fbd1758acd2acbc1",
+      "mode": "execute",
+      "source": "assessments/cycle3-basket-derived"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Independent source/specification review, market price trust, live tokens and general liveness are not established."
+  ]
+}

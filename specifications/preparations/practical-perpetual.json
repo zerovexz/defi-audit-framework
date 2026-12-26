@@ -1,0 +1,33 @@
+{
+  "alias": "package",
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/Book.sol"
+    ],
+    "tests": [
+      "contracts/Recorder.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/integrated-n880.json",
+    "sha256": "2a71fbda0d7dfdfbf1e15b327a972161a2b8a8f5d1d94cce8db3a591c7c51419"
+  },
+  "name": "practical-perpetual",
+  "profile": "recorded-relations",
+  "project": "practical-perpetual",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/integrated-n880",
+  "source_root": "contracts",
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

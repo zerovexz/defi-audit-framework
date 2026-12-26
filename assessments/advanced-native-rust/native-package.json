@@ -1,0 +1,12 @@
+{
+  "compiler_args": [],
+  "entry": "src/main.rs",
+  "files": {
+    "cases.json": "211f06a9a4186fced8ca4e19c10ef4036fca6096d11d4b251ace7abd909a601a",
+    "src/ledger.rs": "f0b75ad15622d635b10949b6e681e9045f847d6cea6276dde9361f6dae8bd269",
+    "src/main.rs": "c23f7ade92362595d1bdf8339c3b87a659a8ef4fd600d633933b064941fb57e9"
+  },
+  "language": "rust",
+  "schema": 1,
+  "toolchain": "1.92.0"
+}

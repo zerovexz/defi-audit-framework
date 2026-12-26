@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/practical-lending.json",
+    "sha256": "3d140ca4b547309a4d7345b54e8dd797b5f607f96d9aacb005c360d312806fea"
+  },
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "20f6a910c0f7164d331615c3215a9cda3a1ea537a35c5aef98a5d3553eeb4f51",
+      "mode": "execute",
+      "source": "assessments/credit-policy-independent"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "opening-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 90
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "opening-cash",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "opening-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 60
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "opening-liability",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "opening-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "opening-paid",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "paid-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 65
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "paid-cash",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "paid-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 35
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "paid-liability",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "paid-delivered"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 25
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "paid-delivered",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "overdraw-accepted"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "overdraw-accepted",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rejected-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 65
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "rejected-cash",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rejected-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 35
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "rejected-liability",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rejected-delivered"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 25
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "rejected-delivered",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "opening-cash"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "opening-paid"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 90
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "opening-conservation",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "opening-cash"
+          },
+          "op": "difference",
+          "right": {
+            "fact": "opening-liability"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "opening-reserve",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "paid-cash"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "paid-delivered"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 90
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "paid-conservation",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "paid-cash"
+          },
+          "op": "difference",
+          "right": {
+            "fact": "paid-liability"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "paid-reserve",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "rejected-cash"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "rejected-delivered"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 90
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "rejected-conservation",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "rejected-cash"
+          },
+          "op": "difference",
+          "right": {
+            "fact": "rejected-liability"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "rejected-reserve",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    }
+  ],
+  "description": "Independent educational accounting and lifecycle assertions.",
+  "packages": {
+    "package": {
+      "input_sha256": "4eb96acf676c0385bdf5f778db21654057d7d20a1eb2c24e8cc4f2e8fa2016be",
+      "manifest_sha256": "b977b4d39211506aa7ee65c9bddb5f727a63b23539187b2475b973ff8eacd611",
+      "measurements": {
+        "opening-cash": {
+          "origin": "independent_reference",
+          "property": "RESERVE-01",
+          "unit": "reserve-unit"
+        },
+        "opening-liability": {
+          "origin": "independent_reference",
+          "property": "RESERVE-02",
+          "unit": "reserve-unit"
+        },
+        "opening-paid": {
+          "origin": "independent_reference",
+          "property": "RESERVE-03",
+          "unit": "reserve-unit"
+        },
+        "overdraw-accepted": {
+          "origin": "independent_reference",
+          "property": "RESERVE-07",
+          "unit": "status"
+        },
+        "paid-cash": {
+          "origin": "independent_reference",
+          "property": "RESERVE-04",
+          "unit": "reserve-unit"
+        },
+        "paid-delivered": {
+          "origin": "independent_reference",
+          "property": "RESERVE-06",
+          "unit": "reserve-unit"
+        },
+        "paid-liability": {
+          "origin": "independent_reference",
+          "property": "RESERVE-05",
+          "unit": "reserve-unit"
+        },
+        "rejected-cash": {
+          "origin": "independent_reference",
+          "property": "RESERVE-08",
+          "unit": "reserve-unit"
+        },
+        "rejected-delivered": {
+          "origin": "independent_reference",
+          "property": "RESERVE-10",
+          "unit": "reserve-unit"
+        },
+        "rejected-liability": {
+          "origin": "independent_reference",
+          "property": "RESERVE-09",
+          "unit": "reserve-unit"
+        }
+      },
+      "project": "cycle2-reserve",
+      "route": "solidity"
+    }
+  },
+  "schema": 2
+}

@@ -1,0 +1,193 @@
+{
+  "schema": 2,
+  "checks": [
+    {
+      "property": "R13-QUEUE",
+      "symbol": "request",
+      "requirement": "settlement-atomicity",
+      "assumptions": "The pending withdrawal books its entire approved liability.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-CREDIT-OUTAGE",
+      "symbol": "credit",
+      "requirement": "uptime-recovery",
+      "assumptions": "Credit is unavailable throughout the observed outage.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-SETTLE-OUTAGE",
+      "symbol": "settle",
+      "requirement": "uptime-recovery",
+      "assumptions": "Settlement is unavailable throughout the observed outage.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-STATUS-READ",
+      "symbol": "credit",
+      "requirement": "uptime-recovery",
+      "assumptions": "A failed status read never supplies a ready signal.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-GRACE-CREDIT",
+      "symbol": "credit",
+      "requirement": "uptime-recovery",
+      "assumptions": "Credit rejects the exact grace threshold.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-GRACE-SETTLE",
+      "symbol": "settle",
+      "requirement": "uptime-recovery",
+      "assumptions": "Withdrawal settlement rejects the exact grace threshold.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-RECOVERED-CREDIT",
+      "symbol": "credit",
+      "requirement": "uptime-recovery",
+      "assumptions": "Credit applies sixty percent after the strict grace threshold.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-RECEIVER-REJECTS",
+      "symbol": "settle",
+      "requirement": "settlement-atomicity",
+      "assumptions": "A failed callback rejects the entire settlement.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-ROLLBACK-ASSETS",
+      "symbol": "settle",
+      "requirement": "settlement-atomicity",
+      "assumptions": "All starting assets remain after the failed callback.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-ROLLBACK-LIABILITY",
+      "symbol": "settle",
+      "requirement": "settlement-atomicity",
+      "assumptions": "The pending liability remains after the failed callback.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-ROLLBACK-REQUEST",
+      "symbol": "settle",
+      "requirement": "settlement-atomicity",
+      "assumptions": "The request retains its original units and remains retryable.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-CALLBACK-REQUEST",
+      "symbol": "settle",
+      "requirement": "callback-coherence",
+      "assumptions": "The acknowledged request is already consumed during the callback.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-CALLBACK-LIABILITY",
+      "symbol": "settle",
+      "requirement": "callback-coherence",
+      "assumptions": "The callback sees the reduced liability.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-CALLBACK-ASSETS",
+      "symbol": "settle",
+      "requirement": "callback-coherence",
+      "assumptions": "The callback sees the reduced assets.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-CALLBACK-LOCK",
+      "symbol": "settlementInProgress",
+      "requirement": "callback-coherence",
+      "assumptions": "The read-only status confirms the lock is held during the callback.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-UNLOCK",
+      "symbol": "settlementInProgress",
+      "requirement": "callback-coherence",
+      "assumptions": "The lock is released after the legitimate receiver returns.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-RETRY-RECONCILES",
+      "symbol": "settle",
+      "requirement": "settlement-atomicity",
+      "assumptions": "The successful retry reconciles delivered and held units to the original balance.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-NONPENDING",
+      "symbol": "acceptOwnership",
+      "requirement": "authorization-handoff",
+      "assumptions": "An unrelated local identity cannot accept the role.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-OLD-AUTHORITY",
+      "symbol": "transferOwnership",
+      "requirement": "authorization-handoff",
+      "assumptions": "The previous owner remains authorized while the handoff is pending.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-NEW-AUTHORITY",
+      "symbol": "acceptOwnership",
+      "requirement": "authorization-handoff",
+      "assumptions": "The expected pending identity becomes owner on acceptance.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-OLD-AUTH-REJECTED",
+      "symbol": "configureRate",
+      "requirement": "authorization-handoff",
+      "assumptions": "The previous role cannot write configuration after acceptance.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-NEW-AUTH-CONFIG",
+      "symbol": "configureRate",
+      "requirement": "authorization-handoff",
+      "assumptions": "The accepted owner can change the admissible rate.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R13-CONTROL",
+      "symbol": "configureRate",
+      "requirement": "authorization-handoff",
+      "assumptions": "Known wrong recorded measurement calibrates the reviewer.",
+      "operator": "equal",
+      "origin": "calibration_control"
+    }
+  ],
+  "limitations": [
+    "One uint64 ledger asset, controlled clock and one benign callback. No live feed, token transfer mechanics or unbounded liveness claim.",
+    "Expected rejection controls exercise explicit local inputs. The altered measurement calibrates the reviewer."
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "schema": 4,
+  "checks": [
+    {
+      "property": "M15-QUORUM",
+      "symbol": "queue",
+      "requirement": "governance-lifecycle",
+      "assumptions": "Two voting units do not meet the declared quorum of three.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M15-DUPLICATE-VOTE",
+      "symbol": "vote",
+      "requirement": "governance-lifecycle",
+      "assumptions": "A member's fixed vote weight is consumed at most once.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M15-VOTE-ACCOUNTING",
+      "symbol": "vote",
+      "requirement": "governance-lifecycle",
+      "assumptions": "Independent weights sum to the expected quorum.",
+      "operator": "sum",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M15-TIMING-REJECTION",
+      "symbol": "execute",
+      "requirement": "governance-lifecycle",
+      "assumptions": "The tick immediately before the scheduled boundary cannot execute.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M15-PRE-EXECUTION",
+      "symbol": "execute",
+      "requirement": "governance-lifecycle",
+      "assumptions": "Rejected execution preserves treasury configuration.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M15-AT-BOUNDARY",
+      "symbol": "execute",
+      "requirement": "governance-lifecycle",
+      "assumptions": "Execution at the reviewed delay boundary changes only the admitted limit.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M15-ONE-EXECUTION",
+      "symbol": "execute",
+      "requirement": "governance-lifecycle",
+      "assumptions": "An executed proposal cannot apply twice.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M15-CANCELLED",
+      "symbol": "execute",
+      "requirement": "governance-lifecycle",
+      "assumptions": "A cancelled queued proposal cannot change configuration.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M15-CANCELLATION-PRESERVES",
+      "symbol": "execute",
+      "requirement": "governance-lifecycle",
+      "assumptions": "Cancellation preserves the previous limit.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M15-PAUSE-ROLE",
+      "symbol": "pause",
+      "requirement": "emergency-authority",
+      "assumptions": "An unrelated actor cannot pause the financial policy.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M15-PAUSE-EFFECT",
+      "symbol": "canFund",
+      "requirement": "emergency-authority",
+      "assumptions": "An authorized pause prevents local funding.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M15-RESTORE-ROLE",
+      "symbol": "restore",
+      "requirement": "emergency-authority",
+      "assumptions": "Pause authority does not include restoring operations.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M15-NO-CONFIG-BYPASS",
+      "symbol": "setLimit",
+      "requirement": "emergency-authority",
+      "assumptions": "Recovery authority cannot write the governance-controlled limit.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M15-RESTORED",
+      "symbol": "canFund",
+      "requirement": "emergency-authority",
+      "assumptions": "Recovery restores funding within the retained policy.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "M15-LIMIT-RETAINED",
+      "symbol": "setLimit",
+      "requirement": "emergency-authority",
+      "assumptions": "Emergency transitions preserve the approved configuration value.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Two fixed voter weights, immutable test roles and one configuration field with a local clock.",
+    "No token voting snapshots, signed votes, arbitrary calls, upgrade actions or expiration boundary claim."
+  ]
+}

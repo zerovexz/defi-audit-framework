@@ -1,0 +1,71 @@
+{
+  "schema": 2,
+  "wire_format": "three-account-u64",
+  "unit": "synthetic-reserve",
+  "opening": [
+    100,
+    10,
+    5
+  ],
+  "transactions": [
+    {
+      "id": "release-first",
+      "commit": true,
+      "postings": [
+        [
+          0,
+          1,
+          25
+        ],
+        [
+          1,
+          2,
+          14
+        ]
+      ]
+    },
+    {
+      "id": "late-row-rejected",
+      "commit": true,
+      "postings": [
+        [
+          1,
+          2,
+          20
+        ],
+        [
+          0,
+          2,
+          76
+        ]
+      ]
+    },
+    {
+      "id": "operator-cancelled",
+      "commit": false,
+      "postings": [
+        [
+          2,
+          1,
+          8
+        ]
+      ]
+    },
+    {
+      "id": "restart-and-settle",
+      "commit": true,
+      "postings": [
+        [
+          2,
+          1,
+          19
+        ],
+        [
+          1,
+          0,
+          9
+        ]
+      ]
+    }
+  ]
+}

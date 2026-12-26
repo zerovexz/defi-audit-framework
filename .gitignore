@@ -1,0 +1,23 @@
+# Credentials and local state
+*.env
+.env*
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+*.sqlite*
+*.zip
+.venv/
+runs/
+research/
+projects/local/
+projects/private/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+tools/cache/
+tools/downloads/
+tools/vault-runtime/
+tools/containment_probe_linux_amd64

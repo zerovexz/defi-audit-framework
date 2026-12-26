@@ -1,0 +1,22 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/src/defi/constant-product-amm/CPAMM.sol": "2ad78f47d2d6189cd09cb1a12bf27d31bda8610d781a85ef977cd83c284bad7d",
+    "contracts/support/LocalToken.sol": "7e4b7901f22b302f90dc366fef80196529aa23c2744992c68917593661d44385"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "c548da25a5e557004e7d89c94e97211c8d704992df14363e0f75d79eff59c681"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "LICENSE": "1cbebe0eeed6b6cd7abc5981c66bbdb3c53be5655c81ed418068a91efb7f3e52",
+    "README.md": "ee14472172ae06713163cbe54a87edb619ec9b321fb25f6cc627bfa6b74e385a",
+    "specification.json": "e36c942625664ecb88648b63f72d8f50cb520763177c9657c2c4a1e55ba85378"
+  },
+  "category": "liquidity-pool",
+  "specification": "specification.json",
+  "scan": "contracts/src/defi/constant-product-amm/CPAMM.sol"
+}

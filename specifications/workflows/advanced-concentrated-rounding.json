@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/advanced-concentrated-rounding.json",
+    "sha256": "fb269f734c622c1a0ad8a7e9200e1b43db7f86a2c4c226e41b1501c18a6d9d54"
+  },
+  "description": "Approved educational concentrated liquidity implementation and full-state observer.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "f51c13d95d61e113b6ee032b3fd0bc26ccaa6df4af2ebc6a5e4aa490432f15ff",
+      "mode": "execute",
+      "source": "assessments/advanced-concentrated-rounding"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "General concentrated-liquidity AMMs, unusual assets, live pricing and production deployment."
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "schema": 1,
+  "version": "specification-assurance-v1",
+  "cases": [
+    {
+      "property": "E15-CREDIT-RECONCILES",
+      "control": "corrected_reference",
+      "assumption": "Approved proceeds and reserve draw do not exceed debt. The remaining liability completes the separately reviewed reconciliation.",
+      "inputs": {
+        "debt": {
+          "unit": "debt_units",
+          "value": 100
+        },
+        "paid": {
+          "unit": "debt_units",
+          "value": 79
+        },
+        "reserve": {
+          "unit": "debt_units",
+          "value": 14
+        }
+      },
+      "domain": [
+        [
+          "less_equal",
+          [
+            "add",
+            "paid",
+            "reserve"
+          ],
+          "debt"
+        ]
+      ],
+      "proposal": [
+        "sub",
+        "debt",
+        [
+          "add",
+          "paid",
+          "reserve"
+        ]
+      ],
+      "result_unit": "debt_units",
+      "identities": [
+        [
+          "equal",
+          [
+            "add",
+            [
+              "add",
+              "paid",
+              "reserve"
+            ],
+            "result"
+          ],
+          "debt"
+        ]
+      ],
+      "expected": "verified_identity"
+    },
+    {
+      "property": "E15-CREDIT-RECONCILES",
+      "control": "superseded_reference",
+      "assumption": "Historical Phase 14 expectation omitted reserve draw. The same independently stated reconciliation is required.",
+      "inputs": {
+        "debt": {
+          "unit": "debt_units",
+          "value": 100
+        },
+        "paid": {
+          "unit": "debt_units",
+          "value": 79
+        },
+        "reserve": {
+          "unit": "debt_units",
+          "value": 14
+        }
+      },
+      "domain": [
+        [
+          "less_equal",
+          [
+            "add",
+            "paid",
+            "reserve"
+          ],
+          "debt"
+        ]
+      ],
+      "proposal": [
+        "sub",
+        "debt",
+        "paid"
+      ],
+      "result_unit": "debt_units",
+      "identities": [
+        [
+          "equal",
+          [
+            "add",
+            [
+              "add",
+              "paid",
+              "reserve"
+            ],
+            "result"
+          ],
+          "debt"
+        ]
+      ],
+      "expected": "specification_contradiction"
+    },
+    {
+      "property": "E15-CREDIT-DIMENSION",
+      "control": "mixed_currency",
+      "assumption": "Reserve is documented in unconverted quote cents. Addition requires equal dimensions.",
+      "inputs": {
+        "debt": {
+          "unit": "debt_units",
+          "value": 100
+        },
+        "paid": {
+          "unit": "debt_units",
+          "value": 79
+        },
+        "reserve": {
+          "unit": "quote_cents",
+          "value": 14
+        }
+      },
+      "domain": [],
+      "proposal": [
+        "sub",
+        "debt",
+        [
+          "add",
+          "paid",
+          "reserve"
+        ]
+      ],
+      "result_unit": "debt_units",
+      "identities": [
+        [
+          "equal",
+          [
+            "add",
+            [
+              "add",
+              "paid",
+              "reserve"
+            ],
+            "result"
+          ],
+          "debt"
+        ]
+      ],
+      "expected": "dimension_error"
+    },
+    {
+      "property": "E15-FLOOR-QUANTIZATION",
+      "control": "corrected_reference",
+      "assumption": "Three equal integer partitions. The independently stated lower and upper bucket boundaries define rounding.",
+      "inputs": {
+        "assets": {
+          "unit": "asset_units",
+          "value": 8
+        },
+        "unit": {
+          "unit": "asset_units",
+          "value": 1
+        },
+        "one": {
+          "unit": "asset_units",
+          "value": 1,
+          "fixed": true
+        }
+      },
+      "domain": [
+        [
+          "equal",
+          "unit",
+          "one"
+        ]
+      ],
+      "proposal": [
+        "floor_div",
+        "assets",
+        3
+      ],
+      "result_unit": "asset_units",
+      "identities": [
+        [
+          "less_equal",
+          [
+            "mul",
+            "result",
+            3
+          ],
+          "assets"
+        ],
+        [
+          "less",
+          "assets",
+          [
+            "mul",
+            [
+              "add",
+              "result",
+              "unit"
+            ],
+            3
+          ]
+        ]
+      ],
+      "expected": "verified_identity"
+    },
+    {
+      "property": "E15-FLOOR-QUANTIZATION",
+      "control": "upward_rounding",
+      "assumption": "The proposal rounds upward while the independently declared bucket expects floor.",
+      "inputs": {
+        "assets": {
+          "unit": "asset_units",
+          "value": 8
+        },
+        "unit": {
+          "unit": "asset_units",
+          "value": 1
+        },
+        "one": {
+          "unit": "asset_units",
+          "value": 1,
+          "fixed": true
+        }
+      },
+      "domain": [
+        [
+          "equal",
+          "unit",
+          "one"
+        ]
+      ],
+      "proposal": [
+        "floor_div",
+        [
+          "add",
+          "assets",
+          [
+            "mul",
+            "unit",
+            2
+          ]
+        ],
+        3
+      ],
+      "result_unit": "asset_units",
+      "identities": [
+        [
+          "less_equal",
+          [
+            "mul",
+            "result",
+            3
+          ],
+          "assets"
+        ],
+        [
+          "less",
+          "assets",
+          [
+            "mul",
+            [
+              "add",
+              "result",
+              "unit"
+            ],
+            3
+          ]
+        ]
+      ],
+      "expected": "specification_contradiction"
+    },
+    {
+      "property": "E15-ASSUMPTION-DOMAIN",
+      "control": "empty_domain",
+      "assumption": "An impossible debt premise requires paid units both below and above the same independent value.",
+      "inputs": {
+        "debt": {
+          "unit": "debt_units",
+          "value": 100
+        },
+        "paid": {
+          "unit": "debt_units",
+          "value": 79
+        },
+        "reserve": {
+          "unit": "debt_units",
+          "value": 14
+        }
+      },
+      "domain": [
+        [
+          "less",
+          "paid",
+          "debt"
+        ],
+        [
+          "less_equal",
+          "debt",
+          "paid"
+        ]
+      ],
+      "proposal": [
+        "sub",
+        "debt",
+        "paid"
+      ],
+      "result_unit": "debt_units",
+      "identities": [
+        [
+          "equal",
+          [
+            "add",
+            [
+              "add",
+              "paid",
+              "reserve"
+            ],
+            "result"
+          ],
+          "debt"
+        ]
+      ],
+      "expected": "empty_domain"
+    }
+  ]
+}

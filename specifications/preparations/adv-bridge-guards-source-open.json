@@ -1,0 +1,33 @@
+{
+  "alias": "books",
+  "description": "Approved isolated direct-book authorization measurements.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/Bridge.sol"
+    ],
+    "tests": [
+      "contracts/Recorder.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/adv-bridge-guards-source-open.json",
+    "sha256": "ab75e2080b7d6c395130ea25f66e764db93131477d8ea900536d365310bd06a3"
+  },
+  "name": "adv-bridge-guards-source-open",
+  "profile": "recorded-relations",
+  "project": "adv-bridge-guards-source-open",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/adv-bridge-guards-source-open",
+  "source_root": "contracts",
+  "unassessed": [
+    "Process durability, arbitrary storage/actors/receipts, real-chain finality and deployed bridges."
+  ]
+}

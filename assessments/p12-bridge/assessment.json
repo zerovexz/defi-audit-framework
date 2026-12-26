@@ -1,0 +1,20 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/LocalSettlement.sol": "c4080d8c55802d583dff32a8ccd4935f6a8c0802f1a04f8a8af891eab35929d7"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "8b6443a982e2f8c6cf2f803eec4d6de5866d03e5779d015959d81d9d6c118644"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "5e6a32eba7514584b97255ef221d318d273bef469be561d9287351e26c72bd33",
+    "specification.json": "eddd06d709b47a78d7894f71375f932338688576693b98db20aa5ae02e146ed2"
+  },
+  "category": "local-settlement",
+  "specification": "specification.json",
+  "scan": null
+}

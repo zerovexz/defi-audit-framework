@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/adv-cohort-fund-debt.json",
+    "sha256": "3e474a6c286c77966012772f1c94545fc6e853ba22031bc00ba4a78dead74166"
+  },
+  "description": "Approved educational signed portfolio accounting observation.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "49ed2b68b3a0ae60588a3365f0aaad291d56438350baedda86e1e4e7ec947e93",
+      "mode": "execute",
+      "source": "assessments/advanced-cohort-funding-withdrawal--debt-reset"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Real collateral, authorization, oracle truth, liquidation liquidity and production deployment."
+  ]
+}

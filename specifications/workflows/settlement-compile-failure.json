@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/product-settlement-compile-failure.json",
+    "sha256": "39647c09830777d57fb01403ed9efbad9f441cc54622beb68fa2085347fed767"
+  },
+  "description": "Approved local settlement compile-failure workflow.",
+  "packages": {
+    "book": {
+      "manifest_sha256": "f7ceead0196dd8cf1782546fedd2faf4257be9f0e573f6ccc7a5d8e5d78362c3",
+      "mode": "execute",
+      "source": "assessments/settlement-compile-failure"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Production setup provenance and live deployment behavior are outside these reviewed checks."
+  ]
+}

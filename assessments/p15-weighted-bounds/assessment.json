@@ -1,0 +1,20 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/WeightedBounds.sol": "3d8ba306f4a3b5f7e36a209e4c0152bf0b170a623c86f672d1b9bf8a07e20d15"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "ac3461ead138c99b3587346507736abd24e55761e9a730eccfabdd1ad9bf3310"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "e1cf0c6693696e1a54e5ec335064c811a4c9a5055bf90d104cf3999d67bd0965",
+    "specification.json": "06747bbc79f72a93eee07a89899baff97189e7bde5a4ed450e59c11e3ad5dfa9"
+  },
+  "category": "weighted-amm",
+  "specification": "specification.json",
+  "scan": null
+}

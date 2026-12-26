@@ -1,0 +1,60 @@
+{
+  "links": [
+    {
+      "obligation": "LOCAL-token-delivery",
+      "principle": "Verify receipt before recording a deposit credit.",
+      "record": "qubit-2022",
+      "relationship": "direct"
+    },
+    {
+      "obligation": "LOCAL-collateral-transition-health",
+      "principle": "Apply the reviewed health constraint to every collateral-reducing transition.",
+      "record": "euler-2023",
+      "relationship": "direct"
+    },
+    {
+      "obligation": "LOCAL-concentrated-position-crossing",
+      "principle": "Reconcile the reviewed price, liquidity and active range for each direction.",
+      "record": "kyberswap-2023",
+      "relationship": "direct"
+    },
+    {
+      "obligation": "LOCAL-backing-supply",
+      "principle": "Reconcile internal issuance and token supply. Reserve valuation is a separate requirement.",
+      "record": "yearn-yeth-2025",
+      "relationship": "related"
+    },
+    {
+      "obligation": "LOCAL-division-rounding",
+      "principle": "Specify rounding across a complete pricing expression.",
+      "record": "balancer-v2-2025",
+      "relationship": "direct"
+    },
+    {
+      "obligation": "LOCAL-callback-guard",
+      "principle": "Bind callback provenance and privileged parameters to the approved context.",
+      "record": "cork-2025",
+      "relationship": "direct"
+    },
+    {
+      "obligation": "LOCAL-oracle-source-validation",
+      "principle": "Check pricing-program identity consistently across consumers.",
+      "record": "loopscale-2025",
+      "relationship": "direct"
+    },
+    {
+      "obligation": "LOCAL-collateral-borrow-cap",
+      "principle": "Bound recognized collateral and credit by the reviewed liquidity policy.",
+      "record": "venus-the-2026",
+      "relationship": "direct"
+    },
+    {
+      "obligation": "LOCAL-token-transfer-outcome",
+      "principle": "Observe custody effects as well as a reported transfer result.",
+      "record": "dgld-2026",
+      "relationship": "related"
+    }
+  ],
+  "review_scope": "Independent semantic review of summarized defensive obligations. Existing source attribution and incident confidence are retained.",
+  "schema": 1
+}

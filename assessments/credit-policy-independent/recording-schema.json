@@ -1,0 +1,169 @@
+{
+  "checks": [
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-1",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-2",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-3",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-4",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-5",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-6",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-7",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-8",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-9",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-10",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-11",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-12",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-13",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-14",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-15",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-16",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-17",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-18",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-19",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-20",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-21",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-22",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CREDIT-23",
+      "symbol": "test_RecordObservations"
+    }
+  ],
+  "limitations": [
+    "Recorder operands do not define financial expectations."
+  ],
+  "schema": 1
+}

@@ -1,0 +1,129 @@
+{
+  "schema": 4,
+  "checks": [
+    {
+      "property": "F15-INITIAL-DEBT",
+      "symbol": "debt",
+      "requirement": "debt-index-accrual",
+      "assumptions": "Initial debt equals the explicitly issued scaled units.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F15-NO-TIME-INDEX",
+      "symbol": "accrue",
+      "requirement": "debt-index-accrual",
+      "assumptions": "No time elapses for the initial checkpoint, so the fixed scale remains the index.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F15-NO-TIME-RESERVE",
+      "symbol": "accrue",
+      "requirement": "debt-index-accrual",
+      "assumptions": "No checkpoint interest leaves zero reserve contribution.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F15-INDEX-CHECKPOINT",
+      "symbol": "accrue",
+      "requirement": "debt-index-accrual",
+      "assumptions": "Ten ticks of the declared increment add 10,000 index units.",
+      "operator": "sum",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F15-INDEXED-DEBT",
+      "symbol": "debt",
+      "requirement": "debt-index-accrual",
+      "assumptions": "Debt floors the scaled balance conversion.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F15-RESERVE-FACTOR",
+      "symbol": "accrue",
+      "requirement": "debt-index-accrual",
+      "assumptions": "The approved 25 percent reserve factor floors the 12-unit increment.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F15-FRACTIONAL-DEBT",
+      "symbol": "debt",
+      "requirement": "debt-index-accrual",
+      "assumptions": "Next one-tick checkpoint floors independently.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F15-ROUNDED-RESERVE",
+      "symbol": "accrue",
+      "requirement": "debt-index-accrual",
+      "assumptions": "The subsequent one whole unit does not allocate another reserve unit.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F15-BACKWARD-REJECTED",
+      "symbol": "accrue",
+      "requirement": "debt-index-accrual",
+      "assumptions": "A backward clock input must be rejected.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F15-CHECKPOINT-PRESERVED",
+      "symbol": "accrue",
+      "requirement": "debt-index-accrual",
+      "assumptions": "Rejection preserves the preceding admitted tick.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F15-SHORT-REJECTED",
+      "symbol": "close",
+      "requirement": "temporary-liquidity-close",
+      "assumptions": "Principal and the agreed fee must reconcile before closing the funding leg.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F15-AVAILABLE-PRESERVED",
+      "symbol": "close",
+      "requirement": "temporary-liquidity-close",
+      "assumptions": "A failed funding close preserves available backing.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F15-COUNT-PRESERVED",
+      "symbol": "close",
+      "requirement": "temporary-liquidity-close",
+      "assumptions": "Failed closure does not count as settled.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F15-FEE-RECONCILES",
+      "symbol": "close",
+      "requirement": "temporary-liquidity-close",
+      "assumptions": "Accepted repayment adds only the approved fee to original net backing.",
+      "operator": "sum",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F15-EXACTLY-ONE",
+      "symbol": "close",
+      "requirement": "temporary-liquidity-close",
+      "assumptions": "The accepted case records exactly one settlement.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Integer linear index and individual checkpoint floor rounding, one approved fixture clock. No live price or utilization assumptions.",
+    "Temporary funding covers one fixed ledger and local callback. No token transfer or general callback behavior."
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "schema": 3,
+  "version": "3.0.0",
+  "parent": "2.0.0",
+  "category_additions": {
+    "debt-index-accrual": [
+      "credit-operations"
+    ],
+    "temporary-liquidity-close": [
+      "credit-operations"
+    ],
+    "redemption-eligibility": [
+      "reserve-and-rewards"
+    ],
+    "reward-cooldown": [
+      "reserve-and-rewards"
+    ]
+  },
+  "new_requirements": [
+    {
+      "module": "E",
+      "id": "specification-dimensional-consistency",
+      "title": "Financial specification units",
+      "categories": [
+        "credit-operations",
+        "derivatives-margin",
+        "numeric-model"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-016"
+      ],
+      "languages": [
+        "JSON"
+      ],
+      "assumptions": "All operands declare units before the proposed identity is evaluated.",
+      "interfaces": "Bounded versioned expression and evidence information.",
+      "expected": "Add or compare compatible quantities; require explicit approved integer conversion factors.",
+      "engines": [
+        "spec-assurance"
+      ],
+      "provenance": "https://docs.compound.finance/liquidation/",
+      "limitations": "A small linear vocabulary. Economic assumptions remain external to the proof.",
+      "support": "documented"
+    },
+    {
+      "module": "E",
+      "id": "independent-credit-identity",
+      "title": "Independent credit conservation identity",
+      "categories": [
+        "credit-operations",
+        "credit-waterfall",
+        "numeric-model"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-006"
+      ],
+      "languages": [
+        "JSON"
+      ],
+      "assumptions": "Approved collateral and draw are bounded independent inputs. Their joint total cannot exceed debt.",
+      "interfaces": "Proposed remaining liability and an independently stated reconciliation predicate.",
+      "expected": "Reconcile principal as delivered amount, reserve use and uncovered liability across the bounded domain.",
+      "engines": [
+        "spec-assurance",
+        "z3",
+        "cvc5"
+      ],
+      "provenance": "https://docs.compound.finance/liquidation/",
+      "limitations": "Both solvers process the same reviewed obligation. Model validity depends on the independent requirement.",
+      "support": "documented"
+    },
+    {
+      "module": "E",
+      "id": "floor-quantization-bucket",
+      "title": "Floor conversion bounds",
+      "categories": [
+        "vault-accounting",
+        "credit-operations",
+        "numeric-model"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-005"
+      ],
+      "languages": [
+        "JSON"
+      ],
+      "assumptions": "Amounts use the same normalized units and the divisor is a fixed positive integer.",
+      "interfaces": "Rounded quantity and independent lower and upper bucket inequalities.",
+      "expected": "Satisfy the floor bracket and reject an incompatible upward rounding specification.",
+      "engines": [
+        "spec-assurance",
+        "z3",
+        "cvc5"
+      ],
+      "provenance": "https://eips.ethereum.org/EIPS/eip-4626",
+      "limitations": "Qualified bounded integer partition only.",
+      "support": "documented"
+    },
+    {
+      "module": "E",
+      "id": "specification-domain-nonempty",
+      "title": "Nonempty reviewed assumption domain",
+      "categories": [
+        "numeric-model",
+        "credit-operations"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-017"
+      ],
+      "languages": [
+        "JSON"
+      ],
+      "assumptions": "Choose the bounded domain before asserting the desired identity.",
+      "interfaces": "Explicit domain constraints and solver result.",
+      "expected": "Report an empty or undecided assumption domain separately from a verified identity.",
+      "engines": [
+        "spec-assurance",
+        "z3",
+        "cvc5"
+      ],
+      "provenance": "https://github.com/tlaplus/tlaplus/releases/tag/v1.8.0",
+      "limitations": "Supported for finite intervals and the current linear comparison vocabulary.",
+      "support": "documented"
+    },
+    {
+      "module": "E",
+      "id": "instrumented-postcondition-agreement",
+      "title": "Runtime postcondition against recorded state",
+      "categories": [
+        "numeric-model",
+        "credit-operations"
+      ],
+      "taxonomy": [
+        "DF-002",
+        "DF-003"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Preserve an approved pre-state, mutation and explicit annotated postcondition.",
+      "interfaces": "Pinned Solidity source, instrumented source and independent state observation.",
+      "expected": "Accept the legitimate update and reject an independently known false annotation without retaining its intermediate state.",
+      "engines": [
+        "scribble",
+        "forge"
+      ],
+      "provenance": "https://docs.scribble.codes/",
+      "limitations": "One ledger update and a pinned transformation route. It does not derive protocol requirements.",
+      "support": "documented"
+    },
+    {
+      "module": "H",
+      "id": "oracle-unit-consistency",
+      "title": "Oracle-to-liability denomination",
+      "categories": [
+        "market-accounting",
+        "credit-operations",
+        "derivatives-margin"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-008"
+      ],
+      "languages": [
+        "Solidity",
+        "JSON"
+      ],
+      "assumptions": "Identify asset units, quote currency, decimals and freshness limits.",
+      "interfaces": "Oracle adapter and independent credit/liability snapshot.",
+      "expected": "Apply the documented denomination and scale only when dependencies return an eligible quote.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://docs.chain.link/data-feeds/api-reference",
+      "limitations": "Different denomination and approval policy require an additional package.",
+      "support": "documented"
+    },
+    {
+      "module": "D",
+      "id": "domain-epoch-rotation",
+      "title": "Authorization key and epoch rotation",
+      "categories": [
+        "proxy-authorization",
+        "message-authorization"
+      ],
+      "taxonomy": [
+        "DF-001",
+        "DF-013"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "The reviewed configuration defines signers, domain epoch schedule and invalidation events.",
+      "interfaces": "Domain digest, rotating signer registry and receipt authorization.",
+      "expected": "Use only the current reviewer-approved epoch and preserve authorization state on rejected receipts.",
+      "engines": [
+        "forge"
+      ],
+      "provenance": "https://eips.ethereum.org/EIPS/eip-712",
+      "limitations": "No key rotation benchmark has been admitted.",
+      "support": "documented"
+    },
+    {
+      "module": "M",
+      "id": "governance-expiry-window",
+      "title": "Proposal expiry and cancellation windows",
+      "categories": [
+        "governance-roles"
+      ],
+      "taxonomy": [
+        "DF-001",
+        "DF-009"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Declare local tick, schedule bounds and exact late execution treatment.",
+      "interfaces": "Proposal queue, expiry and cancellation state transitions.",
+      "expected": "Reject expired or cancelled transitions while preserving configuration.",
+      "engines": [
+        "forge",
+        "tlc"
+      ],
+      "provenance": "https://docs.openzeppelin.com/contracts/5.x/governance",
+      "limitations": "Cancellation is exercised in the lifecycle fixture. The expiry boundary needs additional observations.",
+      "support": "documented"
+    },
+    {
+      "module": "O",
+      "id": "receipt-restart-exactly-once",
+      "title": "Local receipt resume and deduplication",
+      "categories": [
+        "local-settlement"
+      ],
+      "taxonomy": [
+        "DF-012",
+        "DF-014"
+      ],
+      "languages": [
+        "Python",
+        "TLA+"
+      ],
+      "assumptions": "An approved commit marker identifies the persisted state. The local process can restart.",
+      "interfaces": "Serialized checkpoint, next receipt and settled state.",
+      "expected": "Reestablish approved state, avoid executing a previously consumed receipt and conserve escrow across restart.",
+      "engines": [
+        "receipt-replay",
+        "tlc"
+      ],
+      "provenance": "https://github.com/cosmos/ibc/tree/main/spec/core/ics-004-channel-and-packet-semantics",
+      "limitations": "Pending a durable checkpoint and restart fixture. No consensus or production finality claim.",
+      "support": "documented"
+    },
+    {
+      "module": "P",
+      "id": "native-admitted-schema-compatibility",
+      "title": "Native accounting framing compatibility",
+      "categories": [
+        "native-accounting"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-015"
+      ],
+      "languages": [
+        "Go",
+        "Rust",
+        "Solidity"
+      ],
+      "assumptions": "Review encoding, overflow semantics, approved operation set and runtime closure.",
+      "interfaces": "Versioned native package input/output and separate immutable package pin.",
+      "expected": "Reject an unsupported encoding and verify the stated invariants through a compatible runtime.",
+      "engines": [
+        "go",
+        "rust",
+        "fraction"
+      ],
+      "provenance": "https://doc.rust-lang.org/std/primitive.u64.html#method.checked_add",
+      "limitations": "Existing fixed Go and Rust batch binaries do not admit arbitrary packages.",
+      "support": "documented"
+    },
+    {
+      "module": "Q",
+      "id": "separate-proof-parameter-provenance",
+      "title": "Proof parameter provenance",
+      "categories": [
+        "proof-circuit"
+      ],
+      "taxonomy": [
+        "DF-013",
+        "DF-015"
+      ],
+      "languages": [
+        "Go",
+        "Circom"
+      ],
+      "assumptions": "The reference vector documents its independently created setup or verifying-key identity.",
+      "interfaces": "Serialized proof, circuit identifier, key fingerprint and public assignment.",
+      "expected": "Verify only with the approved verification parameters and evidence for a distinct protecting setup.",
+      "engines": [
+        "gnark"
+      ],
+      "provenance": "https://docs.gnark.consensys.com/how-to/serialize",
+      "limitations": "Local key mismatch checks do not prove the provenance of a production setup.",
+      "support": "documented"
+    },
+    {
+      "module": "G",
+      "id": "weighted-balance-scale",
+      "title": "Weighted-pool scaling and conservation",
+      "categories": [
+        "weighted-amm"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-007"
+      ],
+      "languages": [
+        "Solidity",
+        "Python"
+      ],
+      "assumptions": "Reviewed reserve units, normalized weights and fee convention are fixed.",
+      "interfaces": "Reserve snapshots before and after the approved weighted transition.",
+      "expected": "Reconcile credited asset amounts and preserve the declared weighted relation within approved tolerances.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://docs-v2.balancer.fi/reference/math/weighted-math.html",
+      "limitations": "Existing abstract 2:1 controls do not establish this implementation-level transition.",
+      "support": "documented"
+    }
+  ]
+}

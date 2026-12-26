@@ -1,0 +1,33 @@
+{
+  "alias": "package",
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/EducationalInsurance.sol"
+    ],
+    "tests": [
+      "contracts/ObserveInsurance.t.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/insurance-sequence.json",
+    "sha256": "770823fb828fcc52f0b48c97e1908f01fe4a57c82ddbb727e98b07668650d849"
+  },
+  "name": "insurance-sequence",
+  "profile": "recorded-relations",
+  "project": "insurance-sequence",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/shared-insurance-sequence",
+  "source_root": "contracts",
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

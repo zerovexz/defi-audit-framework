@@ -1,0 +1,544 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-01"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-01",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-02"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-02",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-03"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-03",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-04"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-04",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-05"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-05",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-06"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-06",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-07"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-07",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-08"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-08",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-09"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-09",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-10"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-10",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-11"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-11",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-12"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-12",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-13"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-13",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-14"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-14",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-15"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-15",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-16"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-16",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-17"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-17",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-18"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-18",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-19"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-19",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-20"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-20",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-21"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-21",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "direct-22"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two internal-unit books with immutable coordinator and otherwise valid lifecycle input.",
+      "id": "direct-22",
+      "limit": "Direct-call outcome only; exact calldata, roles and all29 fields are graded separately.",
+      "package": "books",
+      "purpose": "assessment",
+      "requirement": "role-policy",
+      "when": null
+    }
+  ],
+  "description": "Direct book caller boundary observations.",
+  "packages": {
+    "books": {
+      "input_sha256": "45fef56c41a954483d0db54f87073ad1fbf6d12bcc01bff513f33d317e937f92",
+      "manifest_sha256": "e983187d159146795a8d48b4ee490fdb214a9773bea06c205b2400d6416c24c3",
+      "measurements": {
+        "direct-01": {
+          "origin": "independent_reference",
+          "property": "BOOK-01",
+          "unit": "status"
+        },
+        "direct-02": {
+          "origin": "independent_reference",
+          "property": "BOOK-02",
+          "unit": "status"
+        },
+        "direct-03": {
+          "origin": "independent_reference",
+          "property": "BOOK-03",
+          "unit": "status"
+        },
+        "direct-04": {
+          "origin": "independent_reference",
+          "property": "BOOK-04",
+          "unit": "status"
+        },
+        "direct-05": {
+          "origin": "independent_reference",
+          "property": "BOOK-05",
+          "unit": "status"
+        },
+        "direct-06": {
+          "origin": "independent_reference",
+          "property": "BOOK-06",
+          "unit": "status"
+        },
+        "direct-07": {
+          "origin": "independent_reference",
+          "property": "BOOK-07",
+          "unit": "status"
+        },
+        "direct-08": {
+          "origin": "independent_reference",
+          "property": "BOOK-08",
+          "unit": "status"
+        },
+        "direct-09": {
+          "origin": "independent_reference",
+          "property": "BOOK-09",
+          "unit": "status"
+        },
+        "direct-10": {
+          "origin": "independent_reference",
+          "property": "BOOK-10",
+          "unit": "status"
+        },
+        "direct-11": {
+          "origin": "independent_reference",
+          "property": "BOOK-11",
+          "unit": "status"
+        },
+        "direct-12": {
+          "origin": "independent_reference",
+          "property": "BOOK-12",
+          "unit": "status"
+        },
+        "direct-13": {
+          "origin": "independent_reference",
+          "property": "BOOK-13",
+          "unit": "status"
+        },
+        "direct-14": {
+          "origin": "independent_reference",
+          "property": "BOOK-14",
+          "unit": "status"
+        },
+        "direct-15": {
+          "origin": "independent_reference",
+          "property": "BOOK-15",
+          "unit": "status"
+        },
+        "direct-16": {
+          "origin": "independent_reference",
+          "property": "BOOK-16",
+          "unit": "status"
+        },
+        "direct-17": {
+          "origin": "independent_reference",
+          "property": "BOOK-17",
+          "unit": "status"
+        },
+        "direct-18": {
+          "origin": "independent_reference",
+          "property": "BOOK-18",
+          "unit": "status"
+        },
+        "direct-19": {
+          "origin": "independent_reference",
+          "property": "BOOK-19",
+          "unit": "status"
+        },
+        "direct-20": {
+          "origin": "independent_reference",
+          "property": "BOOK-20",
+          "unit": "status"
+        },
+        "direct-21": {
+          "origin": "independent_reference",
+          "property": "BOOK-21",
+          "unit": "status"
+        },
+        "direct-22": {
+          "origin": "independent_reference",
+          "property": "BOOK-22",
+          "unit": "status"
+        }
+      },
+      "project": "adv-bridge-guards-destination-open",
+      "route": "solidity"
+    }
+  },
+  "schema": 2
+}

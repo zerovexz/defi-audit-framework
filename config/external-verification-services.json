@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "documentation_checked": "2026-12-15",
+  "mode": "offline_reference_registry",
+  "external_execution_enabled": false,
+  "policy": "This registry exposes documentation and scope only. An account, request, spend, or artifact submission needs its own authorization.",
+  "services": [
+    {
+      "id": "osv",
+      "name": "OSV.dev",
+      "capabilities": [
+        "Open-source dependency advisory lookup by public package/version, PURL or commit"
+      ],
+      "browser_access": "Public",
+      "api_access": "Documented keyless query API",
+      "account": "None for public lookups",
+      "credentials": "None",
+      "free_access": "Public advisory queries are free.",
+      "limits": "Numeric service quota unverified. Pagination is documented for large or long-running queries and is not a request allowance.",
+      "billing": "No paid access required for the public query route.",
+      "data_handling": "Submit only approved public package identifiers. Per-request log retention unverified.",
+      "local_alternative": "OSV-Scanner V2 offline with a pinned local advisory database snapshot.",
+      "docs": [
+        "https://google.github.io/osv.dev/quickstart/",
+        "https://google.github.io/osv.dev/post-v1-query/",
+        "https://google.github.io/osv-scanner/usage/offline-mode/"
+      ]
+    },
+    {
+      "id": "github-advisory",
+      "name": "GitHub Advisory Database",
+      "capabilities": [
+        "Public reviewed vulnerability advisories for package ecosystems"
+      ],
+      "browser_access": "Public",
+      "api_access": "Documented GET /advisories supports anonymous and authenticated public requests.",
+      "account": "None for anonymous public access. A GitHub account or GitHub App is used for authenticated limits.",
+      "credentials": "Optional supported GitHub token. The public listing requires no repository permission.",
+      "free_access": "Public advisory access is free.",
+      "limits": "Primary limits 60/hour/IP anonymous, typically 5,000/hour authenticated; secondary limits also apply.",
+      "billing": "No API charge identified for the public route.",
+      "data_handling": "Public advisory IDs or package-ecosystem criteria only. General privacy notice applies; endpoint-specific log retention unverified.",
+      "local_alternative": "Pinned, attribution-preserving GitHub advisory-database snapshot or offline OSV-Scanner cache.",
+      "docs": [
+        "https://docs.github.com/en/rest/security-advisories/global-advisories",
+        "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api",
+        "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+        "https://github.com/github/advisory-database"
+      ]
+    },
+    {
+      "id": "sourcify",
+      "name": "Sourcify",
+      "capabilities": [
+        "Existing verified source, ABI and compiler metadata lookup",
+        "Source-to-bytecode provenance"
+      ],
+      "browser_access": "Public",
+      "api_access": "Documented public v2 chain/address lookup; the API exposes submission separately.",
+      "account": "None for public lookup",
+      "credentials": "None for public lookup",
+      "free_access": "Public lookup is free.",
+      "limits": "Per-client throttling with HTTP 429 and Retry-After; fixed numeric quota unverified.",
+      "billing": "No paid access requirement identified for public lookup.",
+      "data_handling": "Use only publicly referenced chain/address values. Verification upload is a publication operation. Source and compilation artifacts can be public and mirrored or pinned to IPFS. Request-log retention unverified.",
+      "local_alternative": "Pinned Solc or Vyper build and a local bytecode or metadata comparison.",
+      "docs": [
+        "https://docs.sourcify.dev/docs/api/",
+        "https://verify.sourcify.dev/",
+        "https://docs.sourcify.dev/docs/contract-dataset/sourcify-database/",
+        "https://docs.sourcify.dev/docs/repository/download-dataset/"
+      ]
+    },
+    {
+      "id": "etherscan",
+      "name": "Etherscan",
+      "capabilities": [
+        "Lookup of already verified contract source, ABI and compiler metadata"
+      ],
+      "browser_access": "Public contract browser",
+      "api_access": "Documented v2 source endpoint with API-key authentication",
+      "account": "Account required to obtain an API key.",
+      "credentials": "Etherscan v2 API key for the documented query parameter",
+      "free_access": "Free tier covers selected chains and community endpoints. Attribution applies.",
+      "limits": "Free tier 3 requests/second and 100,000/day, subject to supported chains and endpoint access.",
+      "billing": "No free-tier overage. Paid access has plan-specific billing.",
+      "data_handling": "Lookup only for public chain/address values. Privacy policy lists API IP/access logs and metadata. Exact endpoint retention unverified.",
+      "local_alternative": "Local Solc/Forge compilation and ABI comparison, or approved reference artifacts.",
+      "docs": [
+        "https://docs.etherscan.io/api-reference/endpoint/getsourcecode",
+        "https://docs.etherscan.io/set-up-your-api-key",
+        "https://docs.etherscan.io/rate-limits",
+        "https://etherscan.io/apis",
+        "https://etherscan.io/privacyPolicy"
+      ]
+    },
+    {
+      "id": "certora-classic",
+      "name": "Certora classic cloud Prover",
+      "capabilities": [
+        "Cloud verification of reviewed contract rules and formal specifications"
+      ],
+      "browser_access": "Account dashboard for quotas and results",
+      "api_access": "Classic Prover uses authenticated vendor CLI. The published Runs API v2 is a separate interface for paid AI products.",
+      "account": "Certora user and organization with Prover permission",
+      "credentials": "Organization API key with Use Certora Prover permission, configured as CERTORAKEY (CLI 8.20+).",
+      "free_access": "Documented default 2,000 monthly UTC verification minutes each for personal and organization allowance. Smaller available remainder governs.",
+      "limits": "Usual 120-minute reservation. Confirm the dashboard's account-specific quota and terms before any job.",
+      "billing": "The billable portion may require prepaid funds. Actual rate comes from the dashboard, not documentation examples.",
+      "data_handling": "Cloud submission uploads project artifacts. Terms allow stated uses of Customer Data after engagement without a fixed term. Deletion requests may leave a compliance archive copy. Separate explicit upload and spend authority is required.",
+      "local_alternative": "Local Why3 and Z3 for approved formal scopes, plus Forge observations.",
+      "docs": [
+        "https://app.certora.com/docs/certora-prover",
+        "https://app.certora.com/docs/api-reference",
+        "https://docs.certora.com/en/latest/docs/prover/cli/options.html",
+        "https://www.certora.com/terms"
+      ]
+    }
+  ]
+}

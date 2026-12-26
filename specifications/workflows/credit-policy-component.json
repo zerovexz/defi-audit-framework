@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/credit-policy-component.json",
+    "sha256": "181155b3dd9fbceab143f6a08b6e936b36c69bc2eeed797a17f78d5a0a9208d4"
+  },
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "21cc656e63e86a7afec654c1a5a452f8dc975d6812e440b0f1f5071e8413cedc",
+      "mode": "execute",
+      "source": "assessments/credit-policy-component"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

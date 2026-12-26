@@ -1,0 +1,136 @@
+{
+  "schema": 9,
+  "checks": [
+    {
+      "property": "P25-ROLE-EARLY-RATE",
+      "symbol": "applyChange",
+      "requirement": null,
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "A supplied clock, a three-tick delay, five-tick expiration and a shared delegation authority."
+    },
+    {
+      "property": "P25-ROLE-EARLY-RESERVE",
+      "symbol": "applyChange",
+      "requirement": null,
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "A supplied clock, a three-tick delay, five-tick expiration and a shared delegation authority."
+    },
+    {
+      "property": "P25-ROLE-REVOKED-RATE",
+      "symbol": "applyChange",
+      "requirement": null,
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "A supplied clock, a three-tick delay, five-tick expiration and a shared delegation authority."
+    },
+    {
+      "property": "P25-ROLE-REVOKED-RESERVE",
+      "symbol": "applyChange",
+      "requirement": null,
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "A supplied clock, a three-tick delay, five-tick expiration and a shared delegation authority."
+    },
+    {
+      "property": "P25-ROLE-REVOKED-RATE-VALUE",
+      "symbol": "rate",
+      "requirement": null,
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "A supplied clock, a three-tick delay, five-tick expiration and a shared delegation authority."
+    },
+    {
+      "property": "P25-ROLE-REVOKED-RESERVE-VALUE",
+      "symbol": "reserve",
+      "requirement": null,
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "A supplied clock, a three-tick delay, five-tick expiration and a shared delegation authority."
+    },
+    {
+      "property": "P25-ROLE-OLD-RATE-INVALID",
+      "symbol": "applyChange",
+      "requirement": null,
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "A supplied clock, a three-tick delay, five-tick expiration and a shared delegation authority."
+    },
+    {
+      "property": "P25-ROLE-OLD-RESERVE-INVALID",
+      "symbol": "applyChange",
+      "requirement": null,
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "A supplied clock, a three-tick delay, five-tick expiration and a shared delegation authority."
+    },
+    {
+      "property": "P25-ROLE-NEW-RATE-ACCEPT",
+      "symbol": "applyChange",
+      "requirement": null,
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "A supplied clock, a three-tick delay, five-tick expiration and a shared delegation authority."
+    },
+    {
+      "property": "P25-ROLE-NEW-RESERVE-ACCEPT",
+      "symbol": "applyChange",
+      "requirement": null,
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "A supplied clock, a three-tick delay, five-tick expiration and a shared delegation authority."
+    },
+    {
+      "property": "P25-ROLE-NEW-RATE-VALUE",
+      "symbol": "rate",
+      "requirement": null,
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "A supplied clock, a three-tick delay, five-tick expiration and a shared delegation authority."
+    },
+    {
+      "property": "P25-ROLE-NEW-RESERVE-VALUE",
+      "symbol": "reserve",
+      "requirement": null,
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "A supplied clock, a three-tick delay, five-tick expiration and a shared delegation authority."
+    },
+    {
+      "property": "P25-ROLE-REPEAT-RATE-REJECT",
+      "symbol": "applyChange",
+      "requirement": null,
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "A supplied clock, a three-tick delay, five-tick expiration and a shared delegation authority."
+    },
+    {
+      "property": "P25-ROLE-EXPIRED-RESERVE-REJECT",
+      "symbol": "applyChange",
+      "requirement": null,
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "A supplied clock, a three-tick delay, five-tick expiration and a shared delegation authority."
+    },
+    {
+      "property": "P25-ROLE-EXPIRED-RESERVE-UNCHANGED",
+      "symbol": "reserve",
+      "requirement": null,
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "A supplied clock, a three-tick delay, five-tick expiration and a shared delegation authority."
+    },
+    {
+      "property": "P25-ROLE-NEW-EPOCH",
+      "symbol": "epochs",
+      "requirement": null,
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "A supplied clock, a three-tick delay, five-tick expiration and a shared delegation authority."
+    }
+  ],
+  "limitations": [
+    "Fixed trusted fixture clock and one administration role. The two components have separately hashed sources and depend on the same designation registry."
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "schema": 3,
+  "checks": [
+    {
+      "property": "F14-SURPLUS",
+      "symbol": "settle",
+      "requirement": "lending-loss-waterfall",
+      "assumptions": "After satisfying debt from proceeds, the residual belongs to the modeled borrower.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F14-SURPLUS-RESERVE",
+      "symbol": "settle",
+      "requirement": "lending-loss-waterfall",
+      "assumptions": "A surplus requires no insurance reserve consumption.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F14-SURPLUS-UNCOVERED",
+      "symbol": "settle",
+      "requirement": "lending-loss-waterfall",
+      "assumptions": "No uncovered amount is recorded in a surplus case.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F14-INSURED-RESERVE",
+      "symbol": "settle",
+      "requirement": "lending-loss-waterfall",
+      "assumptions": "Deduct the approved collateral shortfall from the reserve only once.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F14-INSURED-UNCOVERED",
+      "symbol": "settle",
+      "requirement": "lending-loss-waterfall",
+      "assumptions": "Insurance sufficient for the modeled shortfall leaves no uncovered amount.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F14-EXHAUSTED-RESERVE",
+      "symbol": "settle",
+      "requirement": "lending-loss-waterfall",
+      "assumptions": "The finite reserve is capped at its reviewed balance.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F14-UNCOVERED",
+      "symbol": "settle",
+      "requirement": "division-rounding",
+      "assumptions": "Fifty-seven units at 139 cents yield 79 whole units. With 14 reserves, residual is debt less 93.",
+      "operator": "difference_of_sum",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F14-RECONCILED",
+      "symbol": "settle",
+      "requirement": "lending-loss-waterfall",
+      "assumptions": "Independently rounded conversion and insurance plus uncovered amount reconcile to principal.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F14-ONCE",
+      "symbol": "settle",
+      "requirement": "lending-loss-waterfall",
+      "assumptions": "The admitted accounting operation is applied only once.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F14-ZERO-PRICE",
+      "symbol": "settle",
+      "requirement": "lending-loss-waterfall",
+      "assumptions": "An unavailable or inadmissible approved quote does not close the account.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F14-OPEN-STATE",
+      "symbol": "settle",
+      "requirement": "lending-loss-waterfall",
+      "assumptions": "Rejected valuation does not transition the settled marker.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F14-REJECTED-RESERVE",
+      "symbol": "settle",
+      "requirement": "lending-loss-waterfall",
+      "assumptions": "Rejected valuation does not consume any reserve.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "One synthetic loan closeout with explicit collateral-unit prices, floor conversion, and one bounded reserve account.",
+    "No live pricing, auctions, trading, token handling, or general liquidation eligibility guarantee."
+  ]
+}

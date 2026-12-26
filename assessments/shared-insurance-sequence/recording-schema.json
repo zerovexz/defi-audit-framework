@@ -1,0 +1,386 @@
+{
+  "checks": [
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-1",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-2",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-3",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-4",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-5",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-6",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-7",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-8",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-9",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-10",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-11",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-12",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-13",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-14",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-15",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-16",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-17",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-18",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-19",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-20",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-21",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-22",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-23",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-24",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-25",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-26",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-27",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-28",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-29",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-30",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-31",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-32",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-33",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-34",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-35",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-36",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-37",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-38",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-39",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-40",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-41",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-42",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-43",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-44",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-45",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-46",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-47",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-48",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-49",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-50",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-51",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-52",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-53",
+      "symbol": "test_RecordObservations"
+    },
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "INSURE-54",
+      "symbol": "test_RecordObservations"
+    }
+  ],
+  "limitations": [
+    "Recorder operands do not define financial expectations."
+  ],
+  "schema": 1
+}

@@ -1,0 +1,192 @@
+{
+  "schema": 8,
+  "checks": [
+    {
+      "property": "G19-EXACT-OUTPUT",
+      "symbol": "swap",
+      "requirement": "weighted-trade-output-bound",
+      "operator": "weighted_floor",
+      "assumptions": "Two reserves, 2:1 weights and fixed net input of 97.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-IN-RESERVE",
+      "symbol": "reserveIn",
+      "requirement": "weighted-lp-fee-conservation",
+      "operator": "difference",
+      "assumptions": "The gross input is credited less the separately allocated fee.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-OUT-RESERVE",
+      "symbol": "reserveOut",
+      "requirement": "weighted-trade-output-bound",
+      "operator": "difference",
+      "assumptions": "The output debit equals the independently calculated first output.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-FEE",
+      "symbol": "feesAccrued",
+      "requirement": "weighted-lp-fee-conservation",
+      "operator": "floor_mul_div",
+      "assumptions": "Ten percent of 107 rounds down in input base units.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-FIRST-LP",
+      "symbol": "firstLp",
+      "requirement": "weighted-lp-fee-conservation",
+      "operator": "floor_mul_div",
+      "assumptions": "The first LP receives three fifths of the initial fee.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-SECOND-LP",
+      "symbol": "secondLp",
+      "requirement": "weighted-lp-fee-conservation",
+      "operator": "difference",
+      "assumptions": "The second LP receives the initial fee less the first allocation.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-CUSTODY",
+      "symbol": "custodyIn",
+      "requirement": "weighted-lp-fee-conservation",
+      "operator": "sum",
+      "assumptions": "Gross deposited input is reflected in the reserve plus fees.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-SECOND-OUTPUT",
+      "symbol": "swap",
+      "requirement": "weighted-trade-output-bound",
+      "operator": "weighted_floor",
+      "assumptions": "Second trade starts at the independently calculated post-trade reserves.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-CUMULATIVE-FEE",
+      "symbol": "feesAccrued",
+      "requirement": "weighted-lp-fee-conservation",
+      "operator": "sum",
+      "assumptions": "Four additionally accrued fee units carry forward the first ten units.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-CUMULATIVE-LP-A",
+      "symbol": "firstLp",
+      "requirement": "weighted-lp-fee-conservation",
+      "operator": "sum",
+      "assumptions": "The first LP receives two further units, rounding down per trade.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-CUMULATIVE-LP-B",
+      "symbol": "secondLp",
+      "requirement": "weighted-lp-fee-conservation",
+      "operator": "sum",
+      "assumptions": "The second LP receives the two-unit residual on the second trade.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-CUMULATIVE-IN",
+      "symbol": "reserveIn",
+      "requirement": "weighted-lp-fee-conservation",
+      "operator": "sum",
+      "assumptions": "The second net input adds 45 units to the prior input reserve.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-CUMULATIVE-OUT",
+      "symbol": "reserveOut",
+      "requirement": "weighted-trade-output-bound",
+      "operator": "difference",
+      "assumptions": "The independently determined second output is debited from the prior reserve.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-CUMULATIVE-CUSTODY",
+      "symbol": "custodyIn",
+      "requirement": "weighted-lp-fee-conservation",
+      "operator": "sum",
+      "assumptions": "The second gross input adds 49 units to initial custody plus first deposit.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-REJECT-MINIMUM",
+      "symbol": "swap",
+      "requirement": "weighted-trade-output-bound",
+      "operator": "equal",
+      "assumptions": "A minimum exceeding output must cause a revert.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-REJECT-IN",
+      "symbol": "reserveIn",
+      "requirement": "weighted-lp-fee-conservation",
+      "operator": "equal",
+      "assumptions": "The opposed minimum case preserves the input reserve.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-REJECT-OUT",
+      "symbol": "reserveOut",
+      "requirement": "weighted-trade-output-bound",
+      "operator": "equal",
+      "assumptions": "The opposed minimum case preserves the output reserve.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-REJECT-FEE",
+      "symbol": "feesAccrued",
+      "requirement": "weighted-lp-fee-conservation",
+      "operator": "equal",
+      "assumptions": "The opposed minimum case adds no fee liabilities.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-REJECT-FIRST-LP",
+      "symbol": "firstLp",
+      "requirement": "weighted-lp-fee-conservation",
+      "operator": "equal",
+      "assumptions": "The opposed minimum case leaves the first LP unchanged.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-REJECT-SECOND-LP",
+      "symbol": "secondLp",
+      "requirement": "weighted-lp-fee-conservation",
+      "operator": "equal",
+      "assumptions": "The opposed minimum case leaves the second LP unchanged.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-REJECT-CUSTODY",
+      "symbol": "custodyIn",
+      "requirement": "weighted-lp-fee-conservation",
+      "operator": "equal",
+      "assumptions": "The opposed minimum case accepts no additional deposit.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-ZERO-FEE-OUTPUT",
+      "symbol": "swap",
+      "requirement": "weighted-trade-output-bound",
+      "operator": "weighted_floor",
+      "assumptions": "A small zero-fee point has an integer invariant boundary.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G19-ZERO-FEE-LEDGER",
+      "symbol": "feesAccrued",
+      "requirement": "weighted-lp-fee-conservation",
+      "operator": "equal",
+      "assumptions": "The zero-fee case accrues no LP debt.",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Synthetic fixed two-coin pool, one input direction, fixed LP weights, integer reserves and no external token calls."
+  ]
+}

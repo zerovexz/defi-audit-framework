@@ -1,0 +1,356 @@
+{
+  "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+  "contract": "Market",
+  "entry": "contracts/Market.sol",
+  "hints": [
+    "keeper",
+    "quote"
+  ],
+  "name": "fresh-perpetual",
+  "observations": [
+    {
+      "args": [],
+      "at": "opening",
+      "expected": 9,
+      "method": "mark()",
+      "name": "registered-mark",
+      "requirement": "oracle-source-validation",
+      "target": "feed",
+      "unit": "quote-unit"
+    },
+    {
+      "args": [],
+      "at": "opening",
+      "expected": 1,
+      "method": "round()",
+      "name": "registered-round",
+      "requirement": "oracle-source-validation",
+      "target": "feed",
+      "unit": "count"
+    },
+    {
+      "args": [],
+      "at": "record",
+      "expected": 1,
+      "method": null,
+      "name": "record-ok",
+      "requirement": "oracle-source-validation",
+      "target": "main",
+      "unit": "status"
+    },
+    {
+      "args": [],
+      "at": "record",
+      "expected": 9,
+      "method": "mark()",
+      "name": "recorded-mark",
+      "requirement": "oracle-source-validation",
+      "target": "main",
+      "unit": "quote-unit"
+    },
+    {
+      "args": [],
+      "at": "record",
+      "expected": 1,
+      "method": "round()",
+      "name": "recorded-round",
+      "requirement": "oracle-source-validation",
+      "target": "main",
+      "unit": "count"
+    },
+    {
+      "args": [],
+      "at": "other",
+      "expected": 0,
+      "method": null,
+      "name": "other-rejected",
+      "requirement": "oracle-source-validation",
+      "target": "main",
+      "unit": "status"
+    },
+    {
+      "args": [],
+      "at": "other",
+      "expected": 9,
+      "method": "mark()",
+      "name": "other-mark",
+      "requirement": "oracle-source-validation",
+      "target": "main",
+      "unit": "quote-unit"
+    },
+    {
+      "args": [],
+      "at": "other",
+      "expected": 1,
+      "method": "round()",
+      "name": "other-round",
+      "requirement": "oracle-source-validation",
+      "target": "main",
+      "unit": "count"
+    },
+    {
+      "args": [],
+      "at": "fund",
+      "expected": 1,
+      "method": null,
+      "name": "fund-ok",
+      "requirement": "signed-accounting",
+      "target": "main",
+      "unit": "status"
+    },
+    {
+      "args": [],
+      "at": "fund",
+      "expected": 17,
+      "method": "margin()",
+      "name": "fund-margin",
+      "requirement": "signed-accounting",
+      "target": "main",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "fund",
+      "expected": 103,
+      "method": "reserve()",
+      "name": "fund-reserve",
+      "requirement": "signed-accounting",
+      "target": "main",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "wrong-round",
+      "expected": 0,
+      "method": null,
+      "name": "round-rejected",
+      "requirement": "oracle-source-validation",
+      "target": "main",
+      "unit": "status"
+    },
+    {
+      "args": [],
+      "at": "wrong-round",
+      "expected": 17,
+      "method": "margin()",
+      "name": "kept-margin",
+      "requirement": "signed-accounting",
+      "target": "main",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "wrong-round",
+      "expected": 103,
+      "method": "reserve()",
+      "name": "kept-reserve",
+      "requirement": "signed-accounting",
+      "target": "main",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "wrong-round",
+      "expected": 0,
+      "method": "creditTotal()",
+      "name": "kept-credit",
+      "requirement": "signed-accounting",
+      "target": "main",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "close",
+      "expected": 1,
+      "method": null,
+      "name": "close-ok",
+      "requirement": "signed-accounting",
+      "target": "main",
+      "unit": "status"
+    },
+    {
+      "args": [],
+      "at": "close",
+      "expected": 107,
+      "method": "reserve()",
+      "name": "closed-reserve",
+      "requirement": "signed-accounting",
+      "target": "main",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "close",
+      "expected": 0,
+      "method": "margin()",
+      "name": "closed-margin",
+      "requirement": "signed-accounting",
+      "target": "main",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "close",
+      "expected": 11,
+      "method": "traderPayout()",
+      "name": "paid-trader",
+      "requirement": "signed-accounting",
+      "target": "main",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [
+        7
+      ],
+      "at": "close",
+      "expected": 2,
+      "method": "keeperCredit(uint256)",
+      "name": "paid-keeper",
+      "requirement": "signed-accounting",
+      "target": "main",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [
+        8
+      ],
+      "at": "close",
+      "expected": 0,
+      "method": "keeperCredit(uint256)",
+      "name": "other-keeper",
+      "requirement": "signed-accounting",
+      "target": "main",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "close",
+      "expected": 2,
+      "method": "creditTotal()",
+      "name": "keeper-total",
+      "requirement": "signed-accounting",
+      "target": "main",
+      "unit": "cash-unit"
+    },
+    {
+      "args": [],
+      "at": "close",
+      "expected": 1,
+      "method": "closed()",
+      "name": "position-closed",
+      "requirement": "signed-accounting",
+      "target": "main",
+      "unit": "status"
+    }
+  ],
+  "policy": {
+    "path": "specifications/financial/fresh-source-transfer.md",
+    "sha256": "0d707b9d5220c9875bb9c0a5ca66c687d454ac9edeca92675abcfd9a6a4cbcea"
+  },
+  "relations": [
+    {
+      "facts": [
+        "registered-mark",
+        "recorded-mark"
+      ],
+      "name": "mark-matches-registry",
+      "requirement": "oracle-source-validation",
+      "template": "rollback",
+      "total": null,
+      "unit": "quote-unit"
+    },
+    {
+      "facts": [
+        "registered-round",
+        "recorded-round"
+      ],
+      "name": "round-matches-registry",
+      "requirement": "oracle-source-validation",
+      "template": "rollback",
+      "total": null,
+      "unit": "count"
+    },
+    {
+      "facts": [
+        "fund-reserve",
+        "kept-reserve"
+      ],
+      "name": "bad-round-cash-rollback",
+      "requirement": "signed-accounting",
+      "template": "rollback",
+      "total": null,
+      "unit": "cash-unit"
+    },
+    {
+      "facts": [
+        "keeper-total",
+        "paid-keeper",
+        "other-keeper"
+      ],
+      "name": "keeper-attribution",
+      "requirement": "signed-accounting",
+      "template": "partition",
+      "total": null,
+      "unit": "cash-unit"
+    },
+    {
+      "facts": [
+        "closed-margin",
+        "closed-reserve",
+        "paid-trader",
+        "paid-keeper",
+        "other-keeper"
+      ],
+      "name": "close-conserved",
+      "requirement": "signed-accounting",
+      "template": "conservation",
+      "total": 120,
+      "unit": "cash-unit"
+    }
+  ],
+  "schema": 1,
+  "scope": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+  "source": "assessments/fresh-perpetual",
+  "steps": [
+    {
+      "args": [
+        1
+      ],
+      "id": "record",
+      "method": "record(uint256)"
+    },
+    {
+      "args": [
+        2
+      ],
+      "id": "other",
+      "method": "record(uint256)"
+    },
+    {
+      "args": [
+        3
+      ],
+      "id": "fund",
+      "method": "funding(uint256)"
+    },
+    {
+      "args": [
+        7,
+        2
+      ],
+      "id": "wrong-round",
+      "method": "settle(uint256,uint256)"
+    },
+    {
+      "args": [
+        7,
+        1
+      ],
+      "id": "close",
+      "method": "settle(uint256,uint256)"
+    }
+  ],
+  "targets": {
+    "feed": "observedFeed()"
+  }
+}

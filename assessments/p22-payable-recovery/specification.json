@@ -1,0 +1,136 @@
+{
+  "schema": 8,
+  "checks": [
+    {
+      "property": "B22-OPEN-PENDING",
+      "symbol": "pending",
+      "requirement": "token-transfer-outcome",
+      "assumptions": "The reviewed payable opens with 37 outstanding units.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B22-OPEN-RESERVE",
+      "symbol": "token",
+      "requirement": "token-transfer-outcome",
+      "assumptions": "The client opens with 211 units of token funding.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B22-OPEN-PAYEE",
+      "symbol": "token",
+      "requirement": "token-transfer-outcome",
+      "assumptions": "The recipient already holds nine ordinary token units.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B22-FALSE-REJECT",
+      "symbol": "pay",
+      "requirement": "token-transfer-outcome",
+      "assumptions": "An explicit false return must reject the settlement call.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B22-FALSE-PENDING",
+      "symbol": "pending",
+      "requirement": "token-transfer-outcome",
+      "assumptions": "Token failure must preserve the original payable.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B22-FALSE-RESERVE",
+      "symbol": "token",
+      "requirement": "token-transfer-outcome",
+      "assumptions": "Token failure must leave the client token balance intact.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B22-FALSE-PAYEE",
+      "symbol": "token",
+      "requirement": "token-transfer-outcome",
+      "assumptions": "Token failure must deliver no units to the recipient.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B22-RETRY-ACCEPT",
+      "symbol": "pay",
+      "requirement": "token-transfer-outcome",
+      "assumptions": "The same payable can settle after changing only the token outcome.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B22-RETRY-PENDING",
+      "symbol": "pending",
+      "requirement": "token-transfer-outcome",
+      "assumptions": "Accepted settlement consumes the full pending claim.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B22-RETRY-RESERVE",
+      "symbol": "token",
+      "requirement": "token-transfer-outcome",
+      "assumptions": "The client is debited exactly the outstanding amount.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B22-RETRY-PAYEE",
+      "symbol": "token",
+      "requirement": "token-transfer-outcome",
+      "assumptions": "The recipient is credited exactly the outstanding amount.",
+      "operator": "sum",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B22-CONSERVATION",
+      "symbol": "token",
+      "requirement": "token-transfer-outcome",
+      "assumptions": "Funding plus recipient balances preserve total token units.",
+      "operator": "sum",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B22-REPLAY-REJECT",
+      "symbol": "pay",
+      "requirement": "token-transfer-outcome",
+      "assumptions": "The same claim cannot settle a second time.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B22-REPLAY-RESERVE",
+      "symbol": "token",
+      "requirement": "token-transfer-outcome",
+      "assumptions": "A repeated settlement leaves the post-payment client balance intact.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B22-REPLAY-PAYEE",
+      "symbol": "token",
+      "requirement": "token-transfer-outcome",
+      "assumptions": "A repeated settlement delivers no extra units.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B22-REPLAY-PENDING",
+      "symbol": "pending",
+      "requirement": "token-transfer-outcome",
+      "assumptions": "A repeated settlement creates no liability.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "One approved synchronous payment and one explicit false-return token followed by an ordinary successful retry."
+  ]
+}

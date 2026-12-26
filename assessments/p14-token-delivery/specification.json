@@ -1,0 +1,177 @@
+{
+  "schema": 3,
+  "checks": [
+    {
+      "property": "B14-CREDIT-NET",
+      "symbol": "deposit",
+      "requirement": "token-fee-delivery",
+      "assumptions": "The deposit credits only delivered units after the fixture's ten-percent fee.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-INITIAL-SHARES",
+      "symbol": "deposit",
+      "requirement": "token-fee-delivery",
+      "assumptions": "First issuance prices each delivered unit at one initial share.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-USER-DEBIT",
+      "symbol": "deposit",
+      "requirement": "token-fee-delivery",
+      "assumptions": "Requested units are debited before the remaining net delivery is booked.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-MIN-SHARES",
+      "symbol": "deposit",
+      "requirement": "token-fee-delivery",
+      "assumptions": "A minimum exceeding delivered share credit rejects the complete operation.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-BALANCE-ROLLBACK",
+      "symbol": "deposit",
+      "requirement": "token-fee-delivery",
+      "assumptions": "Deposit rejection preserves vault token balance.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-ALLOWANCE-ROLLBACK",
+      "symbol": "deposit",
+      "requirement": "token-fee-delivery",
+      "assumptions": "Deposit rejection does not consume any additional allowance.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-SHARE-ROLLBACK",
+      "symbol": "deposit",
+      "requirement": "token-fee-delivery",
+      "assumptions": "Deposit rejection preserves the outstanding shareholder liability.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-MIN-RECEIPT",
+      "symbol": "redeem",
+      "requirement": "token-fee-delivery",
+      "assumptions": "A redemption minimum is measured at the holder after the fee.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-RECEIPT-ROLLBACK",
+      "symbol": "redeem",
+      "requirement": "token-fee-delivery",
+      "assumptions": "Rejected redemption preserves the holder token balance.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-BURN-ROLLBACK",
+      "symbol": "redeem",
+      "requirement": "token-fee-delivery",
+      "assumptions": "Rejected redemption preserves the issued shares.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-REDEEM-NET",
+      "symbol": "redeem",
+      "requirement": "token-fee-delivery",
+      "assumptions": "Observed token receipt equals the net quantity after the declared fee.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-REDEEM-DEBIT",
+      "symbol": "redeem",
+      "requirement": "token-fee-delivery",
+      "assumptions": "Gross delivery is debited from the vault before fee treatment.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-REDEEM-BURN",
+      "symbol": "redeem",
+      "requirement": "token-fee-delivery",
+      "assumptions": "The successful redemption consumes exactly the submitted shares.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-SUPPLY-RECONCILES",
+      "symbol": "redeem",
+      "requirement": "token-fee-delivery",
+      "assumptions": "Original units less the declared deposit and redemption fees equal token supply.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-REBASE-ASSETS",
+      "symbol": "deposit",
+      "requirement": "token-rebase-shares",
+      "assumptions": "A scale of two doubles the asset balance without changing raw units.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-REBASE-SHARES",
+      "symbol": "deposit",
+      "requirement": "token-rebase-shares",
+      "assumptions": "A scale change does not mint or burn existing shares.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-POST-REBASE-PRICING",
+      "symbol": "deposit",
+      "requirement": "token-rebase-shares",
+      "assumptions": "The next gross one-hundred-and-twenty units issue sixty shares under the declared current share price.",
+      "operator": "sum",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-SHARE-LEDGER",
+      "symbol": "deposit",
+      "requirement": "token-rebase-shares",
+      "assumptions": "Total holder shares reconcile the pre-rebase and post-rebase issuance.",
+      "operator": "sum",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-POST-REBASE-ASSETS",
+      "symbol": "redeem",
+      "requirement": "token-rebase-shares",
+      "assumptions": "Gross redemption debits seventy current units from total vault assets.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-POST-REBASE-BURN",
+      "symbol": "redeem",
+      "requirement": "token-rebase-shares",
+      "assumptions": "The successful post-rebase redemption burns thirty-five shares.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "B14-REBASE-CONSERVATION",
+      "symbol": "redeem",
+      "requirement": "token-rebase-shares",
+      "assumptions": "Holder and vault balances add to the rebased token supply.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Single fixed fee and controlled inter-operation rebase, with integer token units and proportional floor rounding.",
+    "Standard returned boolean on the project-owned tokens; arbitrary callbacks and zero-backed share supply are outside this fixture."
+  ]
+}

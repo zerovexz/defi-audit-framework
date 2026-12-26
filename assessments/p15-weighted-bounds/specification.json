@@ -1,0 +1,73 @@
+{
+  "schema": 4,
+  "checks": [
+    {
+      "property": "G15-IDENTICAL",
+      "requirement": "weighted-balance-scale",
+      "symbol": "pairedReserve",
+      "assumptions": "An unchanged first reserve preserves the second reserve.",
+      "operator": "ceil_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G15-EXACT",
+      "requirement": "weighted-balance-scale",
+      "symbol": "pairedReserve",
+      "assumptions": "An exact quotient gives the integer minimum without an extra unit.",
+      "operator": "ceil_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G15-FRACTIONAL",
+      "requirement": "weighted-balance-scale",
+      "symbol": "pairedReserve",
+      "assumptions": "The independently specified paired reserve rounds upward.",
+      "operator": "ceil_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G15-UPPER-PRODUCT",
+      "requirement": "weighted-balance-scale",
+      "symbol": "pairedReserve",
+      "assumptions": "The reviewed ceiling point produces a product of 8,450, at least the invariant of 8,343.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G15-LOWER-PRODUCT",
+      "requirement": "weighted-balance-scale",
+      "symbol": "pairedReserve",
+      "assumptions": "One smaller unit produces 8,281, below the invariant of 8,343.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G15-WIDTH",
+      "requirement": "weighted-balance-scale",
+      "symbol": "pairedReserve",
+      "assumptions": "Checked integer products retain a maximum uint64 reserve when neither reserve changes.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G15-CONTRACTION-REJECTED",
+      "requirement": "weighted-balance-scale",
+      "symbol": "pairedReserve",
+      "assumptions": "The fixture requires an unchanged or increased first reserve.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G15-EMPTY-REJECTED",
+      "requirement": "weighted-balance-scale",
+      "symbol": "pairedReserve",
+      "assumptions": "A zero reserve is outside the stated mathematical domain.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Fixed 2:1 weights and positive normalized integer reserves. No fees, rebalances, trading or optimization.",
+    "Controlled snapshots only. No variable weights or floating-point market comparison."
+  ]
+}

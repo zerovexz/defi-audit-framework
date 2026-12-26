@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/integrated-n769.json",
+    "sha256": "546b7ba27b3919b970daf75eaff61955bb46df641af929abab13271cc624093c"
+  },
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "31e95c45ee654da1b61f8dbc513548bc73767399a92dc3a5503617bbdceb50d8",
+      "mode": "execute",
+      "source": "assessments/integrated-n769"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

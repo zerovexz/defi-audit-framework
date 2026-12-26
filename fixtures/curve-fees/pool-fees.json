@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "profile": "balanced-two-reserve-fixed-fee",
+  "cases": [
+    {
+      "id": "zero-fee",
+      "reserve": 1000000,
+      "amp": 40,
+      "amount": 20001,
+      "coin": 0,
+      "fee": 0,
+      "admin": 0
+    },
+    {
+      "id": "half-admin",
+      "reserve": 1000000,
+      "amp": 40,
+      "amount": 50000,
+      "coin": 0,
+      "fee": 4000000,
+      "admin": 5000000000
+    },
+    {
+      "id": "reverse-rounded-fees",
+      "reserve": 1000000,
+      "amp": 80,
+      "amount": 31333,
+      "coin": 1,
+      "fee": 41000000,
+      "admin": 2500000000
+    },
+    {
+      "id": "all-fees-admin",
+      "reserve": 1500000,
+      "amp": 120,
+      "amount": 46001,
+      "coin": 1,
+      "fee": 12000000,
+      "admin": 10000000000
+    }
+  ]
+}

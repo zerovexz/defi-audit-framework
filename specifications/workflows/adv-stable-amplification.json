@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/adv-stable-amplification.json",
+    "sha256": "62670b6b4b69b31b7a3b37baf056081caa307a77d456eb44fb0d1e74b4f2ad10"
+  },
+  "description": "Approved educational stable-pool liquidity transitions.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "1edabeae13da83eb94ff5cbe884e827024b5ecc2c872df1080d3ef44e2f7ef88",
+      "mode": "execute",
+      "source": "assessments/adv-stable-amplification"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Production Curve, arbitrary amplification/rates/assets, full closure, live prices and economic robustness."
+  ]
+}

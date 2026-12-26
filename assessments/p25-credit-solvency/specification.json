@@ -1,0 +1,400 @@
+{
+  "schema": 9,
+  "checks": [
+    {
+      "property": "P25-SOLVENCY-DEPOSIT-COLLATERAL",
+      "requirement": null,
+      "symbol": "posted",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SOLVENCY-INITIAL-DEBT",
+      "requirement": null,
+      "symbol": "debt",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SOLVENCY-WITHDRAW-REJECT",
+      "requirement": null,
+      "symbol": "withdraw",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SOLVENCY-REJECTED-COLLATERAL",
+      "requirement": null,
+      "symbol": "posted",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SOLVENCY-REJECTED-WALLET",
+      "requirement": null,
+      "symbol": "wallet",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SOLVENCY-WITHDRAW-COLLATERAL",
+      "requirement": null,
+      "symbol": "posted",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SOLVENCY-WITHDRAW-WALLET",
+      "requirement": null,
+      "symbol": "wallet",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SOLVENCY-REALLOC-REJECT",
+      "requirement": null,
+      "symbol": "reallocate",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SOLVENCY-REALLOC-REJECT-RESERVE",
+      "requirement": null,
+      "symbol": "reservedCollateral",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SOLVENCY-REALLOC-REJECT-POSTED",
+      "requirement": null,
+      "symbol": "posted",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SOLVENCY-REALLOC-POSTED",
+      "requirement": null,
+      "symbol": "posted",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SOLVENCY-REALLOC-RESERVE",
+      "requirement": null,
+      "symbol": "reservedCollateral",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SOLVENCY-AT-LIMIT",
+      "requirement": null,
+      "symbol": "limit",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SOLVENCY-LIVE-DEBT",
+      "requirement": null,
+      "symbol": "debt",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-ORACLE-FALLBACK-VALUATION",
+      "requirement": null,
+      "symbol": "value",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-ORACLE-STALE-REQUEST",
+      "requirement": null,
+      "symbol": "withdraw",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-ORACLE-STALE-POSTED",
+      "requirement": null,
+      "symbol": "posted",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-ORACLE-STALE-WALLET",
+      "requirement": null,
+      "symbol": "wallet",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-ORACLE-STALE-DEBT",
+      "requirement": null,
+      "symbol": "debt",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-ORACLE-RECOVERED-VALUATION",
+      "requirement": null,
+      "symbol": "value",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-ORACLE-RECOVERED-POSTED",
+      "requirement": null,
+      "symbol": "posted",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-ORACLE-RECOVERED-WALLET",
+      "requirement": null,
+      "symbol": "wallet",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-ORACLE-RECOVERED-DEBT",
+      "requirement": null,
+      "symbol": "debt",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-OPEN-BUYER",
+      "requirement": null,
+      "symbol": "buyerCash",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-OPEN-LENDER",
+      "requirement": null,
+      "symbol": "lenderCash",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-OPEN-RESERVE",
+      "requirement": null,
+      "symbol": "reserveCash",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-OPEN-SURPLUS",
+      "requirement": null,
+      "symbol": "borrowerSurplus",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-STALE-REJECT",
+      "requirement": null,
+      "symbol": "close",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-STALE-DEBT",
+      "requirement": null,
+      "symbol": "debt",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-VALUATION-REJECT",
+      "requirement": null,
+      "symbol": "close",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-PRE-CLOSE-POSTED",
+      "requirement": null,
+      "symbol": "posted",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-PROCEEDS",
+      "requirement": null,
+      "symbol": "buyerCash",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-LENDER",
+      "requirement": null,
+      "symbol": "lenderCash",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-RESERVE",
+      "requirement": null,
+      "symbol": "reserveCash",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-BORROWER-SURPLUS",
+      "requirement": null,
+      "symbol": "borrowerSurplus",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-RESIDUAL",
+      "requirement": null,
+      "symbol": "residual",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-DEBT",
+      "requirement": null,
+      "symbol": "debt",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-BUYER-COLLATERAL",
+      "requirement": null,
+      "symbol": "buyerCollateral",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-CONSERVATION",
+      "requirement": null,
+      "symbol": "cashTotal",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-REPLAY-REJECT",
+      "requirement": null,
+      "symbol": "close",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SURPLUS-REPLAY-CASH",
+      "requirement": null,
+      "symbol": "cashTotal",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SHORTFALL-PROCEEDS",
+      "requirement": null,
+      "symbol": "buyerCash",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SHORTFALL-LENDER",
+      "requirement": null,
+      "symbol": "lenderCash",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SHORTFALL-RESERVE",
+      "requirement": null,
+      "symbol": "reserveCash",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SHORTFALL-BORROWER-SURPLUS",
+      "requirement": null,
+      "symbol": "borrowerSurplus",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SHORTFALL-RESIDUAL",
+      "requirement": null,
+      "symbol": "residual",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SHORTFALL-DEBT",
+      "requirement": null,
+      "symbol": "debt",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SHORTFALL-BUYER-COLLATERAL",
+      "requirement": null,
+      "symbol": "buyerCollateral",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    },
+    {
+      "property": "P25-SHORTFALL-CONSERVATION",
+      "requirement": null,
+      "symbol": "cashTotal",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Reviewed whole-unit ledger, fixed local principals, explicit quote timestamps and independent closing-balance labels."
+    }
+  ],
+  "limitations": [
+    "Fixed single-user limits. Synthetic escrow and proceeds balances. External token behavior, market auctions and deployed time trust remain outside these controls."
+  ]
+}

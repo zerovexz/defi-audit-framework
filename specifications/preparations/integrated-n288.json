@@ -1,0 +1,33 @@
+{
+  "alias": "package",
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/Book.sol"
+    ],
+    "tests": [
+      "contracts/Recorder.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/integrated-n288.json",
+    "sha256": "4c77287dd9bedb40271443fdf2e37b3979eab0d6a7f491c9be8f67615f55b8fb"
+  },
+  "name": "integrated-n288",
+  "profile": "recorded-relations",
+  "project": "integrated-n288",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/integrated-n288",
+  "source_root": "contracts",
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

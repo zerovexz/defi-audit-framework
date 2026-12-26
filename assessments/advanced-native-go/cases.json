@@ -1,0 +1,68 @@
+{
+  "cases": [
+    {
+      "exit": 0,
+      "id": "settle",
+      "stderr": "",
+      "stdin": "100 20 17\n",
+      "stdout": "83 37\n"
+    },
+    {
+      "exit": 0,
+      "id": "zero",
+      "stderr": "",
+      "stdin": "100 20 0\n",
+      "stdout": "rejected 100 20\n"
+    },
+    {
+      "exit": 0,
+      "id": "unfunded",
+      "stderr": "",
+      "stdin": "5 7 6\n",
+      "stdout": "rejected 5 7\n"
+    },
+    {
+      "exit": 0,
+      "id": "overflow",
+      "stderr": "",
+      "stdin": "10 18446744073709551615 1\n",
+      "stdout": "rejected 10 18446744073709551615\n"
+    },
+    {
+      "exit": 0,
+      "id": "full",
+      "stderr": "",
+      "stdin": "100 20 100\n",
+      "stdout": "0 120\n"
+    },
+    {
+      "exit": 0,
+      "id": "maximum",
+      "stderr": "",
+      "stdin": "18446744073709551615 0 18446744073709551615\n",
+      "stdout": "0 18446744073709551615\n"
+    },
+    {
+      "exit": 0,
+      "id": "credit-boundary",
+      "stderr": "",
+      "stdin": "1 18446744073709551614 1\n",
+      "stdout": "0 18446744073709551615\n"
+    },
+    {
+      "exit": 0,
+      "id": "parse-negative",
+      "stderr": "",
+      "stdin": "-1 2 3\n",
+      "stdout": "invalid\n"
+    },
+    {
+      "exit": 0,
+      "id": "parse-missing",
+      "stderr": "",
+      "stdin": "1 2\n",
+      "stdout": "invalid\n"
+    }
+  ],
+  "schema": 1
+}

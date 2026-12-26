@@ -1,0 +1,33 @@
+{
+  "alias": "package",
+  "description": "Prepared educational cycle2-compiler-rejected execution.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/Reserve.sol"
+    ],
+    "tests": [
+      "checks/Observe.t.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/cycle2-compiler-rejected.json",
+    "sha256": "fad134fd3338241c5dcbdcb7b18b676d53e997d7677b44696f13a9a0d2b7a975"
+  },
+  "name": "cycle2-compiler-rejected",
+  "profile": "recorded-relations",
+  "project": "cycle2-compiler-rejected",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.31",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/cycle2-reserve",
+  "source_root": "contracts",
+  "unassessed": [
+    "External specification review, production behavior and unobserved lifecycle paths remain incomplete."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "assertion_plan": {
+    "path": "specifications/assurance/offline-vyper-independent.json",
+    "sha256": "4fe28b77e014750166e17414b4c0003b318f984237c6836ab80c7c4a3c83f932"
+  },
+  "description": "Reviewed scenario roles for offline-vyper-independent.",
+  "obligations": {
+    "component-reconciliation": {
+      "requirement": "vyper-component-settlement",
+      "roles": {
+        "closed-partition": [
+          "closed-conservation"
+        ],
+        "funded-partition": [
+          "funded-conservation"
+        ],
+        "opening-partition": [
+          "first-conservation"
+        ]
+      },
+      "scope": "Independent custody and settlement observations at three reviewed stages."
+    }
+  },
+  "schema": 1
+}

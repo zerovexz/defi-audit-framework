@@ -1,0 +1,59 @@
+{
+  "cases": [
+    {
+      "exit": 0,
+      "id": "partial-settlement",
+      "stderr": "",
+      "stdin": "120 90 40 40\n",
+      "stdout": "applied 80 50 40\n"
+    },
+    {
+      "exit": 0,
+      "id": "exact-settlement",
+      "stderr": "",
+      "stdin": "15 15 15 15\n",
+      "stdout": "applied 0 0 15\n"
+    },
+    {
+      "exit": 0,
+      "id": "short-receipt",
+      "stderr": "",
+      "stdin": "90 60 25 24\n",
+      "stdout": "rejected 90 60 0\n"
+    },
+    {
+      "exit": 0,
+      "id": "insufficient-reserve",
+      "stderr": "",
+      "stdin": "10 20 11 11\n",
+      "stdout": "rejected 10 20 0\n"
+    },
+    {
+      "exit": 0,
+      "id": "insufficient-liability",
+      "stderr": "",
+      "stdin": "20 10 11 11\n",
+      "stdout": "rejected 20 10 0\n"
+    },
+    {
+      "exit": 2,
+      "id": "invalid-frame",
+      "stderr": "",
+      "stdin": "10 20\n",
+      "stdout": ""
+    }
+  ],
+  "entry": "main.go",
+  "files": [
+    "go.mod",
+    "main.go",
+    "receipt.go"
+  ],
+  "name": "fresh-native",
+  "policy": {
+    "path": "specifications/financial/fresh-source-transfer.md",
+    "sha256": "0d707b9d5220c9875bb9c0a5ca66c687d454ac9edeca92675abcfd9a6a4cbcea"
+  },
+  "schema": 1,
+  "source": "assessments/fresh-native"
+}

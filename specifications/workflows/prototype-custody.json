@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/prototype-custody.json",
+    "sha256": "44d57957a7a584824e7e3a8549208aae14fc547894dc4cdd1e20ce1bc00185bc"
+  },
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "a636f3b6555955c47acb60c5963698995fb7055cbad69a7cb21d29410d9652b2",
+      "mode": "execute",
+      "source": "assessments/fresh-custody"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

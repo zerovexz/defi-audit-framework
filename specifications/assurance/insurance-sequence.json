@@ -1,0 +1,1359 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-1-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-1-cash",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-1-amber-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-1-amber-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-1-cedar-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-1-cedar-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-1-indigo-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 2
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-1-indigo-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-1-amber-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-1-amber-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-1-cedar-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-1-cedar-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-1-indigo-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-1-indigo-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-1-total-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 4
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-1-total-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-1-funding-reconciled"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 2
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-1-funding-reconciled",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-2-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-2-cash",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-2-amber-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 8
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-2-amber-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-2-cedar-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 7
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-2-cedar-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-2-indigo-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 3
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-2-indigo-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-2-amber-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-2-amber-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-2-cedar-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 3
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-2-cedar-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-2-indigo-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 2
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-2-indigo-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-2-total-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 18
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-2-total-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-2-funding-reconciled"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 12
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-2-funding-reconciled",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-3-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-3-cash",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-3-amber-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 6
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-3-amber-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-3-cedar-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 7
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-3-cedar-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-3-indigo-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 6
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-3-indigo-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-3-amber-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 2
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-3-amber-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-3-cedar-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 3
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-3-cedar-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-3-indigo-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 2
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-3-indigo-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-3-total-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 19
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-3-total-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-3-funding-reconciled"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 19
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-3-funding-reconciled",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-4-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 31
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-4-cash",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-4-amber-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-4-amber-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-4-cedar-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-4-cedar-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-4-indigo-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-4-indigo-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-4-amber-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 6
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-4-amber-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-4-cedar-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 7
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-4-cedar-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-4-indigo-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 6
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-4-indigo-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-4-total-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-4-total-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-4-funding-reconciled"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 69
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-4-funding-reconciled",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-5-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 28
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-5-cash",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-5-amber-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-5-amber-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-5-cedar-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-5-cedar-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-5-indigo-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-5-indigo-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-5-amber-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-5-amber-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-5-cedar-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-5-cedar-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-5-indigo-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-5-indigo-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-5-total-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-5-total-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-5-funding-reconciled"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 69
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-5-funding-reconciled",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-6-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 28
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-6-cash",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-6-amber-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-6-amber-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-6-cedar-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-6-cedar-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-6-indigo-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-6-indigo-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-6-amber-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-6-amber-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-6-cedar-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-6-cedar-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-6-indigo-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-6-indigo-paid",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-6-total-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-6-total-debt",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-6-funding-reconciled"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 69
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-6-funding-reconciled",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-6-indigo-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-6-nonzero-claim-payout",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": {
+        "left": {
+          "unit": "insurance-unit",
+          "value": 1
+        },
+        "relation": "at_most",
+        "right": {
+          "fact": "epoch-6-total-debt"
+        }
+      }
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "epoch-2-total-debt"
+        },
+        "relation": "at_most",
+        "right": {
+          "unit": "insurance-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Fixed beneficiaries and normalized nonnegative insurance units. No asset delivery.",
+      "id": "epoch-2-budget-five",
+      "limit": "Comparison only applies to the bound epoch and observation.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    }
+  ],
+  "description": "Independently specified multi-epoch insurance accounting.",
+  "packages": {
+    "package": {
+      "input_sha256": "e281fbe7b4584c0eed88d7c1137a397ea993a8f9cd7eacc0d17bc85dcbd00fa9",
+      "manifest_sha256": "7f299c98fb7c386fe50c661fd567b4be5edea027906ef12185e0132fc48f1e62",
+      "measurements": {
+        "epoch-1-amber-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-2",
+          "unit": "insurance-unit"
+        },
+        "epoch-1-amber-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-5",
+          "unit": "insurance-unit"
+        },
+        "epoch-1-cash": {
+          "origin": "independent_reference",
+          "property": "INSURE-1",
+          "unit": "insurance-unit"
+        },
+        "epoch-1-cedar-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-3",
+          "unit": "insurance-unit"
+        },
+        "epoch-1-cedar-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-6",
+          "unit": "insurance-unit"
+        },
+        "epoch-1-funding-reconciled": {
+          "origin": "independent_reference",
+          "property": "INSURE-9",
+          "unit": "insurance-unit"
+        },
+        "epoch-1-indigo-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-4",
+          "unit": "insurance-unit"
+        },
+        "epoch-1-indigo-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-7",
+          "unit": "insurance-unit"
+        },
+        "epoch-1-total-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-8",
+          "unit": "insurance-unit"
+        },
+        "epoch-2-amber-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-11",
+          "unit": "insurance-unit"
+        },
+        "epoch-2-amber-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-14",
+          "unit": "insurance-unit"
+        },
+        "epoch-2-cash": {
+          "origin": "independent_reference",
+          "property": "INSURE-10",
+          "unit": "insurance-unit"
+        },
+        "epoch-2-cedar-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-12",
+          "unit": "insurance-unit"
+        },
+        "epoch-2-cedar-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-15",
+          "unit": "insurance-unit"
+        },
+        "epoch-2-funding-reconciled": {
+          "origin": "independent_reference",
+          "property": "INSURE-18",
+          "unit": "insurance-unit"
+        },
+        "epoch-2-indigo-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-13",
+          "unit": "insurance-unit"
+        },
+        "epoch-2-indigo-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-16",
+          "unit": "insurance-unit"
+        },
+        "epoch-2-total-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-17",
+          "unit": "insurance-unit"
+        },
+        "epoch-3-amber-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-20",
+          "unit": "insurance-unit"
+        },
+        "epoch-3-amber-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-23",
+          "unit": "insurance-unit"
+        },
+        "epoch-3-cash": {
+          "origin": "independent_reference",
+          "property": "INSURE-19",
+          "unit": "insurance-unit"
+        },
+        "epoch-3-cedar-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-21",
+          "unit": "insurance-unit"
+        },
+        "epoch-3-cedar-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-24",
+          "unit": "insurance-unit"
+        },
+        "epoch-3-funding-reconciled": {
+          "origin": "independent_reference",
+          "property": "INSURE-27",
+          "unit": "insurance-unit"
+        },
+        "epoch-3-indigo-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-22",
+          "unit": "insurance-unit"
+        },
+        "epoch-3-indigo-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-25",
+          "unit": "insurance-unit"
+        },
+        "epoch-3-total-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-26",
+          "unit": "insurance-unit"
+        },
+        "epoch-4-amber-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-29",
+          "unit": "insurance-unit"
+        },
+        "epoch-4-amber-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-32",
+          "unit": "insurance-unit"
+        },
+        "epoch-4-cash": {
+          "origin": "independent_reference",
+          "property": "INSURE-28",
+          "unit": "insurance-unit"
+        },
+        "epoch-4-cedar-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-30",
+          "unit": "insurance-unit"
+        },
+        "epoch-4-cedar-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-33",
+          "unit": "insurance-unit"
+        },
+        "epoch-4-funding-reconciled": {
+          "origin": "independent_reference",
+          "property": "INSURE-36",
+          "unit": "insurance-unit"
+        },
+        "epoch-4-indigo-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-31",
+          "unit": "insurance-unit"
+        },
+        "epoch-4-indigo-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-34",
+          "unit": "insurance-unit"
+        },
+        "epoch-4-total-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-35",
+          "unit": "insurance-unit"
+        },
+        "epoch-5-amber-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-38",
+          "unit": "insurance-unit"
+        },
+        "epoch-5-amber-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-41",
+          "unit": "insurance-unit"
+        },
+        "epoch-5-cash": {
+          "origin": "independent_reference",
+          "property": "INSURE-37",
+          "unit": "insurance-unit"
+        },
+        "epoch-5-cedar-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-39",
+          "unit": "insurance-unit"
+        },
+        "epoch-5-cedar-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-42",
+          "unit": "insurance-unit"
+        },
+        "epoch-5-funding-reconciled": {
+          "origin": "independent_reference",
+          "property": "INSURE-45",
+          "unit": "insurance-unit"
+        },
+        "epoch-5-indigo-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-40",
+          "unit": "insurance-unit"
+        },
+        "epoch-5-indigo-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-43",
+          "unit": "insurance-unit"
+        },
+        "epoch-5-total-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-44",
+          "unit": "insurance-unit"
+        },
+        "epoch-6-amber-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-47",
+          "unit": "insurance-unit"
+        },
+        "epoch-6-amber-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-50",
+          "unit": "insurance-unit"
+        },
+        "epoch-6-cash": {
+          "origin": "independent_reference",
+          "property": "INSURE-46",
+          "unit": "insurance-unit"
+        },
+        "epoch-6-cedar-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-48",
+          "unit": "insurance-unit"
+        },
+        "epoch-6-cedar-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-51",
+          "unit": "insurance-unit"
+        },
+        "epoch-6-funding-reconciled": {
+          "origin": "independent_reference",
+          "property": "INSURE-54",
+          "unit": "insurance-unit"
+        },
+        "epoch-6-indigo-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-49",
+          "unit": "insurance-unit"
+        },
+        "epoch-6-indigo-paid": {
+          "origin": "independent_reference",
+          "property": "INSURE-52",
+          "unit": "insurance-unit"
+        },
+        "epoch-6-total-debt": {
+          "origin": "independent_reference",
+          "property": "INSURE-53",
+          "unit": "insurance-unit"
+        }
+      },
+      "project": "insurance-sequence",
+      "route": "solidity"
+    }
+  },
+  "schema": 2
+}

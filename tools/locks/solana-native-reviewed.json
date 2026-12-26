@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "scope": "Explicit reviewed educational sources; trusted local observer and build publication; no adversarial source attestation.",
+  "sources": {
+    "cd48b174ac840e3a2fee50a2da79ea9c8e13590819b0fa0c8f1b5d4f66057046": {
+      "cases_sha256": "7713608fe1595c596096657a6219920d7bcd6b39b754b548fc3c6895916cc7f3",
+      "kind": "reviewed_educational_candidate",
+      "processor_sha256": "b6743521552c781c58fbe292223027d5e1a288a58b2c58fecc7cad02852152a6",
+      "source": "assessments/solana-ledger"
+    },
+    "3621268a7ace4660d9cd4d3f989c5234376756120af72b8e22b0300be535ee23": {
+      "cases_sha256": "7713608fe1595c596096657a6219920d7bcd6b39b754b548fc3c6895916cc7f3",
+      "kind": "opposed_educational_control",
+      "processor_sha256": "d971f86e4386ba11b6005c67573534b66d15370c069ec4bb6a273cf1598bfe60",
+      "source": "assessments/solana-ledger-no-signer"
+    }
+  }
+}

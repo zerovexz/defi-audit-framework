@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "id": "synthetic-amm",
+  "source": "fixtures/amm",
+  "authorization": "project-owned synthetic AMM ledger and accounting controls",
+  "engine_actions": ["forge-reserve-and-fee-controls", "python-exact-model", "echidna-accounting-properties"],
+  "network": false
+}

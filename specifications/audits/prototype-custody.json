@@ -1,0 +1,17 @@
+{
+  "authorization": "Project-owned educational custody fixture. The local operator reviews and authorizes this exact scope.",
+  "documentation": [
+    {
+      "path": "specifications/financial/fresh-source-transfer.md",
+      "sha256": "0d707b9d5220c9875bb9c0a5ca66c687d454ac9edeca92675abcfd9a6a4cbcea"
+    }
+  ],
+  "id": "prototype-custody",
+  "limits": [
+    "Closed custody ledger and fixed educational cases only.",
+    "No live targets, market input or production assets."
+  ],
+  "schema": 1,
+  "source": "assessments/fresh-custody",
+  "supplements": []
+}

@@ -1,0 +1,115 @@
+{
+  "schema": 6,
+  "version": "6.0.0",
+  "updates": {
+    "vyper-package-input-binding": {
+      "limitations": "One-file and explicitly pinned multi-file share-preview profiles are supported. Standard JSON supplies a closed source map. Repository scripts and generic build dependencies remain unsupported."
+    }
+  },
+  "new_requirements": [
+    {
+      "module": "E",
+      "id": "vyper-closed-source-bundle",
+      "title": "Closed Vyper source map preserves share semantics",
+      "categories": [
+        "vault-accounting"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-006"
+      ],
+      "languages": [
+        "Vyper"
+      ],
+      "assumptions": "The reviewed source closure declares its compiler, entry point and every source digest. The share ABI uses a fixed unsigned domain.",
+      "interfaces": "Vyper Standard JSON source map and the pinned offline share recorder.",
+      "expected": "Compile only the admitted closure and match the typed share behavior across exact and fractional conversions and rejected inputs.",
+      "engines": [
+        "vyper-admitted",
+        "forge"
+      ],
+      "provenance": "https://docs.vyperlang.org/en/stable/compiling-a-contract.html",
+      "limitations": "The approved share-preview ABI is fixed. Full Vyper build-system and package management support remains outside this profile.",
+      "support": "documented"
+    },
+    {
+      "module": "E",
+      "id": "concrete-evm-return-replay",
+      "title": "Independent EVMs agree on arithmetic and revert bytes",
+      "categories": [
+        "vault-accounting"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-014"
+      ],
+      "languages": [
+        "EVM bytecode",
+        "Solidity"
+      ],
+      "assumptions": "Identical fixed Cancun bytecode, bounded calldata and no ambient account state.",
+      "interfaces": "evmone execution, a Forge recorder applying the same bytes and a separate exact expected value.",
+      "expected": "Both runtimes match unsigned half-floor outputs and preserve the declared revert bytes.",
+      "engines": [
+        "evmone",
+        "forge",
+        "hevm",
+        "fraction"
+      ],
+      "provenance": "https://eips.ethereum.org/EIPS/eip-145",
+      "limitations": "Tiny pure local bytecode corpus. No chain state, transaction equivalence or generalized VM compatibility claim.",
+      "support": "documented"
+    },
+    {
+      "module": "R",
+      "id": "explicit-clock-release-window",
+      "title": "Explicit-clock reserve releases preserve backing on rejection",
+      "categories": [
+        "withdrawal-lifecycle"
+      ],
+      "taxonomy": [
+        "DF-008",
+        "DF-009"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "The policy receives an admitted logical tick, an inclusive interval and a fixed reserve.",
+      "interfaces": "A Solidity reserve contract receiving an explicit tick, a reviewed Semgrep policy and a Forge recorder.",
+      "expected": "Accept both boundary ticks, reject requests outside the interval and retain balances on rejection. The reviewed source uses an explicit clock input.",
+      "engines": [
+        "forge",
+        "semgrep",
+        "fraction"
+      ],
+      "provenance": "https://eips.ethereum.org/EIPS/eip-6372",
+      "limitations": "This local program supplies the clock. The static rule checks direct occurrences only, and the fixture does not establish a deployed clock's integrity.",
+      "support": "documented"
+    },
+    {
+      "module": "G",
+      "id": "stableswap-fee-reconciliation",
+      "title": "Balanced two-coin StableSwap fee settlement",
+      "categories": [
+        "stableswap-amm"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-005"
+      ],
+      "languages": [
+        "Python model"
+      ],
+      "assumptions": "Two equal starting reserves with unit rates, a positive deposit, a fixed fee and a declared admin fraction.",
+      "interfaces": "CurveSim net output, fee and ledger state against an exact polynomial bracket and integer fee identities.",
+      "expected": "Gross output falls within the reviewed integer rounding bound. Net output, fee, retained balance and admin balance reconcile exactly.",
+      "engines": [
+        "curvesim",
+        "fraction"
+      ],
+      "provenance": "https://curvesim.readthedocs.io/en/stable/api.html",
+      "limitations": "Balanced pool initialization, two coins and a fixed fee in a controlled model. No on-chain execution or generalized pool economics.",
+      "support": "documented"
+    }
+  ]
+}

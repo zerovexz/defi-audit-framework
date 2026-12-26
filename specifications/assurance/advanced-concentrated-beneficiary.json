@@ -1,0 +1,1360 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-01"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-01",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-02"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-02",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-03"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-03",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-04"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-04",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-05"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-05",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-06"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-06",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-07"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-07",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-08"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-08",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-09"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-09",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-10"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-10",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-11"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-11",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-12"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-12",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-13"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-13",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-14"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-14",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-15"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-15",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-16"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-16",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-17"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-17",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "accepted-18"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "accepted-18",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "step-02-field-04"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 400
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "step-02-field-04",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "step-02-field-05"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 1200
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "step-02-field-05",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "step-02-field-06"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "step-02-field-06",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "step-02-field-07"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 6
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "step-02-field-07",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "step-03-field-04"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 160
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "step-03-field-04",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "step-03-field-05"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 2400
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "step-03-field-05",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "step-03-field-06"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "step-03-field-06",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "step-03-field-07"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 18
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "step-03-field-07",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "step-04-field-04"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 760
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "step-04-field-04",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "step-04-field-05"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 300
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "step-04-field-05",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "step-04-field-06"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 6
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "step-04-field-06",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "step-04-field-07"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 18
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "step-04-field-07",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "step-05-field-04"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 658
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "step-05-field-04",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "step-05-field-05"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 480
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "step-05-field-05",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "step-05-field-06"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 6
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "step-05-field-06",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "step-05-field-07"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 19
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "step-05-field-07",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-00"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-00",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-01"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "sqrt-price-unit",
+          "value": 1400000
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-01",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-02"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "liquidity-unit",
+          "value": 1200
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-02",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-03"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-03",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-04"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 658
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-04",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-05"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 480
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-05",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-06"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-06",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-07"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-07",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-08"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-08",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-09"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-09",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-10"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-10",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-11"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-11",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-12"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 9804
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-12",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-13"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 9407
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-13",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-14"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 9602
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-14",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-15"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 10012
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-15",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-16"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 9936
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-16",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-17"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 10101
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-17",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-18"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 658
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-18",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-19"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 480
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-19",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-20"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 30000
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-20",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field-21"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 30000
+        }
+      },
+      "assumptions": "Two fixed adjacent ranges, ordinary assets, integer sqrt-price scale 1000000, segment ceil-input/floor-output and LP fee credits.",
+      "id": "final-field-21",
+      "limit": "Finite educational sequence; full state is independently compared separately. No arbitrary tick, liquidity or token compatibility.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "concentrated-position-crossing",
+      "when": null
+    }
+  ],
+  "description": "Two-range crossing, reversal, rounded trades and fee claims.",
+  "packages": {
+    "pool": {
+      "input_sha256": "e70fd4372aaa352407392fba02aba11b032beabb8bf169c33af6e9f192c904b4",
+      "manifest_sha256": "f422cde6802654542d6d7fa6091eaacc94988eee242acd92303ce299537faf9b",
+      "measurements": {
+        "accepted-01": {
+          "origin": "independent_reference",
+          "property": "RANGE-01",
+          "unit": "status"
+        },
+        "accepted-02": {
+          "origin": "independent_reference",
+          "property": "RANGE-02",
+          "unit": "status"
+        },
+        "accepted-03": {
+          "origin": "independent_reference",
+          "property": "RANGE-03",
+          "unit": "status"
+        },
+        "accepted-04": {
+          "origin": "independent_reference",
+          "property": "RANGE-04",
+          "unit": "status"
+        },
+        "accepted-05": {
+          "origin": "independent_reference",
+          "property": "RANGE-05",
+          "unit": "status"
+        },
+        "accepted-06": {
+          "origin": "independent_reference",
+          "property": "RANGE-06",
+          "unit": "status"
+        },
+        "accepted-07": {
+          "origin": "independent_reference",
+          "property": "RANGE-07",
+          "unit": "status"
+        },
+        "accepted-08": {
+          "origin": "independent_reference",
+          "property": "RANGE-08",
+          "unit": "status"
+        },
+        "accepted-09": {
+          "origin": "independent_reference",
+          "property": "RANGE-09",
+          "unit": "status"
+        },
+        "accepted-10": {
+          "origin": "independent_reference",
+          "property": "RANGE-10",
+          "unit": "status"
+        },
+        "accepted-11": {
+          "origin": "independent_reference",
+          "property": "RANGE-11",
+          "unit": "status"
+        },
+        "accepted-12": {
+          "origin": "independent_reference",
+          "property": "RANGE-12",
+          "unit": "status"
+        },
+        "accepted-13": {
+          "origin": "independent_reference",
+          "property": "RANGE-13",
+          "unit": "status"
+        },
+        "accepted-14": {
+          "origin": "independent_reference",
+          "property": "RANGE-14",
+          "unit": "status"
+        },
+        "accepted-15": {
+          "origin": "independent_reference",
+          "property": "RANGE-15",
+          "unit": "status"
+        },
+        "accepted-16": {
+          "origin": "independent_reference",
+          "property": "RANGE-16",
+          "unit": "status"
+        },
+        "accepted-17": {
+          "origin": "independent_reference",
+          "property": "RANGE-17",
+          "unit": "status"
+        },
+        "accepted-18": {
+          "origin": "independent_reference",
+          "property": "RANGE-18",
+          "unit": "status"
+        },
+        "final-field-00": {
+          "origin": "independent_reference",
+          "property": "RANGE-35",
+          "unit": "status"
+        },
+        "final-field-01": {
+          "origin": "independent_reference",
+          "property": "RANGE-36",
+          "unit": "sqrt-price-unit"
+        },
+        "final-field-02": {
+          "origin": "independent_reference",
+          "property": "RANGE-37",
+          "unit": "liquidity-unit"
+        },
+        "final-field-03": {
+          "origin": "independent_reference",
+          "property": "RANGE-38",
+          "unit": "status"
+        },
+        "final-field-04": {
+          "origin": "independent_reference",
+          "property": "RANGE-39",
+          "unit": "asset-unit"
+        },
+        "final-field-05": {
+          "origin": "independent_reference",
+          "property": "RANGE-40",
+          "unit": "asset-unit"
+        },
+        "final-field-06": {
+          "origin": "independent_reference",
+          "property": "RANGE-41",
+          "unit": "asset-unit"
+        },
+        "final-field-07": {
+          "origin": "independent_reference",
+          "property": "RANGE-42",
+          "unit": "asset-unit"
+        },
+        "final-field-08": {
+          "origin": "independent_reference",
+          "property": "RANGE-43",
+          "unit": "asset-unit"
+        },
+        "final-field-09": {
+          "origin": "independent_reference",
+          "property": "RANGE-44",
+          "unit": "asset-unit"
+        },
+        "final-field-10": {
+          "origin": "independent_reference",
+          "property": "RANGE-45",
+          "unit": "asset-unit"
+        },
+        "final-field-11": {
+          "origin": "independent_reference",
+          "property": "RANGE-46",
+          "unit": "asset-unit"
+        },
+        "final-field-12": {
+          "origin": "independent_reference",
+          "property": "RANGE-47",
+          "unit": "asset-unit"
+        },
+        "final-field-13": {
+          "origin": "independent_reference",
+          "property": "RANGE-48",
+          "unit": "asset-unit"
+        },
+        "final-field-14": {
+          "origin": "independent_reference",
+          "property": "RANGE-49",
+          "unit": "asset-unit"
+        },
+        "final-field-15": {
+          "origin": "independent_reference",
+          "property": "RANGE-50",
+          "unit": "asset-unit"
+        },
+        "final-field-16": {
+          "origin": "independent_reference",
+          "property": "RANGE-51",
+          "unit": "asset-unit"
+        },
+        "final-field-17": {
+          "origin": "independent_reference",
+          "property": "RANGE-52",
+          "unit": "asset-unit"
+        },
+        "final-field-18": {
+          "origin": "independent_reference",
+          "property": "RANGE-53",
+          "unit": "asset-unit"
+        },
+        "final-field-19": {
+          "origin": "independent_reference",
+          "property": "RANGE-54",
+          "unit": "asset-unit"
+        },
+        "final-field-20": {
+          "origin": "independent_reference",
+          "property": "RANGE-55",
+          "unit": "asset-unit"
+        },
+        "final-field-21": {
+          "origin": "independent_reference",
+          "property": "RANGE-56",
+          "unit": "asset-unit"
+        },
+        "step-02-field-04": {
+          "origin": "independent_reference",
+          "property": "RANGE-19",
+          "unit": "asset-unit"
+        },
+        "step-02-field-05": {
+          "origin": "independent_reference",
+          "property": "RANGE-20",
+          "unit": "asset-unit"
+        },
+        "step-02-field-06": {
+          "origin": "independent_reference",
+          "property": "RANGE-21",
+          "unit": "asset-unit"
+        },
+        "step-02-field-07": {
+          "origin": "independent_reference",
+          "property": "RANGE-22",
+          "unit": "asset-unit"
+        },
+        "step-03-field-04": {
+          "origin": "independent_reference",
+          "property": "RANGE-23",
+          "unit": "asset-unit"
+        },
+        "step-03-field-05": {
+          "origin": "independent_reference",
+          "property": "RANGE-24",
+          "unit": "asset-unit"
+        },
+        "step-03-field-06": {
+          "origin": "independent_reference",
+          "property": "RANGE-25",
+          "unit": "asset-unit"
+        },
+        "step-03-field-07": {
+          "origin": "independent_reference",
+          "property": "RANGE-26",
+          "unit": "asset-unit"
+        },
+        "step-04-field-04": {
+          "origin": "independent_reference",
+          "property": "RANGE-27",
+          "unit": "asset-unit"
+        },
+        "step-04-field-05": {
+          "origin": "independent_reference",
+          "property": "RANGE-28",
+          "unit": "asset-unit"
+        },
+        "step-04-field-06": {
+          "origin": "independent_reference",
+          "property": "RANGE-29",
+          "unit": "asset-unit"
+        },
+        "step-04-field-07": {
+          "origin": "independent_reference",
+          "property": "RANGE-30",
+          "unit": "asset-unit"
+        },
+        "step-05-field-04": {
+          "origin": "independent_reference",
+          "property": "RANGE-31",
+          "unit": "asset-unit"
+        },
+        "step-05-field-05": {
+          "origin": "independent_reference",
+          "property": "RANGE-32",
+          "unit": "asset-unit"
+        },
+        "step-05-field-06": {
+          "origin": "independent_reference",
+          "property": "RANGE-33",
+          "unit": "asset-unit"
+        },
+        "step-05-field-07": {
+          "origin": "independent_reference",
+          "property": "RANGE-34",
+          "unit": "asset-unit"
+        }
+      },
+      "project": "advanced-concentrated-beneficiary",
+      "route": "solidity"
+    }
+  },
+  "schema": 2
+}

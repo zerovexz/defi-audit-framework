@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/access/Ownable.sol": "38578bd71c0a909840e67202db527cc6b4e6b437e0f39f0c909da32c1e30cb81",
+    "contracts/access/Ownable2Step.sol": "c75345d7b9feef17ae29f2a800ca2f65f8021cf80436a41d6ec00f57f5180f36",
+    "contracts/RecoveryLedger.sol": "918b218e009a67a67aecc27a28b7e536a715acb9babd5f2656ffa3da2f82a506",
+    "contracts/utils/Context.sol": "847fda5460fee70f56f4200f59b82ae622bb03c79c77e67af010e31b7e2cc5b6",
+    "contracts/utils/ReentrancyGuard.sol": "32fbb1c908ec1b4de85cc1bb10091aebd5816ffe80dfdd5ca5e084fbea67a462"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "6c71e67fcbcbe3c383bc9b8af5a62d9b0cbb2c2819eb5f66068e5af7af8fdbfa"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "767e7cf8025ee472db29c2bdc195ae1ec1dd04ef791e6095ccced68bbcb5616e",
+    "specification.json": "972f972048fd6554dcad52b9bb8e62b9fa0fcd9b52416691fa074ceb0e2d8076",
+    "LICENSE": "13cd784a6c31361f0e0c6aa3b410a1cb9a079868b7314c13e3eb8a75351746b9"
+  },
+  "category": "withdrawal-lifecycle",
+  "specification": "specification.json",
+  "scan": null
+}

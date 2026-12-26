@@ -1,0 +1,20 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/Closeout.sol": "b1b6703d9e93749deb58dae6e4f66b3f52f7af3b07365b7cfacbede5b275a634"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "656e31feb1bded38b053a35a03a8b63b79456f91cd46da609cc534d390c5e535"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "e247eec14e03b2fbdb159968e77c7bd07470d6615eb75e61752e66f4175a90c1",
+    "specification.json": "2dc51f5a01581a6e4b1cc2b272f1b1f7cf62ad74043474d92310510b8f0dbcd4"
+  },
+  "category": "credit-waterfall",
+  "specification": "specification.json",
+  "scan": null
+}

@@ -1,0 +1,19 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/practical-vyper.json",
+    "sha256": "639acbce2994c7823e68535621f1ef3add33af684ce722cae74c24767dc35780"
+  },
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "44d96d40c996e2606c33826e6da7a5416ec63b5a3e7dc09ab57c88814b124866",
+      "mode": "execute",
+      "profile": "settlement-v1",
+      "source": "assessments/offline-vyper-independent"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

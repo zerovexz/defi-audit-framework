@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "requirements": [
+    {
+      "id": "authorization-handoff",
+      "title": "Privileged handoff",
+      "categories": [
+        "withdrawal-lifecycle",
+        "proxy-authorization"
+      ],
+      "taxonomy": [
+        "DF-001",
+        "DF-009"
+      ],
+      "assumptions": "Define current and pending authority and a nonzero replacement.",
+      "interfaces": "Ownership or role transition and privileged configuration entry points.",
+      "expected": "Only the pending replacement can accept. Configuration authority follows the completed transition.",
+      "engines": [
+        "forge"
+      ],
+      "provenance": "https://docs.openzeppelin.com/contracts/5.x/api/access#Ownable2Step",
+      "limitations": "Single ownership role. Governance policy and delegation need separate review.",
+      "evidence": [
+        "p13-recovery"
+      ]
+    },
+    {
+      "id": "callback-coherence",
+      "title": "Withdrawal callback coherence",
+      "categories": [
+        "withdrawal-lifecycle",
+        "local-settlement"
+      ],
+      "taxonomy": [
+        "DF-002",
+        "DF-005"
+      ],
+      "assumptions": "Receiver callback is explicitly in scope. Snapshot the accounting quantities it can observe.",
+      "interfaces": "Withdrawal service, callback interface and request state getters.",
+      "expected": "Callbacks observe committed request consumption and consistent liability and liquidity values.",
+      "engines": [
+        "forge"
+      ],
+      "provenance": "https://docs.soliditylang.org/en/latest/security-considerations.html",
+      "limitations": "One synchronous, project-owned callback. Other hook types need separate tests.",
+      "evidence": [
+        "p13-recovery"
+      ]
+    },
+    {
+      "id": "settlement-atomicity",
+      "title": "Atomic withdrawal and rejection",
+      "categories": [
+        "withdrawal-lifecycle",
+        "local-settlement",
+        "market-accounting"
+      ],
+      "taxonomy": [
+        "DF-002",
+        "DF-005",
+        "DF-014"
+      ],
+      "assumptions": "The initial backing, outstanding claim and receiver's callback outcome are reviewed.",
+      "interfaces": "Request and settlement entry points plus asset and liability getters.",
+      "expected": "A failed callback preserves the request and ledger balances. A successful retry reduces assets and liabilities by the accepted amount.",
+      "engines": [
+        "forge",
+        "simpy"
+      ],
+      "provenance": "https://docs.soliditylang.org/en/latest/security-considerations.html",
+      "limitations": "A bounded single-asset ledger. Fungible token behavior and general liveness are separate.",
+      "evidence": [
+        "p13-recovery",
+        "p12-bridge"
+      ]
+    },
+    {
+      "id": "uptime-recovery",
+      "title": "Dependency recovery interval",
+      "categories": [
+        "withdrawal-lifecycle",
+        "market-accounting"
+      ],
+      "taxonomy": [
+        "DF-008",
+        "DF-014"
+      ],
+      "assumptions": "A reviewed clock, dependency status and recovered-at basis are available.",
+      "interfaces": "Availability source, price gate and protected consumer functions.",
+      "expected": "Consumers reject an outage and enforce the declared grace boundary before accepting a new operation.",
+      "engines": [
+        "forge"
+      ],
+      "provenance": "https://docs.chain.link/data-feeds/l2-sequencer-feeds",
+      "limitations": "The local policy uses strict equality rejection at the threshold. No live feed verification.",
+      "evidence": [
+        "p13-recovery"
+      ]
+    },
+    {
+      "id": "token-delivery",
+      "title": "Delivered token units",
+      "categories": [
+        "withdrawal-lifecycle",
+        "token-integration"
+      ],
+      "taxonomy": [
+        "DF-004",
+        "DF-005"
+      ],
+      "assumptions": "Token behavior and decimal units are explicitly identified.",
+      "interfaces": "ERC-20 or a reviewed adapter with token-balance observations.",
+      "expected": "Transferred and internally booked units reconcile under the declared token policy.",
+      "engines": [
+        "forge"
+      ],
+      "provenance": "https://eips.ethereum.org/EIPS/eip-20",
+      "limitations": "Rebasing and fee-on-transfer handling need specific rules.",
+      "evidence": [
+        "p11-token-compat"
+      ]
+    },
+    {
+      "id": "stableswap-invariant",
+      "title": "Two-reserve StableSwap invariant",
+      "categories": [
+        "stableswap-accounting"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-007"
+      ],
+      "assumptions": "Positive normalized integer reserves, two assets and a declared amplification convention.",
+      "interfaces": "Bounded invariant quote with input reserves and amplification.",
+      "expected": "Integer quote is within one normalized unit of the independently bracketed real invariant.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://docs.curve.finance/developer/amm/stableswap-ng/utility-contracts/math/",
+      "limitations": "A fee-free invariant quote. Swaps, dynamic fees and token behavior are separate.",
+      "evidence": [
+        "p13-stableswap"
+      ]
+    },
+    {
+      "id": "stableswap-domain",
+      "title": "StableSwap input domain",
+      "categories": [
+        "stableswap-accounting"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-007"
+      ],
+      "assumptions": "Quote domain specifies positive reserves, minimum and maximum amplification and integer width.",
+      "interfaces": "Invariant quote entry point and rejected input observation.",
+      "expected": "Reject inputs outside the admitted quote domain without returning a seemingly valid quote.",
+      "engines": [
+        "forge"
+      ],
+      "provenance": "https://docs.curve.finance/developer/amm/stableswap-ng/utility-contracts/math/",
+      "limitations": "This is the fixture's reviewed numerical domain.",
+      "evidence": [
+        "p13-stableswap"
+      ]
+    },
+    {
+      "id": "upgrade-layout",
+      "title": "Proxy storage and migration compatibility",
+      "categories": [
+        "proxy-authorization"
+      ],
+      "taxonomy": [
+        "DF-009",
+        "DF-015"
+      ],
+      "assumptions": "Pin compiler settings and compare V1/V2 layout before migration.",
+      "interfaces": "Compiler storageLayout and state snapshots across an upgrade.",
+      "expected": "Preserve values in existing fields and compare slots, offsets and types.",
+      "engines": [
+        "solc",
+        "forge"
+      ],
+      "provenance": "https://docs.openzeppelin.com/upgrades-plugins/writing-upgradeable",
+      "limitations": "Complex layout comparison needs recursive type rules and namespace identification.",
+      "evidence": [
+        "p12-authorization",
+        "p11-baseline"
+      ]
+    },
+    {
+      "id": "bridge-backing",
+      "title": "Local settlement liability and ordering",
+      "categories": [
+        "local-settlement"
+      ],
+      "taxonomy": [
+        "DF-012",
+        "DF-014"
+      ],
+      "assumptions": "Identify admitted asset and domain and an explicit authenticated or idealized finality model.",
+      "interfaces": "Commitment, escrow and settlement interfaces.",
+      "expected": "Accept only eligible ordered receipts and reconcile issued amounts to final escrow commitments.",
+      "engines": [
+        "forge",
+        "finite-state"
+      ],
+      "provenance": "https://github.com/cosmos/ibc/tree/main/spec/app/ics-020-fungible-token-transfer",
+      "limitations": "Local calibration uses a trusted finality input. Real chain assumptions require an implementation review.",
+      "evidence": [
+        "p12-bridge"
+      ]
+    },
+    {
+      "id": "native-batch-atomicity",
+      "title": "Native financial batch atomicity",
+      "categories": [
+        "native-accounting"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-015"
+      ],
+      "assumptions": "Balances and errors are bounded and the posting policy is specified.",
+      "interfaces": "Approved ledger transition over unsigned integer postings.",
+      "expected": "Accepted postings conserve the recorded total, and failed or cancelled operations retain the initial balances.",
+      "engines": [
+        "go",
+        "rust",
+        "fraction"
+      ],
+      "provenance": "https://doc.rust-lang.org/std/primitive.u64.html#method.checked_add",
+      "limitations": "Existing control covers one transfer. Batch and concurrent execution remain separate.",
+      "evidence": [
+        "p12-deep-models"
+      ]
+    },
+    {
+      "id": "circuit-public-binding",
+      "title": "Public-input and range binding",
+      "categories": [
+        "proof-circuit"
+      ],
+      "taxonomy": [
+        "DF-013",
+        "DF-015"
+      ],
+      "assumptions": "Pin a field, circuit, statement order and public-input source.",
+      "interfaces": "Compiled R1CS, fixed witness cells and declared public values.",
+      "expected": "Check enforced equation and range requirements and compare actual public cells with independently supplied values.",
+      "engines": [
+        "circom"
+      ],
+      "provenance": "https://docs.circom.io/circom-language/constraint-generation/",
+      "limitations": "Constraint and witness evidence does not establish verification-key or setup correctness.",
+      "evidence": [
+        "p12-deep-models"
+      ]
+    }
+  ]
+}

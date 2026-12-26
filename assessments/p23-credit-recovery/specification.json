@@ -1,0 +1,200 @@
+{
+  "schema": 9,
+  "checks": [
+    {
+      "property": "F23-PRIMARY-CAP",
+      "symbol": "cap",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "Fixed 100-unit collateral, reviewed 60 percent quote limit, supplied time and synchronous fixture funding.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-OPEN-FUNDING",
+      "symbol": "cash",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "Fixed 100-unit collateral, reviewed 60 percent quote limit, supplied time and synchronous fixture funding.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-FUNDING-DECLINED",
+      "symbol": "borrow",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "Fixed 100-unit collateral, reviewed 60 percent quote limit, supplied time and synchronous fixture funding.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-DECLINED-DEBT",
+      "symbol": "debt",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "Fixed 100-unit collateral, reviewed 60 percent quote limit, supplied time and synchronous fixture funding.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-DECLINED-CASH",
+      "symbol": "cash",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "Fixed 100-unit collateral, reviewed 60 percent quote limit, supplied time and synchronous fixture funding.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-DECLINED-BORROWER",
+      "symbol": "disbursed",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "Fixed 100-unit collateral, reviewed 60 percent quote limit, supplied time and synchronous fixture funding.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-FALLBACK-CAP",
+      "symbol": "cap",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "Fixed 100-unit collateral, reviewed 60 percent quote limit, supplied time and synchronous fixture funding.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-OVER-CAP-REJECTED",
+      "symbol": "borrow",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "Fixed 100-unit collateral, reviewed 60 percent quote limit, supplied time and synchronous fixture funding.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-FUNDED-DEBT",
+      "symbol": "debt",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "Fixed 100-unit collateral, reviewed 60 percent quote limit, supplied time and synchronous fixture funding.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-FUNDED-CASH",
+      "symbol": "cash",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "Fixed 100-unit collateral, reviewed 60 percent quote limit, supplied time and synchronous fixture funding.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-FUNDED-BORROWER",
+      "symbol": "disbursed",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "Fixed 100-unit collateral, reviewed 60 percent quote limit, supplied time and synchronous fixture funding.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-CHARGED-OFF-DEBT",
+      "symbol": "debt",
+      "requirement": null,
+      "assumptions": "Separation of quote-currency lender cash, reserve, recovery wallet and borrower balance under a single fully charged-off draw.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-RESERVE-DEBIT",
+      "symbol": "reserve",
+      "requirement": null,
+      "assumptions": "Separation of quote-currency lender cash, reserve, recovery wallet and borrower balance under a single fully charged-off draw.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-RESERVE-CREDIT",
+      "symbol": "cash",
+      "requirement": null,
+      "assumptions": "Separation of quote-currency lender cash, reserve, recovery wallet and borrower balance under a single fully charged-off draw.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-OPEN-RESIDUAL",
+      "symbol": "residual",
+      "requirement": null,
+      "assumptions": "Separation of quote-currency lender cash, reserve, recovery wallet and borrower balance under a single fully charged-off draw.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-DUPLICATE-LOSS-REJECTED",
+      "symbol": "recognizeLoss",
+      "requirement": null,
+      "assumptions": "Separation of quote-currency lender cash, reserve, recovery wallet and borrower balance under a single fully charged-off draw.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-EXCESS-CASH-REJECTED",
+      "symbol": "recover",
+      "requirement": null,
+      "assumptions": "Separation of quote-currency lender cash, reserve, recovery wallet and borrower balance under a single fully charged-off draw.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-NO-EXCESS-CASH",
+      "symbol": "cash",
+      "requirement": null,
+      "assumptions": "Separation of quote-currency lender cash, reserve, recovery wallet and borrower balance under a single fully charged-off draw.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-NO-EXCESS-RESIDUAL",
+      "symbol": "residual",
+      "requirement": null,
+      "assumptions": "Separation of quote-currency lender cash, reserve, recovery wallet and borrower balance under a single fully charged-off draw.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-RECOVERY-CREDIT",
+      "symbol": "cash",
+      "requirement": null,
+      "assumptions": "Separation of quote-currency lender cash, reserve, recovery wallet and borrower balance under a single fully charged-off draw.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-RECOVERY-BUDGET",
+      "symbol": "recoveryBudget",
+      "requirement": null,
+      "assumptions": "Separation of quote-currency lender cash, reserve, recovery wallet and borrower balance under a single fully charged-off draw.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-FINAL-RESIDUAL",
+      "symbol": "residual",
+      "requirement": null,
+      "assumptions": "Separation of quote-currency lender cash, reserve, recovery wallet and borrower balance under a single fully charged-off draw.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-CLOSED-CASH-SUM",
+      "symbol": "cash",
+      "requirement": null,
+      "assumptions": "Separation of quote-currency lender cash, reserve, recovery wallet and borrower balance under a single fully charged-off draw.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F23-REPEAT-RECOVERY-REJECTED",
+      "symbol": "recover",
+      "requirement": null,
+      "assumptions": "Separation of quote-currency lender cash, reserve, recovery wallet and borrower balance under a single fully charged-off draw.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Controlled integer balances and supplied clock. The loss is an operator-approved full charge-off with zero liquidation proceeds. The recovery wallet contains 27 units."
+  ]
+}

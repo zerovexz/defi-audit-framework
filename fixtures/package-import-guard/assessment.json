@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "build": "solc",
+  "compiler": "0.8.30",
+  "source_root": "contracts",
+  "sources": {"contracts/Probe.sol": "a94051f834efe33fcd6ce4a233b89293de9f61df05e60938b22330321a4e96cf"},
+  "tests": {},
+  "review": null,
+  "documentation": {}
+}

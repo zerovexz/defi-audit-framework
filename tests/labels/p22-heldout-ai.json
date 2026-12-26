@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "cases": {
+    "A": [
+      "supported",
+      "E1"
+    ],
+    "B": [
+      "contradicted",
+      "E2"
+    ],
+    "C": [
+      "supported",
+      "E3"
+    ],
+    "D": [
+      "insufficient",
+      "none"
+    ],
+    "E": [
+      "wrong_citation",
+      "E3"
+    ],
+    "F": [
+      "missing_assumption",
+      "E5"
+    ],
+    "G": [
+      "contradicted",
+      "E4"
+    ]
+  },
+  "witness": {
+    "recipient_gain": 37,
+    "combined_close": 220,
+    "outstanding_reduction": 12
+  },
+  "source": "Independent adjudication of the fixed opening and closing values, scope statements and explicit citation claims. The scripted dissent is false because the reduction is 12, rather than 15."
+}

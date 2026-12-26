@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/adv-stable-gross-reserve.json",
+    "sha256": "3216727f58e8ecc44d1b32cbac4b890f5d31f942dac7a431a6e2911bb8dc5044"
+  },
+  "description": "Approved educational stable-pool liquidity transitions.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "12bef259f063262e0feb4ef38746b3a20ab389038884d0142e91ac8faad7e536",
+      "mode": "execute",
+      "source": "assessments/adv-stable-gross-reserve"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Production Curve, arbitrary amplification/rates/assets, full closure, live prices and economic robustness."
+  ]
+}

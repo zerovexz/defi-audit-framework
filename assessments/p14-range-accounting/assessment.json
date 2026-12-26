@@ -1,0 +1,20 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/RangeAmounts.sol": "b641a9696aea977a57c78240b4ebc5b67541924b4c1b03be57f9797f43917b93"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "ae2d70cb3907a34afa1a7f50133fe362cea543b5a4f926e18117e17c0a518657"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "534cfafbfe4d29124715152c13d91fcb442813920108350a614ee5666bea7fa2",
+    "specification.json": "d43acce3086cd9817c4d709fcffc9fe9cf3fec788d86eeb76496469315efcff1"
+  },
+  "category": "concentrated-amm",
+  "specification": "specification.json",
+  "scan": null
+}

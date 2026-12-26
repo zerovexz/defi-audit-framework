@@ -1,0 +1,58 @@
+{
+  "assertion_plan": {
+    "path": "specifications/assurance/handover-native-go.json",
+    "sha256": "532ccc2d467cdfb9fc63795f46ef86c915422fc32fa337b15b118854411229cf"
+  },
+  "description": "Explicit prepared settlement roles for the retained native package.",
+  "obligations": {
+    "native-batch-scenarios": {
+      "requirement": "native-admitted-schema-compatibility",
+      "roles": {
+        "bad-account": [
+          "bad-account-committed",
+          "bad-account-account-0",
+          "bad-account-account-1",
+          "bad-account-account-2",
+          "bad-account-conservation"
+        ],
+        "cancelled-batch": [
+          "cancelled-batch-committed",
+          "cancelled-batch-account-0",
+          "cancelled-batch-account-1",
+          "cancelled-batch-account-2",
+          "cancelled-batch-conservation"
+        ],
+        "overflow-prefix": [
+          "overflow-prefix-committed",
+          "overflow-prefix-account-0",
+          "overflow-prefix-account-1",
+          "overflow-prefix-account-2",
+          "overflow-prefix-conservation"
+        ],
+        "rejected-prefix": [
+          "rejected-prefix-committed",
+          "rejected-prefix-account-0",
+          "rejected-prefix-account-1",
+          "rejected-prefix-account-2",
+          "rejected-prefix-conservation"
+        ],
+        "reserve-payout": [
+          "reserve-payout-committed",
+          "reserve-payout-account-0",
+          "reserve-payout-account-1",
+          "reserve-payout-account-2",
+          "reserve-payout-conservation"
+        ],
+        "success-boundary": [
+          "success-boundary-committed",
+          "success-boundary-account-0",
+          "success-boundary-account-1",
+          "success-boundary-account-2",
+          "success-boundary-conservation"
+        ]
+      },
+      "scope": "Whole balance vector and commit status for the six approved native batch scenarios."
+    }
+  },
+  "schema": 1
+}

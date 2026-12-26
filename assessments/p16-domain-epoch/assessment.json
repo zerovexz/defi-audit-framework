@@ -1,0 +1,20 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/EpochSettings.sol": "730bc04aea2abbfdd3e7c2888e00da53d2371922e7364e9c66389f3807e344ec"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "de7bb15d9c66e08f1350b17043f799a5cf944ebeb359be9e8da8a1cc3f536a2c"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "a24997ede8511b877eb693a51cf00d82be7c1b96cf107eddf3be0769173e4163",
+    "specification.json": "602d216e71a5730ac38736f1f76f1249e2210e6a4a4004abbf063c9d4dfabf84"
+  },
+  "category": "message-authorization",
+  "specification": "specification.json",
+  "scan": null
+}

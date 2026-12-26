@@ -1,0 +1,59 @@
+{
+  "schema": 3,
+  "anchors": [
+    {
+      "requirement": "oracle-unit-consistency",
+      "job": "d8502fcfc841428fa857d2069b8686b7",
+      "sha256": "43865e071f03e1c7bdfbfd12b3a64a003e2a464d3e0123aa953f25607fe1bb3d",
+      "property": "H16-FALLBACK-VALUATION",
+      "tool": "implementation_observation",
+      "checks": 1,
+      "support": "implementation"
+    },
+    {
+      "requirement": "domain-epoch-rotation",
+      "job": "f79737d525af4fa99e117da42d17ad74",
+      "sha256": "888680ec28f4224975e34133ee2dc451cd4f3f6dab2f60e217fcafdb1b240435",
+      "property": "D16-CURRENT-ACCEPT",
+      "tool": "implementation_observation",
+      "checks": 1,
+      "support": "implementation"
+    },
+    {
+      "requirement": "governance-expiry-window",
+      "job": "2654d315a3c74d1490076fdaaae5b823",
+      "sha256": "0957d5027b4cbb2ca5aed30ac4abe42ff36292549947f2909165d6dca260a84d",
+      "property": "M16-AFTER-EXPIRY",
+      "tool": "implementation_observation",
+      "checks": 1,
+      "support": "implementation"
+    },
+    {
+      "requirement": "vyper-share-preview",
+      "job": "725b1fd3eb5d4a3bab7ab14b15721500",
+      "sha256": "b14e920cdbba88352470b1f6a8641454f48db78a6a9b87da8c314f353222f82a",
+      "property": "E16-VYPER-SHARE-PREVIEW",
+      "tool": "vyper",
+      "checks": 6,
+      "support": "implementation"
+    },
+    {
+      "requirement": "vyper-typed-accounting-interface",
+      "job": "725b1fd3eb5d4a3bab7ab14b15721500",
+      "sha256": "b14e920cdbba88352470b1f6a8641454f48db78a6a9b87da8c314f353222f82a",
+      "property": "E16-VYPER-TYPE-CONTROL",
+      "tool": "vyper",
+      "checks": 1,
+      "support": "compiler"
+    },
+    {
+      "requirement": "receipt-relational-partition",
+      "job": "b00ff39f79d74f51b2080fff2ff64809",
+      "sha256": "7a02325532d96cf5293097c329deee215ae808e69be6f93eff2d08f7e251fcdd",
+      "property": "O16-JOURNAL-PARTITION",
+      "tool": "alloy",
+      "checks": 3,
+      "support": "model"
+    }
+  ]
+}

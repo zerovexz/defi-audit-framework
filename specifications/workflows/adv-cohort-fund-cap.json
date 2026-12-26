@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/adv-cohort-fund-cap.json",
+    "sha256": "24ddd94b470d944597c5cdf358703dadaf25d656bd0dc33d111a48a671d48566"
+  },
+  "description": "Approved educational signed portfolio accounting observation.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "fbbc550bdafabace6458c425b1018ffda1143b2f2c1781393ed78ff9d105fe22",
+      "mode": "execute",
+      "source": "assessments/advanced-cohort-funding-withdrawal--insurance"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Real collateral, authorization, oracle truth, liquidation liquidity and production deployment."
+  ]
+}

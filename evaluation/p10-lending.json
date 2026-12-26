@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "manifest_sha256": "11c3480bb46dc90ff971219b6824aa429abafa515340688e534e210c91939b5e",
+  "labels": {
+    "L10-ACCRUAL-ROUND": "matched_control",
+    "L10-ZERO-RATE": "matched_control",
+    "L10-TRUNCATE": "matched_control",
+    "L10-RECORDER-CONTROL": "seeded_measurement_discrepancy"
+  }
+}

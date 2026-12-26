@@ -1,0 +1,17 @@
+[package]
+name = "anchor-cpi-book"
+version = "0.1.0"
+edition = "2021"
+build = false
+[lib]
+crate-type = ["cdylib", "lib"]
+[features]
+default = []
+no-entrypoint = []
+cpi = ["no-entrypoint"]
+no-idl = []
+no-log-ix-name = []
+anchor-debug = []
+[dependencies.anchor-lang]
+path = "../../../anchor-lang-0.32.1"
+default-features = false

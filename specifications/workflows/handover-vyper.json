@@ -1,0 +1,19 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/handover-vyper.json",
+    "sha256": "b8958c4b4da14348785bafb510926e2b3a62108fe280d4dd1b60d4b682b7bcda"
+  },
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "313dcecbf11ea4640873c0f77167788803e93c13406364b4d56b086dc15a7833",
+      "mode": "execute",
+      "profile": "settlement-v1",
+      "source": "assessments/cycle2-vyper"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

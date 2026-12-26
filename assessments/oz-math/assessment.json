@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "build": "solc",
+  "compiler": "0.8.30",
+  "source_root": "contracts",
+  "sources": {"contracts/utils/math/Math.sol": "85a2caf3bd06579fb55236398c1321e15fd524a8fe140dff748c0f73d7a52345"},
+  "tests": {"probes/Observe.t.sol": "986b22de0839d28235a2491afe18ca585a0e0d1c30b43651914cf2a506f54210"},
+  "review": "integer_math",
+  "documentation": {
+    "README.md": "d18cbebf0de79df5d8be27a05c67b7a8572f50f6c1b58b51176389f468e86070",
+    "LICENSE": "0e05b4f45c8769ece14ba2d202bf6f5ed7132600b642c981266f7255e0187ea3"
+  }
+}

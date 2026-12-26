@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "closures": {
+    "collateral-transition-health": {
+      "checks": [
+        "deposit-posts-collateral",
+        "withdraw-below-health-rejected",
+        "rejected-withdraw-preserves-posted",
+        "rejected-withdraw-preserves-wallet",
+        "accepted-withdraw-posted-wallet",
+        "withdraw-amount",
+        "reserve-reallocation-below-health-rejected",
+        "reallocation-rejection-preserves-posted",
+        "reallocation-rejection-keeps-reserve",
+        "reallocation-accounts-for-all-collateral",
+        "reserve-reallocation-at-exact-limit",
+        "reallocation-preserves-debt",
+        "current-debt-fits-collateral"
+      ],
+      "limitations": "One local collateral unit, fixed 60-percent margin, supplied quotes and one borrower. Deposits, accepted withdrawals, and reserve reallocation within this profile."
+    },
+    "oracle-recovery-confidence": {
+      "checks": [
+        "wide-spread-uses-eligible-fallback",
+        "no-eligible-sample-rejects",
+        "outage-preserves-collateral",
+        "outage-preserves-wallet",
+        "outage-preserves-debt",
+        "recovered-fresh-valuation",
+        "recovered-collateral-conserves",
+        "recovered-withdrawal-credits-wallet",
+        "recovery-preserves-debt"
+      ],
+      "limitations": "Independent fixture feeds, two-tick freshness, one-unit spread and a supplied clock. Oracle authenticity and deployed time trust remain outside the checked domain."
+    },
+    "priced-closeout-surplus": {
+      "checks": [
+        "closeout-uses-valid-valuation",
+        "stale-closeout-keeps-principal",
+        "above-valuation-proceeds-rejected",
+        "surplus-proceeds-reconcile",
+        "surplus-pays-borrower",
+        "surplus-preserves-reserves",
+        "surplus-buyer-receives-collateral",
+        "surplus-leaves-no-loss",
+        "surplus-clears-debt",
+        "shortfall-lender-covers-buyer-plus-reserve",
+        "shortfall-reports-residual",
+        "shortfall-pays-no-surplus",
+        "shortfall-consumes-used-reserves",
+        "shortfall-retains-buyer-delivery",
+        "shortfall-clears-debt",
+        "surplus-conserves-cash",
+        "shortfall-conserves-cash",
+        "no-repeat-closeout",
+        "repeat-preserves-cash"
+      ],
+      "limitations": "One reviewed quote unit and two simulated cash settlements. Includes above-value and stale valuation rejection, both reserve and surplus branches, residual loss, and cash reconciliation. No auction."
+    },
+    "composed-role-revocation": {
+      "checks": [
+        "roles-early-rate",
+        "roles-early-reserve",
+        "roles-revoked-rate",
+        "roles-revoked-reserve",
+        "roles-revoked-rate-value",
+        "roles-revoked-reserve-value",
+        "roles-old-rate-invalid",
+        "roles-old-reserve-invalid",
+        "roles-new-rate-accept",
+        "roles-new-reserve-accept",
+        "roles-new-rate-value",
+        "roles-new-reserve-value",
+        "roles-repeat-rate-reject",
+        "roles-expired-reserve-reject",
+        "roles-expired-reserve-unchanged",
+        "roles-new-epoch"
+      ],
+      "limitations": "Two separately pinned books share one AccessControl registry. Fixed delegation, epoch fencing, bounded timelock and supplied current tick."
+    },
+    "vyper-component-settlement": {
+      "checks": [
+        "vyper-opening-funding",
+        "vyper-first-accepted",
+        "vyper-first-reconciles-cash",
+        "vyper-first-paid-exact-claim",
+        "vyper-first-claim-cleared",
+        "vyper-underfunded-rejects",
+        "vyper-rejection-preserves-custody",
+        "vyper-rejection-pays-zero",
+        "vyper-rejection-preserves-obligation",
+        "vyper-new-funding-matches-delta",
+        "vyper-retry-accepted",
+        "vyper-retry-pays-pending-amount",
+        "vyper-retry-settles-pending",
+        "vyper-retry-reconciles-custody",
+        "vyper-repeat-rejected",
+        "vyper-repeat-preserves-custody",
+        "vyper-total-custody-conserved"
+      ],
+      "limitations": "Exactly two closed components of Vyper 0.4.3, a fixed custody ABI and two local claimants, measured through underfunding, retry and once-only settlement."
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "checks": [
+    {
+      "assumptions": "Raw recorder row only; expected behavior is supplied by the independent assertion plan.",
+      "operator": "equal",
+      "origin": "independent_reference",
+      "property": "CONTROL-01",
+      "symbol": "test_RecordObservations"
+    }
+  ],
+  "limitations": [
+    "Recorder operands do not define financial expectations."
+  ],
+  "schema": 1
+}

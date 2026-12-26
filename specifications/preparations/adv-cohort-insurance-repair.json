@@ -1,0 +1,33 @@
+{
+  "alias": "pool",
+  "description": "Approved educational signed portfolio accounting observation.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/Cohort.sol"
+    ],
+    "tests": [
+      "contracts/Recorder.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/adv-cohort-insurance-repair.json",
+    "sha256": "a2ce8c3c2af4c5f221b39e3c9772eddd2e85c6a20c9f797daed984e659cfa599"
+  },
+  "name": "adv-cohort-insurance-repair",
+  "profile": "recorded-relations",
+  "project": "adv-cohort-insurance-repair",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/advanced-cohort-partial-insurance--repair",
+  "source_root": "contracts",
+  "unassessed": [
+    "Real collateral, authorization, oracle truth, liquidation liquidity and production deployment."
+  ]
+}

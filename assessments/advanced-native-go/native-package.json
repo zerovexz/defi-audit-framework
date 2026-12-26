@@ -1,0 +1,13 @@
+{
+  "compiler_args": [],
+  "entry": "main.go",
+  "files": {
+    "cases.json": "211f06a9a4186fced8ca4e19c10ef4036fca6096d11d4b251ace7abd909a601a",
+    "go.mod": "dd05252bfebb264d7726ac6602d46fea13ee82e67966ddce092c311e255c9d25",
+    "ledger/ledger.go": "d34bc5927b8b272d776376d7131b53cadd15021542b775856b2711fc4a6e15d0",
+    "main.go": "cded6b41fe61d264e52935df3ad374296775a07943a95a96ab1fddc2a66362c0"
+  },
+  "language": "go",
+  "schema": 1,
+  "toolchain": "1.27.5"
+}

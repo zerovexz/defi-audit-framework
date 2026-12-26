@@ -1,0 +1,41 @@
+{
+  "schema": 5,
+  "anchors": [
+    {
+      "requirement": "vyper-closed-source-bundle",
+      "job": "15735cfe05dd424abc32eb3989a8157b",
+      "sha256": "fe3f651faee9474290a1dfb70737682f8c74f1c97b92b95269369f499dbb12d3",
+      "property": "E16-VYPER-SHARE-PREVIEW",
+      "tool": "vyper-admitted",
+      "checks": 6,
+      "support": "implementation"
+    },
+    {
+      "requirement": "concrete-evm-return-replay",
+      "job": "219b8a1a5236451c8756cdbb594a22c5",
+      "sha256": "1180ce54e8d837de041eefbb72defce6a6845b2f1c71b00b78bfd612bfb70d20",
+      "property": "E18-CONCRETE-EVM-SEMANTICS",
+      "tool": "evmone",
+      "checks": 4,
+      "support": "implementation"
+    },
+    {
+      "requirement": "explicit-clock-release-window",
+      "job": "41780302f20f4813a0e72c82b430bead",
+      "sha256": "c86606b953febe9654086fe5b59f30a7b02b19d4a014330473c62d6af2511ac6",
+      "property": "R18-AFTER-BALANCE",
+      "tool": "implementation_observation",
+      "checks": 1,
+      "support": "implementation"
+    },
+    {
+      "requirement": "stableswap-fee-reconciliation",
+      "job": "34e1a28e875c49f8bea0191287a6f5eb",
+      "sha256": "feca27fb3f428b1da47eca5a18ba03003a180cc58b685c0ef734012276680c5a",
+      "property": "G18-STABLESWAP-FEE-RECONCILIATION",
+      "tool": "curvesim",
+      "checks": 4,
+      "support": "model"
+    }
+  ]
+}

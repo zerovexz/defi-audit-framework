@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "fixture_manifest_sha256": "a431597c80b57c45953aaff2ea28187fb382c487e24ef327b14d68802b87000a",
+  "findings": {
+    "clean/ledger.go": [],
+    "seeded/ledger.go": [
+      {
+        "rule": "SA4006",
+        "line": 10
+      }
+    ]
+  },
+  "source": "A human reading of the first assignment in each Balance function. The clean value can reach its return; the seeded value is unconditionally overwritten."
+}

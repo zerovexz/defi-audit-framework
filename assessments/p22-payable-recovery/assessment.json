@@ -1,0 +1,27 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/Payable.sol": "4b57cb1d7ff2b444617410a2674129b3509ea20bac6b57a629c8d9bd3de6a038",
+    "contracts/token/ERC20/utils/SafeERC20.sol": "ac1fd9fa99b194a8db8dfa9ae8e3ff44feaa8f16668241fd2b66ae8b47d7c082",
+    "contracts/token/ERC20/IERC20.sol": "01b6f5c4fa45fd38822b286ecef6daf983d27306dd6362496fa71b3e4600b72c",
+    "contracts/interfaces/IERC1363.sol": "9c3a75a925a6dac9e88b03cddc58d42fe3131b0aaaad84408521f3f7af2f991b",
+    "contracts/interfaces/IERC165.sol": "dfb3f56fa928a7c6cae41a7ce2c86b9210fa18d33fa26389099d66a0fa790368",
+    "contracts/interfaces/IERC20.sol": "0158e2d3e0e28bedd99eec13dcf1a8aa3a70a5b7e4bb2ad709609c95fcc740d1",
+    "contracts/utils/introspection/IERC165.sol": "9055c2994b37dea1a41b7b7926dcb510f05dbe2540b0aafc5fbee9558fffd0ca"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "633026cc901e51047ea20ea25e5c2f248a788bb541b534bc433e303d01dfecee"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "2ae6c46acfbc55d2305753247a19edd09e0a1c484d1c7ec07e565e704c7cb528",
+    "specification.json": "a6b4af965e3990a2d53a962046c74323e4f51befba1b0bed571c3743d9bbce35",
+    "LICENSE": "13cd784a6c31361f0e0c6aa3b410a1cb9a079868b7314c13e3eb8a75351746b9"
+  },
+  "category": "token-integration",
+  "specification": "specification.json",
+  "scan": null
+}

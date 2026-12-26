@@ -1,0 +1,20 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/Market.sol": "06a8c1c4601ac151bfde3fdd7fd0561e2c26aa178e98648be24e31255732679a"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "c17a6a26d01e7a41bd787654ed3f8e6f355ad3f9c702cddc1bcec15f6cfc4ac0"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "08eb11937b4c14704a3bcd340256e659aac039954dbd1408200c84d5fea928bb",
+    "specification.json": "3375cb2aec2d0dbdbf2566b8956db438ad1ae3c1ae5e1036e92ba5688ea2fffa"
+  },
+  "category": "market-accounting",
+  "specification": "specification.json",
+  "scan": null
+}

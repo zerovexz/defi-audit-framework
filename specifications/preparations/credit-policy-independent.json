@@ -1,0 +1,33 @@
+{
+  "alias": "package",
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/CreditPool.sol"
+    ],
+    "tests": [
+      "contracts/ObserveCredit.t.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/credit-policy-admission.json",
+    "sha256": "ed327e28f0c38cb7f9a98f622139c8429664940677933105230e634a7189435f"
+  },
+  "name": "credit-policy-independent",
+  "profile": "recorded-relations",
+  "project": "credit-policy-independent",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/credit-policy-independent",
+  "source_root": "contracts",
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "files": {
+    "Anchor.toml": "a11dcadfd72e77bf16dd7db570254af66872c65ab37be8652deea1139120f882",
+    "Cargo.toml": "a66cd5617c24f15110e1080023c5c5671eb2143066e53e02841e0a781056ba9f",
+    "programs/book/Cargo.toml": "120c9afa874e1014e91bbf489e59390cd884b0f01ce3b5f7cdab4b4699a21af5",
+    "programs/book/src/lib.rs": "ca30ecb5fcdcc0bbdd70b52e60bed76db60adaecb1785a38a00ce4219ee02c4c",
+    "programs/router/Cargo.toml": "447c60a2992c588d93b4b3ecc98caded1e56c2866abf932c3d28add6f679fe56",
+    "programs/router/src/lib.rs": "01232fe7a3a926e9f10d5ca2afffdbaa6053c34e8164ba146673670347cee781"
+  },
+  "members": {
+    "anchor-cpi-book": {
+      "path": "programs/book",
+      "program_id": "DEKVuWHr2ym1FPGrx53JfSh5Bk5RuWGR8rdmYo7SEJNx"
+    },
+    "anchor-cpi-router": {
+      "path": "programs/router",
+      "program_id": "DJEo3okrdH4EPUXNPNNDxKTqRuHdaZxEhGJRcBA2ydhf"
+    }
+  },
+  "schema": 1,
+  "workspace": "fixtures/anchor-cpi-workspace"
+}

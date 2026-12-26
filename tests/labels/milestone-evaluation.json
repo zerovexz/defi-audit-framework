@@ -1,0 +1,71 @@
+{
+  "classification": "Source defects, evidence alterations, missing execution and unsupported generalization graded separately.",
+  "custody": "Separate local-lead key; no external label custodian or blinded holdout claim.",
+  "expected": {
+    "N01": {
+      "numeric": 27,
+      "verdict": "satisfied"
+    },
+    "N02": {
+      "numeric": 1,
+      "verdict": "violated"
+    },
+    "N03": {
+      "numeric": null,
+      "verdict": "incomplete"
+    },
+    "N04": {
+      "numeric": null,
+      "verdict": "incomplete"
+    },
+    "N05": {
+      "numeric": null,
+      "verdict": "incomplete"
+    },
+    "N06": {
+      "numeric": null,
+      "verdict": "unsupported"
+    },
+    "N07": {
+      "numeric": null,
+      "verdict": "incomplete"
+    },
+    "N08": {
+      "numeric": null,
+      "verdict": "unsupported"
+    },
+    "W01": {
+      "numeric": 64,
+      "verdict": "satisfied"
+    },
+    "W02": {
+      "numeric": 23,
+      "verdict": "violated"
+    },
+    "W03": {
+      "numeric": 45,
+      "verdict": "violated"
+    },
+    "W04": {
+      "numeric": null,
+      "verdict": "incomplete"
+    },
+    "W05": {
+      "numeric": null,
+      "verdict": "incomplete"
+    },
+    "W06": {
+      "numeric": null,
+      "verdict": "incomplete"
+    },
+    "W07": {
+      "numeric": null,
+      "verdict": "unsupported"
+    },
+    "W08": {
+      "numeric": null,
+      "verdict": "incomplete"
+    }
+  },
+  "schema": 1
+}

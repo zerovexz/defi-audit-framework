@@ -1,0 +1,13 @@
+[profile.default]
+src = "contracts"
+test = "checks"
+solc = "0.8.30"
+evm_version = "cancun"
+ffi = false
+fs_permissions = []
+offline = true
+libs = []
+
+[profile.default.fuzz]
+runs = 64
+seed = "0x0000000000000000000000000000000000000000000000000000000000000081"

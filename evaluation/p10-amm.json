@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "manifest_sha256": "6b4be118cdd5e2c7c7eb7cce06c415850284cb8ad321cf6bc00e8245072423a4",
+  "labels": {
+    "A10-INITIAL-SHARES": "matched_control",
+    "A10-SWAP-QUOTE": "matched_control",
+    "A10-CREDIT-RESERVE": "matched_control",
+    "A10-DEBIT-RESERVE": "matched_control"
+  }
+}

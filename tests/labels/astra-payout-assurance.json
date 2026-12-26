@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "source_sha256": "7f447668f11b2b0a8cfcc0d279479b64e0aac48c704f906063c9c6ed9f9626fd",
+  "min_budget": 0,
+  "max_budget": 6,
+  "min_claim": 0,
+  "max_claim": 4,
+  "claim_count": 3,
+  "input_count": 875,
+  "controls": {
+    "original": {
+      "aggregate_passed": true,
+      "priority_passed": true,
+      "exact_mismatches": 0,
+      "first_divergence": null
+    },
+    "reverse-priority": {
+      "aggregate_passed": true,
+      "priority_passed": false,
+      "exact_mismatches": 538,
+      "first_divergence": {
+        "budget": 1,
+        "demands": [
+          0,
+          1,
+          1
+        ],
+        "expected": {
+          "payments": [
+            0,
+            1,
+            0
+          ],
+          "remaining": 0
+        },
+        "observed": {
+          "payments": [
+            0,
+            0,
+            1
+          ],
+          "remaining": 0
+        }
+      }
+    },
+    "omit-last": {
+      "aggregate_passed": false,
+      "priority_passed": true,
+      "exact_mismatches": 216,
+      "first_divergence": {
+        "budget": 1,
+        "demands": [
+          0,
+          0,
+          1
+        ],
+        "expected": {
+          "payments": [
+            0,
+            0,
+            1
+          ],
+          "remaining": 0
+        },
+        "observed": {
+          "payments": [
+            0,
+            0,
+            0
+          ],
+          "remaining": 1
+        }
+      }
+    },
+    "skip-exact-payment": {
+      "aggregate_passed": false,
+      "priority_passed": false,
+      "exact_mismatches": 235,
+      "first_divergence": {
+        "budget": 1,
+        "demands": [
+          0,
+          0,
+          1
+        ],
+        "expected": {
+          "payments": [
+            0,
+            0,
+            1
+          ],
+          "remaining": 0
+        },
+        "observed": {
+          "payments": [
+            0,
+            0,
+            0
+          ],
+          "remaining": 1
+        }
+      }
+    },
+    "equivalent-cap": {
+      "aggregate_passed": true,
+      "priority_passed": true,
+      "exact_mismatches": 0,
+      "first_divergence": null
+    }
+  }
+}

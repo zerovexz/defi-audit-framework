@@ -1,0 +1,11 @@
+{
+  "authorization": "User-approved local educational compiler-error control.",
+  "documentation": [],
+  "id": "prototype-compile-control",
+  "limits": [
+    "Deliberately invalid Solidity syntax exercises tool failure and unavailable observations only."
+  ],
+  "schema": 1,
+  "source": "assessments/prototype-compile-control",
+  "supplements": []
+}

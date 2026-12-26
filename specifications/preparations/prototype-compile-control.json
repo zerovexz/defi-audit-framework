@@ -1,0 +1,33 @@
+{
+  "alias": "package",
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/Book.sol"
+    ],
+    "tests": [
+      "checks/Observe.t.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/prototype-compile-control.json",
+    "sha256": "7c7e727d73957fec5df451b60e1c46e102d7597c33d1e1b29ff085b7c21af7c2"
+  },
+  "name": "prototype-compile-control",
+  "profile": "recorded-relations",
+  "project": "prototype-compile-control",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/prototype-compile-control",
+  "source_root": "contracts",
+  "unassessed": [
+    "The control deliberately cannot compile. Its runtime evidence is incomplete."
+  ]
+}

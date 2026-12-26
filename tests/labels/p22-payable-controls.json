@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "fixture_manifest_sha256": "0f89ff2630f5b3490526a76d57472160019079c92b576947ab3f9a6af3152f95",
+  "facts": {
+    "OPEN-PENDING": 37,
+    "OPEN-RESERVE": 211,
+    "OPEN-PAYEE": 9,
+    "FALSE-REJECT": 0,
+    "FALSE-PENDING": 37,
+    "FALSE-RESERVE": 211,
+    "FALSE-PAYEE": 9,
+    "RETRY-ACCEPT": 1,
+    "RETRY-PENDING": 0,
+    "RETRY-RESERVE": 174,
+    "RETRY-PAYEE": 46,
+    "CONSERVATION": 220,
+    "REPLAY-REJECT": 0,
+    "REPLAY-RESERVE": 174,
+    "REPLAY-PAYEE": 46,
+    "REPLAY-PENDING": 0
+  },
+  "source": "Independently fixed decimal opening values and integer ledger relations for the approved Phase 21 backlog fixture."
+}

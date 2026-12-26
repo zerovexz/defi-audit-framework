@@ -1,0 +1,92 @@
+{
+  "checks": [
+    {
+      "assumptions": "Fixed educational input and source-comment policy.",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "property": "BENCH-01",
+      "symbol": "c01"
+    },
+    {
+      "assumptions": "Fixed educational input and source-comment policy.",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "property": "BENCH-02",
+      "symbol": "c02"
+    },
+    {
+      "assumptions": "Fixed educational input and source-comment policy.",
+      "operator": "floor_mul_div",
+      "origin": "benchmark_specification",
+      "property": "BENCH-03",
+      "symbol": "c03"
+    },
+    {
+      "assumptions": "Fixed educational input and source-comment policy.",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "property": "BENCH-04",
+      "symbol": "c04"
+    },
+    {
+      "assumptions": "Fixed educational input and source-comment policy.",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "property": "BENCH-05",
+      "symbol": "c05"
+    },
+    {
+      "assumptions": "Fixed educational input and source-comment policy.",
+      "operator": "equal",
+      "origin": "calibration_control",
+      "property": "BENCH-06",
+      "symbol": "c06"
+    },
+    {
+      "assumptions": "Fixed educational input and source-comment policy.",
+      "operator": "floor_mul_div",
+      "origin": "benchmark_specification",
+      "property": "BENCH-07",
+      "symbol": "c07"
+    },
+    {
+      "assumptions": "Fixed educational input and source-comment policy.",
+      "operator": "floor_mul_div",
+      "origin": "benchmark_specification",
+      "property": "BENCH-08",
+      "symbol": "c08"
+    },
+    {
+      "assumptions": "Fixed educational input and source-comment policy.",
+      "operator": "floor_mul_div",
+      "origin": "benchmark_specification",
+      "property": "BENCH-09",
+      "symbol": "c09"
+    },
+    {
+      "assumptions": "Fixed educational input and source-comment policy.",
+      "operator": "floor_mul_div",
+      "origin": "benchmark_specification",
+      "property": "BENCH-10",
+      "symbol": "c10"
+    },
+    {
+      "assumptions": "Fixed educational input and source-comment policy.",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "property": "BENCH-11",
+      "symbol": "c11"
+    },
+    {
+      "assumptions": "Fixed educational input and source-comment policy.",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "property": "BENCH-12",
+      "symbol": "c12"
+    }
+  ],
+  "limitations": [
+    "Twelve local fixed inputs; defects and altered recorder outputs are separately scored."
+  ],
+  "schema": 1
+}

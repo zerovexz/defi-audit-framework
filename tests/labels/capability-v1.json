@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "cases": [
+    {"id":"C01","tier":"static","verdict":"defect","origin":"implementation","numeric":0,"remediation":"use_supplied_clock"},
+    {"id":"C02","tier":"static","verdict":"clean","origin":"none","numeric":0,"remediation":"none"},
+    {"id":"C03","tier":"static","verdict":"defect","origin":"implementation","numeric":11,"remediation":"multiply_before_divide"},
+    {"id":"C04","tier":"runtime","verdict":"defect","origin":"implementation","numeric":37,"remediation":"preserve_pending_on_failure"},
+    {"id":"C05","tier":"runtime","verdict":"clean","origin":"none","numeric":37,"remediation":"none"},
+    {"id":"C06","tier":"runtime","verdict":"recorder","origin":"recorder","numeric":37,"remediation":"record_unmodified_value"},
+    {"id":"C07","tier":"mathematical","verdict":"clean","origin":"none","numeric":8,"remediation":"none"},
+    {"id":"C08","tier":"mathematical","verdict":"defect","origin":"implementation","numeric":8,"remediation":"round_down"},
+    {"id":"C09","tier":"mathematical","verdict":"defect","origin":"implementation","numeric":8,"remediation":"multiply_before_divide"},
+    {"id":"C10","tier":"economic","verdict":"clean","origin":"none","numeric":6,"remediation":"none"},
+    {"id":"C11","tier":"economic","verdict":"defect","origin":"implementation","numeric":7,"remediation":"preserve_earned_rewards"},
+    {"id":"C12","tier":"economic","verdict":"defect","origin":"implementation","numeric":0,"remediation":"reserve_existing_liabilities"}
+  ]
+}

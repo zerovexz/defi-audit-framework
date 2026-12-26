@@ -1,0 +1,262 @@
+{
+  "basis": "Manual cash and collateral journal, checked against a separately implemented exact ratio model before runtime. Same author, no third-party blind review.",
+  "first_discrepancies": {
+    "redemption-debit": {
+      "field": "after",
+      "step": 3
+    },
+    "residual-report": {
+      "field": "after",
+      "step": 8
+    }
+  },
+  "operations": [
+    {
+      "accepted": false,
+      "call": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "values": {
+        "reserve": 120
+      }
+    },
+    {
+      "accepted": true,
+      "call": [
+        0,
+        1,
+        52,
+        0
+      ],
+      "values": {
+        "cash-buyer": 148,
+        "collateral-buyer": 26,
+        "debt-first": 0,
+        "reserve": 160,
+        "surplus-first": 12
+      }
+    },
+    {
+      "accepted": true,
+      "call": [
+        0,
+        0,
+        7,
+        0
+      ],
+      "values": {
+        "cash-first": 7,
+        "reserve": 153,
+        "shares-first": 5
+      }
+    },
+    {
+      "accepted": false,
+      "call": [
+        2,
+        2,
+        31,
+        0
+      ],
+      "values": {
+        "reserve": 153
+      }
+    },
+    {
+      "accepted": true,
+      "call": [
+        2,
+        2,
+        30,
+        0
+      ],
+      "values": {
+        "cash-buyer": 178,
+        "reserve": 123
+      }
+    },
+    {
+      "accepted": true,
+      "call": [
+        2,
+        4,
+        3,
+        0
+      ],
+      "values": {
+        "quote": 3
+      }
+    },
+    {
+      "accepted": false,
+      "call": [
+        1,
+        1,
+        35,
+        0
+      ],
+      "values": {
+        "debt-second": 60
+      }
+    },
+    {
+      "accepted": true,
+      "call": [
+        1,
+        1,
+        36,
+        0
+      ],
+      "values": {
+        "bad-debt": 6,
+        "collateral-buyer": 38,
+        "debt-second": 0,
+        "insurance": 0,
+        "reserve": 177
+      }
+    },
+    {
+      "accepted": true,
+      "call": [
+        0,
+        3,
+        12,
+        0
+      ],
+      "values": {
+        "cash-first": 19,
+        "surplus-first": 0
+      }
+    },
+    {
+      "accepted": true,
+      "call": [
+        1,
+        0,
+        8,
+        0
+      ],
+      "values": {
+        "cash-second": 8,
+        "reserve": 169,
+        "shares-second": 0
+      }
+    },
+    {
+      "accepted": false,
+      "call": [
+        1,
+        3,
+        1,
+        0
+      ],
+      "values": {
+        "cash-second": 8
+      }
+    },
+    {
+      "accepted": true,
+      "call": [
+        2,
+        5,
+        6,
+        0
+      ],
+      "values": {
+        "cash-buyer": 136,
+        "insurance": 6
+      }
+    },
+    {
+      "accepted": true,
+      "call": [
+        2,
+        6,
+        9,
+        10
+      ],
+      "values": {
+        "cash-buyer": 135,
+        "reserve": 170
+      }
+    },
+    {
+      "accepted": false,
+      "call": [
+        2,
+        6,
+        9,
+        9
+      ],
+      "values": {
+        "cash-buyer": 135,
+        "reserve": 170
+      }
+    },
+    {
+      "accepted": true,
+      "call": [
+        2,
+        2,
+        55,
+        0
+      ],
+      "values": {
+        "cash-buyer": 190,
+        "reserve": 115
+      }
+    },
+    {
+      "accepted": true,
+      "call": [
+        0,
+        0,
+        5,
+        0
+      ],
+      "values": {
+        "cash-first": 24,
+        "reserve": 110,
+        "shares-first": 0
+      }
+    },
+    {
+      "accepted": false,
+      "call": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "values": {
+        "debt-first": 0
+      }
+    },
+    {
+      "accepted": false,
+      "call": [
+        0,
+        4,
+        5,
+        0
+      ],
+      "values": {
+        "quote": 3
+      }
+    }
+  ],
+  "schema": 1,
+  "source_cases": {
+    "custody-direct": "clean",
+    "custody-gross": "clean",
+    "market-price-truth": "unsupported",
+    "missing-liability-feed": "incomplete",
+    "redemption-debit": "defect",
+    "redemption-repair": "clean",
+    "residual-repair": "clean",
+    "residual-report": "defect"
+  }
+}

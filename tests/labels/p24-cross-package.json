@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "plan": "specifications/assurance/phase24-cross-package.json",
+  "plan_sha256": "fa268de720c11dc9b958aaf226f39987c31088c82ebfbe412d9d10d3d5999dad",
+  "bindings": {
+    "credit": {
+      "job": "48489423e4f945f8a62a35112504a7d8",
+      "evidence_sha256": "1928bf85440a68555a8094ccfb8975c97a0b39828d93720270e2466d1d7836eb"
+    },
+    "accrual": {
+      "job": "e0713315bb4a4fa594ca3948224babca",
+      "evidence_sha256": "c47972639dc64b42386ad8e0f56cb99010bc4aef05e8d6dc26b5601803480b09"
+    },
+    "weighted": {
+      "job": "4ee36d67f9044acaa139de384596858a",
+      "evidence_sha256": "0beabec5d67c215b85b837d76edb77fc5586bd260b5c486680e32f53a1dd0621"
+    },
+    "payable": {
+      "job": "460ea8eeaf4b4466b8d6a16a4da55ebb",
+      "evidence_sha256": "e82755cda47841fcdd4f807b52abfce92665bf8824f00a47d146138809ca05aa"
+    },
+    "storage": {
+      "job": "68c3262074bf4c0f861ddec1c500fc65",
+      "evidence_sha256": "a9e3940e77cae32341d8a31001216220dd68d88e53f9f0d1182509ac85283aa7"
+    },
+    "vault": {
+      "job": "2c495ff2d34e43e2889fd9c8f4bc6b41",
+      "evidence_sha256": "015f18689bf92df44e0db95a913d4855a3936c1b159c118d44933e36758dd04a"
+    }
+  },
+  "expected": {
+    "decline-preserves-lender-cash": "satisfied",
+    "decline-posts-no-debt": "satisfied",
+    "decline-posts-no-receipt": "satisfied",
+    "decline-is-reported": "satisfied",
+    "funded-cash-plus-receipt": "satisfied",
+    "funded-debt-equals-receipt": "satisfied",
+    "funded-draw-fits-eligible-cap": "satisfied",
+    "loss-partitions-principal": "satisfied",
+    "recovery-reduces-only-uncovered-claim": "satisfied",
+    "unfunded-recovery-preserves-loss": "satisfied",
+    "compound-accrual-rounds-down": "satisfied",
+    "compound-zero-rate-adds-nothing": "satisfied",
+    "compound-truncates-fractional-unit": "satisfied",
+    "compound-opposed-recorder-value": "violated",
+    "weighted-first-fee-splits": "satisfied",
+    "weighted-first-cash-reconciles": "satisfied",
+    "weighted-total-fee-splits": "satisfied",
+    "weighted-total-cash-reconciles": "satisfied",
+    "weighted-rejection-keeps-out-reserve": "satisfied",
+    "weighted-rejection-keeps-custody": "satisfied",
+    "weighted-rejection-keeps-fee": "satisfied",
+    "payable-decline-preserves-liability": "satisfied",
+    "payable-decline-preserves-funding": "satisfied",
+    "payable-decline-preserves-payee": "satisfied",
+    "payable-retry-clears-liability": "satisfied",
+    "payable-retry-debits-exact-units": "satisfied",
+    "payable-retry-credits-exact-units": "satisfied",
+    "payable-replay-preserves-payee": "satisfied",
+    "payable-replay-preserves-funding": "satisfied",
+    "payable-decline-success-only-check": "not_applicable",
+    "migration-retains-cycle": "satisfied",
+    "migration-retains-limit": "satisfied",
+    "migration-retains-reserve": "satisfied",
+    "migration-retains-payable": "satisfied",
+    "migration-has-distinct-namespace-roots": "satisfied",
+    "unauthorized-upgrade-preserves-boundary": "satisfied",
+    "repeat-migration-rejected": "satisfied",
+    "oz-deposit-preview-direction": "satisfied",
+    "oz-withdraw-preview-direction": "satisfied",
+    "oz-redeem-preview-direction": "satisfied",
+    "oz-deposit-mint-delta": "satisfied",
+    "oz-deposit-asset-delta": "satisfied",
+    "oz-withdraw-asset-delta": "satisfied",
+    "oz-withdraw-share-delta": "satisfied",
+    "oz-redeem-asset-delta": "satisfied",
+    "oz-redeem-share-delta": "satisfied",
+    "oz-deposit-rounding-reference": "satisfied",
+    "oz-withdraw-rounding-reference": "satisfied",
+    "oz-redeem-rounding-reference": "satisfied",
+    "solmate-deposit-preview-direction": "satisfied",
+    "solmate-withdraw-preview-direction": "satisfied",
+    "solmate-redeem-preview-direction": "satisfied",
+    "solmate-deposit-mint-delta": "satisfied",
+    "solmate-deposit-asset-delta": "satisfied",
+    "solmate-withdraw-asset-delta": "satisfied",
+    "solmate-withdraw-share-delta": "satisfied",
+    "solmate-redeem-asset-delta": "satisfied",
+    "solmate-redeem-share-delta": "satisfied",
+    "solmate-deposit-rounding-reference": "satisfied",
+    "solmate-withdraw-rounding-reference": "satisfied",
+    "solmate-redeem-rounding-reference": "satisfied"
+  }
+}

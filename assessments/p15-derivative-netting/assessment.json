@@ -1,0 +1,20 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/MarginSettlement.sol": "03334b275fde9f522ab8237ed4c5f19916b342514a63df601bfddb1a26fdd11b"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "a421c0a7f94ed6fb21be827441819320a4c4526f0dd3dd76d80ba89ed04361bd"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "e31495e971586e0d7d857fe393edd1474aa0e58cd7f1d6a9517f24dac1c2a95e",
+    "specification.json": "fe7b31642f8201b5ce2114acae11dc9016f48221c5fcba763dee9dcd04fe13af"
+  },
+  "category": "derivatives-margin",
+  "specification": "specification.json",
+  "scan": null
+}

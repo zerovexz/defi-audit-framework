@@ -1,0 +1,47 @@
+{
+  "cases": [
+    {
+      "exit": 0,
+      "id": "partial-settlement",
+      "stderr": "",
+      "stdin": "120 90 40 40\n",
+      "stdout": "applied 80 50 40\n"
+    },
+    {
+      "exit": 0,
+      "id": "exact-settlement",
+      "stderr": "",
+      "stdin": "15 15 15 15\n",
+      "stdout": "applied 0 0 15\n"
+    },
+    {
+      "exit": 0,
+      "id": "short-receipt",
+      "stderr": "",
+      "stdin": "90 60 25 24\n",
+      "stdout": "rejected 90 60 0\n"
+    },
+    {
+      "exit": 0,
+      "id": "insufficient-reserve",
+      "stderr": "",
+      "stdin": "10 20 11 11\n",
+      "stdout": "rejected 10 20 0\n"
+    },
+    {
+      "exit": 0,
+      "id": "insufficient-liability",
+      "stderr": "",
+      "stdin": "20 10 11 11\n",
+      "stdout": "rejected 20 10 0\n"
+    },
+    {
+      "exit": 2,
+      "id": "invalid-frame",
+      "stderr": "",
+      "stdin": "10 20\n",
+      "stdout": ""
+    }
+  ],
+  "schema": 1
+}

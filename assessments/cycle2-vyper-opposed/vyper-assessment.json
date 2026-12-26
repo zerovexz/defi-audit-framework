@@ -1,0 +1,10 @@
+{
+  "compiler": "0.4.3",
+  "files": {
+    "Custody.vy": "998eacb9c3d25b0d9e105a710c5e4e0d521c63d9de00fc710a1e754f943166bf",
+    "CustodyABI.vyi": "64e39a2ed751c6bbf2237bcf9544488d100ebfa7c36c603c297da0b517ff9df2",
+    "Settlement.vy": "5dc4ebf94c82f209b89f721abe8f1f3e701bdb312beb4845a71539d6e4381c4a"
+  },
+  "profile": "settlement-v1",
+  "schema": 3
+}

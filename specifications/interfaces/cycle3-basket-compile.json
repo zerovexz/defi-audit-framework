@@ -1,0 +1,2703 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "opening-reserve-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "opening-reserve-a",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "opening-reserve-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "opening-reserve-b",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "opening-supply"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "opening-supply",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "opening-pending"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "opening-pending",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "opening-paid-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "opening-paid-a",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "opening-paid-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "opening-paid-b",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "opening-loss"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "opening-loss",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "queued-reserve-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "queued-reserve-a",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "queued-reserve-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "queued-reserve-b",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "queued-supply"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "queued-supply",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "queued-pending"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 55
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "queued-pending",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "queued-paid-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "queued-paid-a",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "queued-paid-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "queued-paid-b",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "queued-loss"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "queued-loss",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shock-reserve-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "shock-reserve-a",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shock-reserve-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "shock-reserve-b",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shock-supply"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "shock-supply",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shock-pending"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 55
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "shock-pending",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shock-paid-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "shock-paid-a",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shock-paid-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "shock-paid-b",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shock-loss"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "shock-loss",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-delivered"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 29
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "first-delivered",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-reserve-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 13
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "first-reserve-a",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-reserve-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "first-reserve-b",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-supply"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 41
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "first-supply",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-pending"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 26
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "first-pending",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-paid-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 7
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "first-paid-a",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-paid-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "first-paid-b",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-loss"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "first-loss",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-delivered"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "second-delivered",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-reserve-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 13
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "second-reserve-a",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-reserve-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "second-reserve-b",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-supply"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 41
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "second-supply",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-pending"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 26
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "second-pending",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-paid-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 7
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "second-paid-a",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-paid-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "second-paid-b",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-loss"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "second-loss",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovery-reserve-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 13
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "recovery-reserve-a",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovery-reserve-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 6
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "recovery-reserve-b",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovery-supply"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 41
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "recovery-supply",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovery-pending"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 26
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "recovery-pending",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovery-paid-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 7
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "recovery-paid-a",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovery-paid-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "recovery-paid-b",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovery-loss"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 9
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "recovery-loss",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-first-delivered"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 1
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "recovered-first-delivered",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-second-delivered"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 25
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "recovered-second-delivered",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-reserve-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 3
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "closed-reserve-a",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-reserve-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "closed-reserve-b",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-supply"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "closed-supply",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-pending"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "closed-pending",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-paid-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 17
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "closed-paid-a",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-paid-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 21
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "closed-paid-b",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-loss"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 9
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "closed-loss",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "excess-request-accepted"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "excess-request-accepted",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-reserve-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 3
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "final-reserve-a",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-reserve-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 4
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "final-reserve-b",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-supply"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "final-supply",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-pending"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "final-pending",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-paid-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 17
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "final-paid-a",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-paid-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 21
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "final-paid-b",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-loss"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "final-loss",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "opening-reserve-a"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "opening-paid-a"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "opening-a-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "opening-reserve-b"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "opening-paid-b"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "opening-b-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "opening-supply"
+          },
+          "op": "sum",
+          "right": {
+            "left": {
+              "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+              "denominator": 1,
+              "from_unit": "asset-a-unit",
+              "numerator": 2,
+              "op": "convert",
+              "operand": {
+                "fact": "opening-paid-a"
+              },
+              "rounding": "floor",
+              "unit": "quote-unit"
+            },
+            "op": "sum",
+            "right": {
+              "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+              "denominator": 1,
+              "from_unit": "asset-b-unit",
+              "numerator": 1,
+              "op": "convert",
+              "operand": {
+                "fact": "opening-paid-b"
+              },
+              "rounding": "floor",
+              "unit": "quote-unit"
+            }
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "opening-liability-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "opening-loss"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "left": {
+              "fact": "opening-supply"
+            },
+            "op": "difference",
+            "right": {
+              "left": {
+                "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+                "denominator": 1,
+                "from_unit": "asset-a-unit",
+                "numerator": 2,
+                "op": "convert",
+                "operand": {
+                  "fact": "opening-reserve-a"
+                },
+                "rounding": "floor",
+                "unit": "quote-unit"
+              },
+              "op": "sum",
+              "right": {
+                "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+                "denominator": 1,
+                "from_unit": "asset-b-unit",
+                "numerator": 1,
+                "op": "convert",
+                "operand": {
+                  "fact": "opening-reserve-b"
+                },
+                "rounding": "floor",
+                "unit": "quote-unit"
+              }
+            }
+          },
+          "op": "max",
+          "right": {
+            "unit": "quote-unit",
+            "value": 0
+          }
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "opening-residual-loss",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "queued-reserve-a"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "queued-paid-a"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "queued-a-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "queued-reserve-b"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "queued-paid-b"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "queued-b-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "queued-supply"
+          },
+          "op": "sum",
+          "right": {
+            "left": {
+              "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+              "denominator": 1,
+              "from_unit": "asset-a-unit",
+              "numerator": 2,
+              "op": "convert",
+              "operand": {
+                "fact": "queued-paid-a"
+              },
+              "rounding": "floor",
+              "unit": "quote-unit"
+            },
+            "op": "sum",
+            "right": {
+              "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+              "denominator": 1,
+              "from_unit": "asset-b-unit",
+              "numerator": 1,
+              "op": "convert",
+              "operand": {
+                "fact": "queued-paid-b"
+              },
+              "rounding": "floor",
+              "unit": "quote-unit"
+            }
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "queued-liability-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "queued-loss"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "left": {
+              "fact": "queued-supply"
+            },
+            "op": "difference",
+            "right": {
+              "left": {
+                "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+                "denominator": 1,
+                "from_unit": "asset-a-unit",
+                "numerator": 2,
+                "op": "convert",
+                "operand": {
+                  "fact": "queued-reserve-a"
+                },
+                "rounding": "floor",
+                "unit": "quote-unit"
+              },
+              "op": "sum",
+              "right": {
+                "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+                "denominator": 1,
+                "from_unit": "asset-b-unit",
+                "numerator": 1,
+                "op": "convert",
+                "operand": {
+                  "fact": "queued-reserve-b"
+                },
+                "rounding": "floor",
+                "unit": "quote-unit"
+              }
+            }
+          },
+          "op": "max",
+          "right": {
+            "unit": "quote-unit",
+            "value": 0
+          }
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "queued-residual-loss",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "shock-reserve-a"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "shock-paid-a"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "shock-a-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "shock-reserve-b"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "shock-paid-b"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "shock-b-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "shock-supply"
+          },
+          "op": "sum",
+          "right": {
+            "left": {
+              "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+              "denominator": 1,
+              "from_unit": "asset-a-unit",
+              "numerator": 2,
+              "op": "convert",
+              "operand": {
+                "fact": "shock-paid-a"
+              },
+              "rounding": "floor",
+              "unit": "quote-unit"
+            },
+            "op": "sum",
+            "right": {
+              "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+              "denominator": 1,
+              "from_unit": "asset-b-unit",
+              "numerator": 1,
+              "op": "convert",
+              "operand": {
+                "fact": "shock-paid-b"
+              },
+              "rounding": "floor",
+              "unit": "quote-unit"
+            }
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "shock-liability-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shock-loss"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "left": {
+              "fact": "shock-supply"
+            },
+            "op": "difference",
+            "right": {
+              "left": {
+                "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+                "denominator": 1,
+                "from_unit": "asset-a-unit",
+                "numerator": 2,
+                "op": "convert",
+                "operand": {
+                  "fact": "shock-reserve-a"
+                },
+                "rounding": "floor",
+                "unit": "quote-unit"
+              },
+              "op": "sum",
+              "right": {
+                "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+                "denominator": 1,
+                "from_unit": "asset-b-unit",
+                "numerator": 1,
+                "op": "convert",
+                "operand": {
+                  "fact": "shock-reserve-b"
+                },
+                "rounding": "floor",
+                "unit": "quote-unit"
+              }
+            }
+          },
+          "op": "max",
+          "right": {
+            "unit": "quote-unit",
+            "value": 0
+          }
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "shock-residual-loss",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "first-reserve-a"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "first-paid-a"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "first-a-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "first-reserve-b"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "first-paid-b"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "first-b-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "first-supply"
+          },
+          "op": "sum",
+          "right": {
+            "left": {
+              "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+              "denominator": 1,
+              "from_unit": "asset-a-unit",
+              "numerator": 2,
+              "op": "convert",
+              "operand": {
+                "fact": "first-paid-a"
+              },
+              "rounding": "floor",
+              "unit": "quote-unit"
+            },
+            "op": "sum",
+            "right": {
+              "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+              "denominator": 1,
+              "from_unit": "asset-b-unit",
+              "numerator": 1,
+              "op": "convert",
+              "operand": {
+                "fact": "first-paid-b"
+              },
+              "rounding": "floor",
+              "unit": "quote-unit"
+            }
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "first-liability-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-loss"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "left": {
+              "fact": "first-supply"
+            },
+            "op": "difference",
+            "right": {
+              "left": {
+                "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+                "denominator": 1,
+                "from_unit": "asset-a-unit",
+                "numerator": 2,
+                "op": "convert",
+                "operand": {
+                  "fact": "first-reserve-a"
+                },
+                "rounding": "floor",
+                "unit": "quote-unit"
+              },
+              "op": "sum",
+              "right": {
+                "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+                "denominator": 1,
+                "from_unit": "asset-b-unit",
+                "numerator": 1,
+                "op": "convert",
+                "operand": {
+                  "fact": "first-reserve-b"
+                },
+                "rounding": "floor",
+                "unit": "quote-unit"
+              }
+            }
+          },
+          "op": "max",
+          "right": {
+            "unit": "quote-unit",
+            "value": 0
+          }
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "first-residual-loss",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "second-reserve-a"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "second-paid-a"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "second-a-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "second-reserve-b"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "second-paid-b"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "second-b-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "second-supply"
+          },
+          "op": "sum",
+          "right": {
+            "left": {
+              "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+              "denominator": 1,
+              "from_unit": "asset-a-unit",
+              "numerator": 2,
+              "op": "convert",
+              "operand": {
+                "fact": "second-paid-a"
+              },
+              "rounding": "floor",
+              "unit": "quote-unit"
+            },
+            "op": "sum",
+            "right": {
+              "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+              "denominator": 1,
+              "from_unit": "asset-b-unit",
+              "numerator": 1,
+              "op": "convert",
+              "operand": {
+                "fact": "second-paid-b"
+              },
+              "rounding": "floor",
+              "unit": "quote-unit"
+            }
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "second-liability-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-loss"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "left": {
+              "fact": "second-supply"
+            },
+            "op": "difference",
+            "right": {
+              "left": {
+                "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+                "denominator": 1,
+                "from_unit": "asset-a-unit",
+                "numerator": 2,
+                "op": "convert",
+                "operand": {
+                  "fact": "second-reserve-a"
+                },
+                "rounding": "floor",
+                "unit": "quote-unit"
+              },
+              "op": "sum",
+              "right": {
+                "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+                "denominator": 1,
+                "from_unit": "asset-b-unit",
+                "numerator": 1,
+                "op": "convert",
+                "operand": {
+                  "fact": "second-reserve-b"
+                },
+                "rounding": "floor",
+                "unit": "quote-unit"
+              }
+            }
+          },
+          "op": "max",
+          "right": {
+            "unit": "quote-unit",
+            "value": 0
+          }
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "second-residual-loss",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "recovery-reserve-a"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "recovery-paid-a"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "recovery-a-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "recovery-reserve-b"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "recovery-paid-b"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 21
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "recovery-b-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "recovery-supply"
+          },
+          "op": "sum",
+          "right": {
+            "left": {
+              "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+              "denominator": 1,
+              "from_unit": "asset-a-unit",
+              "numerator": 2,
+              "op": "convert",
+              "operand": {
+                "fact": "recovery-paid-a"
+              },
+              "rounding": "floor",
+              "unit": "quote-unit"
+            },
+            "op": "sum",
+            "right": {
+              "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+              "denominator": 1,
+              "from_unit": "asset-b-unit",
+              "numerator": 1,
+              "op": "convert",
+              "operand": {
+                "fact": "recovery-paid-b"
+              },
+              "rounding": "floor",
+              "unit": "quote-unit"
+            }
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "recovery-liability-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovery-loss"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "left": {
+              "fact": "recovery-supply"
+            },
+            "op": "difference",
+            "right": {
+              "left": {
+                "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+                "denominator": 1,
+                "from_unit": "asset-a-unit",
+                "numerator": 2,
+                "op": "convert",
+                "operand": {
+                  "fact": "recovery-reserve-a"
+                },
+                "rounding": "floor",
+                "unit": "quote-unit"
+              },
+              "op": "sum",
+              "right": {
+                "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+                "denominator": 1,
+                "from_unit": "asset-b-unit",
+                "numerator": 1,
+                "op": "convert",
+                "operand": {
+                  "fact": "recovery-reserve-b"
+                },
+                "rounding": "floor",
+                "unit": "quote-unit"
+              }
+            }
+          },
+          "op": "max",
+          "right": {
+            "unit": "quote-unit",
+            "value": 0
+          }
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "recovery-residual-loss",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "closed-reserve-a"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "closed-paid-a"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "closed-a-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "closed-reserve-b"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "closed-paid-b"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 21
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "closed-b-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "closed-supply"
+          },
+          "op": "sum",
+          "right": {
+            "left": {
+              "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+              "denominator": 1,
+              "from_unit": "asset-a-unit",
+              "numerator": 2,
+              "op": "convert",
+              "operand": {
+                "fact": "closed-paid-a"
+              },
+              "rounding": "floor",
+              "unit": "quote-unit"
+            },
+            "op": "sum",
+            "right": {
+              "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+              "denominator": 1,
+              "from_unit": "asset-b-unit",
+              "numerator": 1,
+              "op": "convert",
+              "operand": {
+                "fact": "closed-paid-b"
+              },
+              "rounding": "floor",
+              "unit": "quote-unit"
+            }
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "closed-liability-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-loss"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "left": {
+              "fact": "closed-supply"
+            },
+            "op": "difference",
+            "right": {
+              "left": {
+                "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+                "denominator": 1,
+                "from_unit": "asset-a-unit",
+                "numerator": 2,
+                "op": "convert",
+                "operand": {
+                  "fact": "closed-reserve-a"
+                },
+                "rounding": "floor",
+                "unit": "quote-unit"
+              },
+              "op": "sum",
+              "right": {
+                "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+                "denominator": 1,
+                "from_unit": "asset-b-unit",
+                "numerator": 1,
+                "op": "convert",
+                "operand": {
+                  "fact": "closed-reserve-b"
+                },
+                "rounding": "floor",
+                "unit": "quote-unit"
+              }
+            }
+          },
+          "op": "max",
+          "right": {
+            "unit": "quote-unit",
+            "value": 0
+          }
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "closed-residual-loss",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "final-reserve-a"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "final-paid-a"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-a-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "final-a-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "final-reserve-b"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "final-paid-b"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-b-unit",
+          "value": 25
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "final-b-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "final-supply"
+          },
+          "op": "sum",
+          "right": {
+            "left": {
+              "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+              "denominator": 1,
+              "from_unit": "asset-a-unit",
+              "numerator": 2,
+              "op": "convert",
+              "operand": {
+                "fact": "final-paid-a"
+              },
+              "rounding": "floor",
+              "unit": "quote-unit"
+            },
+            "op": "sum",
+            "right": {
+              "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+              "denominator": 1,
+              "from_unit": "asset-b-unit",
+              "numerator": 1,
+              "op": "convert",
+              "operand": {
+                "fact": "final-paid-b"
+              },
+              "rounding": "floor",
+              "unit": "quote-unit"
+            }
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "final-liability-conservation",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-loss"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "left": {
+              "fact": "final-supply"
+            },
+            "op": "difference",
+            "right": {
+              "left": {
+                "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+                "denominator": 1,
+                "from_unit": "asset-a-unit",
+                "numerator": 2,
+                "op": "convert",
+                "operand": {
+                  "fact": "final-reserve-a"
+                },
+                "rounding": "floor",
+                "unit": "quote-unit"
+              },
+              "op": "sum",
+              "right": {
+                "basis": "Explicit educational fixed price: one A unit equals two quote units; one B unit equals one quote unit. No live price or oracle claim.",
+                "denominator": 1,
+                "from_unit": "asset-b-unit",
+                "numerator": 1,
+                "op": "convert",
+                "operand": {
+                  "fact": "final-reserve-b"
+                },
+                "rounding": "floor",
+                "unit": "quote-unit"
+              }
+            }
+          },
+          "op": "max",
+          "right": {
+            "unit": "quote-unit",
+            "value": 0
+          }
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "final-residual-loss",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-pending"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 1
+        }
+      },
+      "assumptions": "Two ordinary local assets, fixed A:B quote prices 2:1, B-first FIFO partial redemption; six then four B units supplied as recovery.",
+      "id": "remaining-queue-applicability",
+      "limit": "One bounded educational sequence; aggregate recipient balances, supplied loss/recovery and fixed prices only. Independent peer review pending.",
+      "purpose": "assessment",
+      "requirement": "stable-basket-recovery",
+      "when": {
+        "left": {
+          "unit": "quote-unit",
+          "value": 1
+        },
+        "relation": "at_most",
+        "right": {
+          "fact": "closed-pending"
+        }
+      }
+    }
+  ],
+  "description": "Two-asset FIFO redemption, residual loss and partial recovery accounting.",
+  "measurements": {
+    "closed-loss": {
+      "origin": "independent_reference",
+      "property": "BASKET-53",
+      "unit": "quote-unit"
+    },
+    "closed-paid-a": {
+      "origin": "independent_reference",
+      "property": "BASKET-51",
+      "unit": "asset-a-unit"
+    },
+    "closed-paid-b": {
+      "origin": "independent_reference",
+      "property": "BASKET-52",
+      "unit": "asset-b-unit"
+    },
+    "closed-pending": {
+      "origin": "independent_reference",
+      "property": "BASKET-50",
+      "unit": "quote-unit"
+    },
+    "closed-reserve-a": {
+      "origin": "independent_reference",
+      "property": "BASKET-47",
+      "unit": "asset-a-unit"
+    },
+    "closed-reserve-b": {
+      "origin": "independent_reference",
+      "property": "BASKET-48",
+      "unit": "asset-b-unit"
+    },
+    "closed-supply": {
+      "origin": "independent_reference",
+      "property": "BASKET-49",
+      "unit": "quote-unit"
+    },
+    "excess-request-accepted": {
+      "origin": "independent_reference",
+      "property": "BASKET-54",
+      "unit": "status"
+    },
+    "final-loss": {
+      "origin": "independent_reference",
+      "property": "BASKET-61",
+      "unit": "quote-unit"
+    },
+    "final-paid-a": {
+      "origin": "independent_reference",
+      "property": "BASKET-59",
+      "unit": "asset-a-unit"
+    },
+    "final-paid-b": {
+      "origin": "independent_reference",
+      "property": "BASKET-60",
+      "unit": "asset-b-unit"
+    },
+    "final-pending": {
+      "origin": "independent_reference",
+      "property": "BASKET-58",
+      "unit": "quote-unit"
+    },
+    "final-reserve-a": {
+      "origin": "independent_reference",
+      "property": "BASKET-55",
+      "unit": "asset-a-unit"
+    },
+    "final-reserve-b": {
+      "origin": "independent_reference",
+      "property": "BASKET-56",
+      "unit": "asset-b-unit"
+    },
+    "final-supply": {
+      "origin": "independent_reference",
+      "property": "BASKET-57",
+      "unit": "quote-unit"
+    },
+    "first-delivered": {
+      "origin": "independent_reference",
+      "property": "BASKET-22",
+      "unit": "quote-unit"
+    },
+    "first-loss": {
+      "origin": "independent_reference",
+      "property": "BASKET-29",
+      "unit": "quote-unit"
+    },
+    "first-paid-a": {
+      "origin": "independent_reference",
+      "property": "BASKET-27",
+      "unit": "asset-a-unit"
+    },
+    "first-paid-b": {
+      "origin": "independent_reference",
+      "property": "BASKET-28",
+      "unit": "asset-b-unit"
+    },
+    "first-pending": {
+      "origin": "independent_reference",
+      "property": "BASKET-26",
+      "unit": "quote-unit"
+    },
+    "first-reserve-a": {
+      "origin": "independent_reference",
+      "property": "BASKET-23",
+      "unit": "asset-a-unit"
+    },
+    "first-reserve-b": {
+      "origin": "independent_reference",
+      "property": "BASKET-24",
+      "unit": "asset-b-unit"
+    },
+    "first-supply": {
+      "origin": "independent_reference",
+      "property": "BASKET-25",
+      "unit": "quote-unit"
+    },
+    "opening-loss": {
+      "origin": "independent_reference",
+      "property": "BASKET-07",
+      "unit": "quote-unit"
+    },
+    "opening-paid-a": {
+      "origin": "independent_reference",
+      "property": "BASKET-05",
+      "unit": "asset-a-unit"
+    },
+    "opening-paid-b": {
+      "origin": "independent_reference",
+      "property": "BASKET-06",
+      "unit": "asset-b-unit"
+    },
+    "opening-pending": {
+      "origin": "independent_reference",
+      "property": "BASKET-04",
+      "unit": "quote-unit"
+    },
+    "opening-reserve-a": {
+      "origin": "independent_reference",
+      "property": "BASKET-01",
+      "unit": "asset-a-unit"
+    },
+    "opening-reserve-b": {
+      "origin": "independent_reference",
+      "property": "BASKET-02",
+      "unit": "asset-b-unit"
+    },
+    "opening-supply": {
+      "origin": "independent_reference",
+      "property": "BASKET-03",
+      "unit": "quote-unit"
+    },
+    "queued-loss": {
+      "origin": "independent_reference",
+      "property": "BASKET-14",
+      "unit": "quote-unit"
+    },
+    "queued-paid-a": {
+      "origin": "independent_reference",
+      "property": "BASKET-12",
+      "unit": "asset-a-unit"
+    },
+    "queued-paid-b": {
+      "origin": "independent_reference",
+      "property": "BASKET-13",
+      "unit": "asset-b-unit"
+    },
+    "queued-pending": {
+      "origin": "independent_reference",
+      "property": "BASKET-11",
+      "unit": "quote-unit"
+    },
+    "queued-reserve-a": {
+      "origin": "independent_reference",
+      "property": "BASKET-08",
+      "unit": "asset-a-unit"
+    },
+    "queued-reserve-b": {
+      "origin": "independent_reference",
+      "property": "BASKET-09",
+      "unit": "asset-b-unit"
+    },
+    "queued-supply": {
+      "origin": "independent_reference",
+      "property": "BASKET-10",
+      "unit": "quote-unit"
+    },
+    "recovered-first-delivered": {
+      "origin": "independent_reference",
+      "property": "BASKET-45",
+      "unit": "quote-unit"
+    },
+    "recovered-second-delivered": {
+      "origin": "independent_reference",
+      "property": "BASKET-46",
+      "unit": "quote-unit"
+    },
+    "recovery-loss": {
+      "origin": "independent_reference",
+      "property": "BASKET-44",
+      "unit": "quote-unit"
+    },
+    "recovery-paid-a": {
+      "origin": "independent_reference",
+      "property": "BASKET-42",
+      "unit": "asset-a-unit"
+    },
+    "recovery-paid-b": {
+      "origin": "independent_reference",
+      "property": "BASKET-43",
+      "unit": "asset-b-unit"
+    },
+    "recovery-pending": {
+      "origin": "independent_reference",
+      "property": "BASKET-41",
+      "unit": "quote-unit"
+    },
+    "recovery-reserve-a": {
+      "origin": "independent_reference",
+      "property": "BASKET-38",
+      "unit": "asset-a-unit"
+    },
+    "recovery-reserve-b": {
+      "origin": "independent_reference",
+      "property": "BASKET-39",
+      "unit": "asset-b-unit"
+    },
+    "recovery-supply": {
+      "origin": "independent_reference",
+      "property": "BASKET-40",
+      "unit": "quote-unit"
+    },
+    "second-delivered": {
+      "origin": "independent_reference",
+      "property": "BASKET-30",
+      "unit": "quote-unit"
+    },
+    "second-loss": {
+      "origin": "independent_reference",
+      "property": "BASKET-37",
+      "unit": "quote-unit"
+    },
+    "second-paid-a": {
+      "origin": "independent_reference",
+      "property": "BASKET-35",
+      "unit": "asset-a-unit"
+    },
+    "second-paid-b": {
+      "origin": "independent_reference",
+      "property": "BASKET-36",
+      "unit": "asset-b-unit"
+    },
+    "second-pending": {
+      "origin": "independent_reference",
+      "property": "BASKET-34",
+      "unit": "quote-unit"
+    },
+    "second-reserve-a": {
+      "origin": "independent_reference",
+      "property": "BASKET-31",
+      "unit": "asset-a-unit"
+    },
+    "second-reserve-b": {
+      "origin": "independent_reference",
+      "property": "BASKET-32",
+      "unit": "asset-b-unit"
+    },
+    "second-supply": {
+      "origin": "independent_reference",
+      "property": "BASKET-33",
+      "unit": "quote-unit"
+    },
+    "shock-loss": {
+      "origin": "independent_reference",
+      "property": "BASKET-21",
+      "unit": "quote-unit"
+    },
+    "shock-paid-a": {
+      "origin": "independent_reference",
+      "property": "BASKET-19",
+      "unit": "asset-a-unit"
+    },
+    "shock-paid-b": {
+      "origin": "independent_reference",
+      "property": "BASKET-20",
+      "unit": "asset-b-unit"
+    },
+    "shock-pending": {
+      "origin": "independent_reference",
+      "property": "BASKET-18",
+      "unit": "quote-unit"
+    },
+    "shock-reserve-a": {
+      "origin": "independent_reference",
+      "property": "BASKET-15",
+      "unit": "asset-a-unit"
+    },
+    "shock-reserve-b": {
+      "origin": "independent_reference",
+      "property": "BASKET-16",
+      "unit": "asset-b-unit"
+    },
+    "shock-supply": {
+      "origin": "independent_reference",
+      "property": "BASKET-17",
+      "unit": "quote-unit"
+    }
+  },
+  "provenance": "Separate exact integer/Fraction policy reference tests/labels/cycle3_basket_reference.py; sha256 360f5aa62ff30045c4bff9665997513dcfdc47e46297c2318035c7efbfa27dd1; independent peer review pending.",
+  "recording_order": [
+    "opening-reserve-a",
+    "opening-reserve-b",
+    "opening-supply",
+    "opening-pending",
+    "opening-paid-a",
+    "opening-paid-b",
+    "opening-loss",
+    "queued-reserve-a",
+    "queued-reserve-b",
+    "queued-supply",
+    "queued-pending",
+    "queued-paid-a",
+    "queued-paid-b",
+    "queued-loss",
+    "shock-reserve-a",
+    "shock-reserve-b",
+    "shock-supply",
+    "shock-pending",
+    "shock-paid-a",
+    "shock-paid-b",
+    "shock-loss",
+    "first-delivered",
+    "first-reserve-a",
+    "first-reserve-b",
+    "first-supply",
+    "first-pending",
+    "first-paid-a",
+    "first-paid-b",
+    "first-loss",
+    "second-delivered",
+    "second-reserve-a",
+    "second-reserve-b",
+    "second-supply",
+    "second-pending",
+    "second-paid-a",
+    "second-paid-b",
+    "second-loss",
+    "recovery-reserve-a",
+    "recovery-reserve-b",
+    "recovery-supply",
+    "recovery-pending",
+    "recovery-paid-a",
+    "recovery-paid-b",
+    "recovery-loss",
+    "recovered-first-delivered",
+    "recovered-second-delivered",
+    "closed-reserve-a",
+    "closed-reserve-b",
+    "closed-supply",
+    "closed-pending",
+    "closed-paid-a",
+    "closed-paid-b",
+    "closed-loss",
+    "excess-request-accepted",
+    "final-reserve-a",
+    "final-reserve-b",
+    "final-supply",
+    "final-pending",
+    "final-paid-a",
+    "final-paid-b",
+    "final-loss"
+  ],
+  "route": "solidity",
+  "schema": 1
+}

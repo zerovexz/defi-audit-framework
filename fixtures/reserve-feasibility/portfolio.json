@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "assumption": "Two segregated reserves and one shared unencumbered liquidity pool; amounts are continuous quote units.",
+  "cases": [
+    {
+      "id": "no-support",
+      "liquid": [
+        80,
+        30
+      ],
+      "need": [
+        60,
+        30
+      ],
+      "factor_bp": [
+        10000,
+        10000
+      ],
+      "pool": 0
+    },
+    {
+      "id": "exact-pool-boundary",
+      "liquid": [
+        48,
+        32
+      ],
+      "need": [
+        35,
+        30
+      ],
+      "factor_bp": [
+        5000,
+        7500
+      ],
+      "pool": 17
+    },
+    {
+      "id": "shared-pool-shortfall",
+      "liquid": [
+        48,
+        32
+      ],
+      "need": [
+        35,
+        30
+      ],
+      "factor_bp": [
+        5000,
+        7500
+      ],
+      "pool": 16
+    },
+    {
+      "id": "ring-fenced-surplus",
+      "liquid": [
+        160,
+        30
+      ],
+      "need": [
+        5,
+        40
+      ],
+      "factor_bp": [
+        9000,
+        10000
+      ],
+      "pool": 9
+    },
+    {
+      "id": "fractional-haircut",
+      "liquid": [
+        33,
+        25
+      ],
+      "need": [
+        27,
+        17
+      ],
+      "factor_bp": [
+        8000,
+        6500
+      ],
+      "pool": 2
+    },
+    {
+      "id": "expired-reserves",
+      "liquid": [
+        42,
+        60
+      ],
+      "need": [
+        3,
+        4
+      ],
+      "factor_bp": [
+        0,
+        0
+      ],
+      "pool": 7
+    }
+  ]
+}

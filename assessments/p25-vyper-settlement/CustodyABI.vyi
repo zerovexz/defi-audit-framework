@@ -1,0 +1,3 @@
+@external
+def release(receiver: address, amount: uint256) -> bool:
+    ...

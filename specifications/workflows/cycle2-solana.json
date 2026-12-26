@@ -1,0 +1,17 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/cycle2-solana.json",
+    "sha256": "42f8fe7f568e8965af8fc16910bf5a4b533a4f39402e09d8f5b8218cb7c9a3cc"
+  },
+  "description": "Prepared educational cycle2-solana execution.",
+  "packages": {
+    "package": {
+      "mode": "execute",
+      "profile": "solana-system-transfer"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "External specification review, production behavior and unobserved lifecycle paths remain incomplete."
+  ]
+}

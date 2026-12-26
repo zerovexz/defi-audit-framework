@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/practical-waterfall.json",
+    "sha256": "438146c282dd7d46f2bda0fa7e03271360989ae8a4406bd3b9759f4501ac7784"
+  },
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "51afdc68e8561ad19b1f78484c59db8b80164f4f80e4b4a32171b7d8f0d755b7",
+      "mode": "execute",
+      "source": "assessments/offline-settlement"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

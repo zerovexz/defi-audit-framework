@@ -1,0 +1,33 @@
+{
+  "alias": "pool",
+  "description": "Approved educational signed portfolio accounting observation.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/Cohort.sol"
+    ],
+    "tests": [
+      "contracts/Recorder.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/advanced-cohort-partial-insurance--funding-sign.json",
+    "sha256": "a2ce8c3c2af4c5f221b39e3c9772eddd2e85c6a20c9f797daed984e659cfa599"
+  },
+  "name": "advanced-cohort-partial-insurance--funding-sign",
+  "profile": "recorded-relations",
+  "project": "advanced-cohort-partial-insurance--funding-sign",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/advanced-cohort-partial-insurance--funding-sign",
+  "source_root": "contracts",
+  "unassessed": [
+    "Real collateral, authorization, oracle truth, liquidation liquidity and production deployment."
+  ]
+}

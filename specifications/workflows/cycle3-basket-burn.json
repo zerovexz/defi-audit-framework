@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/cycle3-basket-burn.json",
+    "sha256": "4c72efffbd3bfa1f6fc49bc3b1dcc6f693349d22cf68b7917ef4cb4b7e2dea7c"
+  },
+  "description": "Approved educational two-asset basket cycle3-basket-burn.",
+  "packages": {
+    "basket": {
+      "manifest_sha256": "7924415ea2443dada5595ae4b78fe044a35f746c2fa0dd8343f3e8e97db7812a",
+      "mode": "execute",
+      "source": "assessments/cycle3-basket-burn"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Independent source/specification review, market price trust, live tokens and general liveness are not established."
+  ]
+}

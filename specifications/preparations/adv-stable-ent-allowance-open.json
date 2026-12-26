@@ -1,0 +1,35 @@
+{
+  "alias": "pool",
+  "description": "Stable exit entitlement and explicit allowance observations.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/StablePool.sol",
+      "contracts/Asset.sol"
+    ],
+    "tests": [
+      "contracts/Recorder.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/adv-stable-ent-allowance-open.json",
+    "sha256": "2e49a6726c2f836c7926e35b8e4556e1a840ab423bb6074b3319aebd2c7cc057"
+  },
+  "name": "adv-stable-ent-allowance-open",
+  "profile": "recorded-relations",
+  "project": "adv-stable-ent-allowance-open",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/adv-stable-ent-allowance-open",
+  "source_root": "contracts",
+  "unassessed": [
+    "Existing independent reference reused; new allowance projection/recorder/grader authored locally.",
+    "No general asset behavior, production Curve equivalence or original gate closure."
+  ]
+}

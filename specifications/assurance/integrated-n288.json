@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "final-field"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 2903
+        }
+      },
+      "assumptions": "Finite internal-unit policy with explicit participant and input domains.",
+      "id": "final-field",
+      "limit": "One scalar sample only; full16-slot per-operation grading is separate.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    }
+  ],
+  "description": "Sampled scalar and complete-state reconciliation against frozen independent policy.",
+  "packages": {
+    "package": {
+      "input_sha256": "4701ce4fba6b0161ad0470cc2721130653cadcaf3562b3eb2ce2e10a1b0a4e1a",
+      "manifest_sha256": "747a24e3cee2232ef8e2f490369db64cfc2451ceb38084b0be57ded2755be312",
+      "measurements": {
+        "final-field": {
+          "origin": "independent_reference",
+          "property": "INTEGRATED-FINAL",
+          "unit": "model-unit"
+        }
+      },
+      "project": "integrated-n288",
+      "route": "solidity"
+    }
+  },
+  "schema": 2
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "source": "Reviewed source contract and control diff, with a separate six-row runtime oracle.",
+  "cases": [
+    {
+      "project": "p18-hardhat-window",
+      "manifest_sha256": "c1f9bf7f01324b41376f6eb02f993062e05219f5d88e9f875f666a7ee911b00e",
+      "findings": [],
+      "runtime_matches": 6
+    },
+    {
+      "project": "p18-hardhat-clock-control",
+      "manifest_sha256": "7eb80c283322da3194b3d1119d27105afea0d3c691281fb2d4989b599ab2937a",
+      "findings": [
+        {
+          "source": "contracts/vault/ReleaseWindow.sol",
+          "line": 21,
+          "column": 16,
+          "rule": "explicit-clock-v1"
+        }
+      ],
+      "runtime_matches": 6
+    }
+  ]
+}

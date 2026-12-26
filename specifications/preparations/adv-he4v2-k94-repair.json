@@ -1,0 +1,33 @@
+{
+  "alias": "book",
+  "description": "Independent educational implementation portfolio.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/Book.sol"
+    ],
+    "tests": [
+      "contracts/Recorder.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/adv-he4v2-k94-repair.json",
+    "sha256": "ce9e6b786559c5690d4e8b01472fcafa3123a5dd642d8f8a9db6ab8c74646d5c"
+  },
+  "name": "adv-he4v2-k94-repair",
+  "profile": "recorded-relations",
+  "project": "adv-he4v2-k94-repair",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/adv-he4v2-k94-repair",
+  "source_root": "contracts",
+  "unassessed": [
+    "Unbounded input domains, authentication and real token integration."
+  ]
+}

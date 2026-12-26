@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "property": "O12-ESCROW",
+      "operator": "sum",
+      "symbol": "deposit",
+      "assumptions": "Source escrow equals the two separately booked deposits.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "O12-ORDER",
+      "operator": "equal",
+      "symbol": "settle",
+      "assumptions": "Only the next sequential receipt may settle.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "O12-FINAL",
+      "operator": "equal",
+      "symbol": "settle",
+      "assumptions": "A receipt without the finality flag is rejected.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "O12-ASSET",
+      "operator": "equal",
+      "symbol": "settle",
+      "assumptions": "Receipt asset must match the admitted source asset.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "O12-DOMAIN",
+      "operator": "equal",
+      "symbol": "settle",
+      "assumptions": "Receipt lane must match the admitted lane.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "O12-COMMITMENT",
+      "operator": "equal",
+      "symbol": "settle",
+      "assumptions": "A supplied amount which differs from the recorded commitment is rejected.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "O12-FAILED-ATOMIC",
+      "operator": "equal",
+      "symbol": "settle",
+      "assumptions": "Rejected receipt inputs leave supply unchanged.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "O12-FIRST-SUPPLY",
+      "operator": "equal",
+      "symbol": "settle",
+      "assumptions": "The first approved finalized receipt credits exactly its deposit.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "O12-DUPLICATE",
+      "operator": "equal",
+      "symbol": "settle",
+      "assumptions": "An already settled receipt fails the next-receipt predicate.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "O12-RESERVE-RECONCILE",
+      "operator": "sum",
+      "symbol": "settle",
+      "assumptions": "After both settle, destination units equal the funded deposits.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "O12-RECEIPT-TIP",
+      "operator": "equal",
+      "symbol": "settle",
+      "assumptions": "The next receipt follows the two completed receipts.",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Two local EVM components model source escrow and destination supply. The reviewer supplies a finality flag.",
+    "The fixture uses no chain networking, configurable live destinations, reverse settlement, or proof verification."
+  ]
+}

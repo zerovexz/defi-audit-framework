@@ -1,0 +1,74 @@
+{
+  "assertion_plan": {
+    "path": "specifications/assurance/credit-policy-component.json",
+    "sha256": "181155b3dd9fbceab143f6a08b6e936b36c69bc2eeed797a17f78d5a0a9208d4"
+  },
+  "obligations": {
+    "boundary": {
+      "requirement": "collateral-transition-health",
+      "roles": {
+        "measured": [
+          "pledged-loan-bound",
+          "first-loan"
+        ]
+      },
+      "scope": "Collateral boundary for the first debt."
+    },
+    "budget": {
+      "requirement": "collateral-transition-health",
+      "roles": {
+        "measured": [
+          "observed-budget-fifty"
+        ]
+      },
+      "scope": "Illustrative separate exposure budget of 50 units."
+    },
+    "guard": {
+      "requirement": "collateral-transition-health",
+      "roles": {
+        "measured": [
+          "debt-conditioned-withdrawal"
+        ]
+      },
+      "scope": "A debt-conditioned obligation without a designated scope witness."
+    },
+    "omissions": {
+      "requirement": "collateral-transition-health",
+      "roles": {
+        "measured": [
+          "external-custodian-observation"
+        ]
+      },
+      "scope": "An independent custodian observation is required."
+    },
+    "scope": {
+      "requirement": "collateral-transition-health",
+      "roles": {
+        "measured": [
+          "debt-conditioned-withdrawal"
+        ]
+      },
+      "scope": "Debt-conditioned withdrawal when the measured debt is zero."
+    },
+    "stale-repay": {
+      "requirement": "collateral-transition-health",
+      "roles": {
+        "measured": [
+          "stale-repayment-first-debt",
+          "stale-repayment-reserve"
+        ]
+      },
+      "scope": "Repayment and reserve settlement remain available with a stale quote."
+    },
+    "verified-scope-control": {
+      "requirement": "collateral-transition-health",
+      "roles": {
+        "measured": [
+          "debt-free-scope-witness"
+        ]
+      },
+      "scope": "Independent observation for the zero-debt scope."
+    }
+  },
+  "schema": 1
+}

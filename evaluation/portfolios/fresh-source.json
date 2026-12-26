@@ -1,0 +1,127 @@
+{
+  "description": "Explicit reviewed roles on newly prepared educational source.",
+  "packages": {
+    "custody": {
+      "approval": {
+        "path": "runs/integrated-assessments/c45e5d2444a32e5d88549547d120e37fcdf828775c8d5b29e85e0ebf67031c7b/approval.json",
+        "sha256": "7e002073e2d5a27f0c915c3758de6f6e4faf8de5fc4dc981e863549f883cbc12"
+      },
+      "assessment": {
+        "path": "runs/integrated-assessments/c45e5d2444a32e5d88549547d120e37fcdf828775c8d5b29e85e0ebf67031c7b/result.json",
+        "sha256": "26cc8250afe3edd38d7a3edb55ab9a503f605c62234310de27c33ad3e412b3a1"
+      },
+      "obligations": {
+        "external-custody": {
+          "checks": [],
+          "kind": "unsupported",
+          "requirement": "token-delivery",
+          "scope": "External asset delivery or independent market truth is outside this package's synthetic scope."
+        },
+        "repayment-settled": {
+          "checks": [
+            "settled-commit",
+            "settled-receipt-returned",
+            "repayment-accounted",
+            "advance-accounted"
+          ],
+          "kind": "typed",
+          "requirement": "temporary-liquidity-close",
+          "scope": "Actual local custody transfers, receipt reconciliation and rollback within one transaction."
+        },
+        "rolls-back": {
+          "checks": [
+            "underpaid-commit",
+            "pool-rollback",
+            "borrower-rollback",
+            "underpaid-returned",
+            "underpaid-sent"
+          ],
+          "kind": "typed",
+          "requirement": "temporary-liquidity-close",
+          "scope": "Actual local custody transfers, receipt reconciliation and rollback within one transaction."
+        }
+      }
+    },
+    "perpetual": {
+      "approval": {
+        "path": "runs/integrated-assessments/ea1d9cd13f80d0ecad827107812dedfc4d8664a683f57808898ee68b35d98dcb/approval.json",
+        "sha256": "bc672f5c63632817cdf818cf39a65bea8a1d2fa7e256796dbfe8fe93b6c15971"
+      },
+      "assessment": {
+        "path": "runs/integrated-assessments/ea1d9cd13f80d0ecad827107812dedfc4d8664a683f57808898ee68b35d98dcb/result.json",
+        "sha256": "3c0b70b482c8c50678cc64a49c52498c7a72c95bf39fea98016b8d1cc1fdc3f7"
+      },
+      "obligations": {
+        "funding-effect": {
+          "checks": [
+            "fund-ok",
+            "fund-margin",
+            "fund-reserve"
+          ],
+          "kind": "typed",
+          "requirement": "signed-accounting",
+          "scope": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit."
+        },
+        "keeper-actual-token": {
+          "checks": [
+            "keeper-token-receipt"
+          ],
+          "kind": "typed",
+          "requirement": "token-delivery",
+          "scope": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit."
+        },
+        "keeper-attributed": {
+          "checks": [
+            "paid-keeper",
+            "other-keeper",
+            "keeper-attribution",
+            "keeper-total"
+          ],
+          "kind": "typed",
+          "requirement": "signed-accounting",
+          "scope": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit."
+        },
+        "live-market-truth": {
+          "checks": [],
+          "kind": "unsupported",
+          "requirement": "oracle-source-validation",
+          "scope": "External asset delivery or independent market truth is outside this package's synthetic scope."
+        },
+        "mark-provenance": {
+          "checks": [
+            "record-ok",
+            "other-rejected",
+            "other-mark",
+            "other-round",
+            "mark-matches-registry",
+            "round-matches-registry"
+          ],
+          "kind": "typed",
+          "requirement": "oracle-source-validation",
+          "scope": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit."
+        },
+        "position-settles": {
+          "checks": [
+            "position-closed",
+            "paid-trader",
+            "closed-margin",
+            "closed-reserve",
+            "close-conserved"
+          ],
+          "kind": "typed",
+          "requirement": "signed-accounting",
+          "scope": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit."
+        },
+        "round-rejects": {
+          "checks": [
+            "round-rejected"
+          ],
+          "kind": "typed",
+          "requirement": "oracle-source-validation",
+          "scope": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit."
+        }
+      }
+    }
+  },
+  "schema": 1
+}

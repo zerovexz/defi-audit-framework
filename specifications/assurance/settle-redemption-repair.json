@@ -1,0 +1,424 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "first-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "first-debt",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-surplus"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 12
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "first-surplus",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-shares"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "claim-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "first-shares",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "redemption-eligibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-redeemed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 7
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "first-redeemed",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "redemption-eligibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-cash-total"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 338
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "first-cash-total",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "withdrawal-floor"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 123
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "withdrawal-floor",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "second-debt",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "residual-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 6
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "residual-debt",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "insurance-used"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "insurance-used",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "collateral-delivery"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "collateral-unit",
+          "value": 38
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "collateral-delivery",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-cash-total"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 338
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "second-cash-total",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "claimed-surplus"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 19
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "claimed-surplus",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-redeemed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 8
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "second-redeemed",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "redemption-eligibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "paid-fee"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 170
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "paid-fee",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "facility-cash-total"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 338
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "facility-cash-total",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rejected-payment-reserve"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 170
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "rejected-payment-reserve",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closing-reserve"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 110
+        }
+      },
+      "assumptions": "Project-owned custody ledgers with synthetic prices and fixed participant roles.",
+      "id": "closing-reserve",
+      "limit": "Only the named operation or conserved aggregate in the frozen local trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    }
+  ],
+  "description": "Educational reserve settlement with raw local asset observations.",
+  "packages": {
+    "package": {
+      "input_sha256": "ab79f7cb6146182b93dcdc8bc66df8749702d6d463aed1d99dfa5bff64eebd2d",
+      "manifest_sha256": "c2511b81479d1861fc4e7507f00fad1e197f4dcffd286e7442be0df553c13bfd",
+      "measurements": {
+        "claimed-surplus": {
+          "origin": "independent_reference",
+          "property": "SETTLE-12",
+          "unit": "cash-unit"
+        },
+        "closing-reserve": {
+          "origin": "independent_reference",
+          "property": "SETTLE-17",
+          "unit": "cash-unit"
+        },
+        "collateral-delivery": {
+          "origin": "independent_reference",
+          "property": "SETTLE-10",
+          "unit": "collateral-unit"
+        },
+        "facility-cash-total": {
+          "origin": "independent_reference",
+          "property": "SETTLE-15",
+          "unit": "cash-unit"
+        },
+        "first-cash-total": {
+          "origin": "independent_reference",
+          "property": "SETTLE-5",
+          "unit": "cash-unit"
+        },
+        "first-debt": {
+          "origin": "independent_reference",
+          "property": "SETTLE-1",
+          "unit": "cash-unit"
+        },
+        "first-redeemed": {
+          "origin": "independent_reference",
+          "property": "SETTLE-4",
+          "unit": "cash-unit"
+        },
+        "first-shares": {
+          "origin": "independent_reference",
+          "property": "SETTLE-3",
+          "unit": "claim-unit"
+        },
+        "first-surplus": {
+          "origin": "independent_reference",
+          "property": "SETTLE-2",
+          "unit": "cash-unit"
+        },
+        "insurance-used": {
+          "origin": "independent_reference",
+          "property": "SETTLE-9",
+          "unit": "cash-unit"
+        },
+        "paid-fee": {
+          "origin": "independent_reference",
+          "property": "SETTLE-14",
+          "unit": "cash-unit"
+        },
+        "rejected-payment-reserve": {
+          "origin": "independent_reference",
+          "property": "SETTLE-16",
+          "unit": "cash-unit"
+        },
+        "residual-debt": {
+          "origin": "independent_reference",
+          "property": "SETTLE-8",
+          "unit": "cash-unit"
+        },
+        "second-cash-total": {
+          "origin": "independent_reference",
+          "property": "SETTLE-11",
+          "unit": "cash-unit"
+        },
+        "second-debt": {
+          "origin": "independent_reference",
+          "property": "SETTLE-7",
+          "unit": "cash-unit"
+        },
+        "second-redeemed": {
+          "origin": "independent_reference",
+          "property": "SETTLE-13",
+          "unit": "cash-unit"
+        },
+        "withdrawal-floor": {
+          "origin": "independent_reference",
+          "property": "SETTLE-6",
+          "unit": "cash-unit"
+        }
+      },
+      "project": "settle-redemption-repair",
+      "route": "solidity"
+    }
+  },
+  "schema": 2
+}

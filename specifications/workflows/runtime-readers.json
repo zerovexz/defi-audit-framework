@@ -1,0 +1,24 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/product-runtime-readers.json",
+    "sha256": "7014f2e70b987b54f69012cc1f3f16d98a01d026a024c8f810e38df4cdd1cc2c"
+  },
+  "description": "Original Solana and circuit proof measurements through common typed readers.",
+  "packages": {
+    "circuit": {
+      "evidence_sha256": "c7da9070a48a26f7773b53ffd6c80025450a0f53b37a5735737b561f415e5e6b",
+      "job": "d8880b5166c0478f899b22061fc54ca1",
+      "mode": "evidence"
+    },
+    "solana": {
+      "evidence_sha256": "c3e908f3ac4e40d728ec3667b6ae26fa2d02eef3099992a6e10678736f945fb5",
+      "job": "42e23e4a89814f6fbc321b6201fc855b",
+      "mode": "evidence"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Production setup trust remains unresolved.",
+    "Custom Solana programs and live cluster behavior remain unsupported."
+  ]
+}

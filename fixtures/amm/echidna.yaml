@@ -1,0 +1,8 @@
+testMode: property
+testLimit: 160
+seqLen: 8
+workers: 1
+seed: 129
+stopOnFail: false
+coverage: false
+allowFFI: false

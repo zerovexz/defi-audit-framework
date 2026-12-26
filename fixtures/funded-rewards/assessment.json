@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "build": "Foundry",
+  "compiler": "0.8.30",
+  "source_root": "contracts",
+  "sources": {"contracts/ledger/RewardLedger.sol": "56437ed7d748e8d0e308a7726d96b928c91ab64430d2a337e7064a0112c7eaf7"},
+  "tests": {"checks/Observe.t.sol": "1cf2ecd6546599c64c98dc28d9ec357396b802affdbc79b974219ed5a7226e38"},
+  "review": "funded_epoch",
+  "documentation": {
+    "foundry.toml": "1e91432beae1e8b5ceb79f13c332c77519f127f4ff637cbc213a22aa2154bbf5",
+    "README.md": "2185d703068bec0683e83aac70aeb3afdfaed7717f6fbd156d7bf1dfe9009f3c"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schema": 3,
+  "checks": [
+    {
+      "property": "G14-BELOW-X",
+      "symbol": "amounts",
+      "requirement": "range-position-amounts",
+      "assumptions": "Apply the reviewed lower, upper or interior range rule and floor output to whole token units.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G14-BELOW-Y",
+      "symbol": "amounts",
+      "requirement": "range-position-amounts",
+      "assumptions": "Apply the reviewed lower, upper or interior range rule and floor output to whole token units.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G14-INSIDE-X",
+      "symbol": "amounts",
+      "requirement": "range-position-amounts",
+      "assumptions": "Apply the reviewed lower, upper or interior range rule and floor output to whole token units.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G14-INSIDE-Y",
+      "symbol": "amounts",
+      "requirement": "range-position-amounts",
+      "assumptions": "Apply the reviewed lower, upper or interior range rule and floor output to whole token units.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G14-ABOVE-X",
+      "symbol": "amounts",
+      "requirement": "range-position-amounts",
+      "assumptions": "Apply the reviewed lower, upper or interior range rule and floor output to whole token units.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G14-ABOVE-Y",
+      "symbol": "amounts",
+      "requirement": "range-position-amounts",
+      "assumptions": "Apply the reviewed lower, upper or interior range rule and floor output to whole token units.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G14-LOWER-X",
+      "symbol": "amounts",
+      "requirement": "range-position-amounts",
+      "assumptions": "Apply the reviewed lower, upper or interior range rule and floor output to whole token units.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G14-LOWER-Y",
+      "symbol": "amounts",
+      "requirement": "range-position-amounts",
+      "assumptions": "Apply the reviewed lower, upper or interior range rule and floor output to whole token units.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G14-UPPER-X",
+      "symbol": "amounts",
+      "requirement": "range-position-amounts",
+      "assumptions": "Apply the reviewed lower, upper or interior range rule and floor output to whole token units.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G14-UPPER-Y",
+      "symbol": "amounts",
+      "requirement": "range-position-amounts",
+      "assumptions": "Apply the reviewed lower, upper or interior range rule and floor output to whole token units.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G14-FRACTION-X",
+      "symbol": "amounts",
+      "requirement": "division-rounding",
+      "assumptions": "Apply the reviewed lower, upper or interior range rule and floor output to whole token units.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G14-FRACTION-Y",
+      "symbol": "amounts",
+      "requirement": "division-rounding",
+      "assumptions": "Apply the reviewed lower, upper or interior range rule and floor output to whole token units.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "G14-REVERSED-BOUNDS",
+      "symbol": "amounts",
+      "requirement": "range-position-amounts",
+      "assumptions": "Invalid range endpoints are rejected before amounts are returned.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "One bounded liquidity position using square-root price scale 1,000. Amounts floor independently to whole units.",
+    "Tick spacing, fees, swaps, concentration across positions, and deployed pools are outside the verified sample."
+  ]
+}

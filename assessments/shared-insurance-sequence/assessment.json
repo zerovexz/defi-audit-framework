@@ -1,0 +1,19 @@
+{
+  "build": "solc",
+  "category": "raw-measurements",
+  "compiler": "0.8.30",
+  "documentation": {
+    "recording-schema.json": "12c0d09d112acccb42e29666ac2f277e6ed31826acf6b6035736055458c80062"
+  },
+  "review": "recorded_relations",
+  "scan": null,
+  "schema": 2,
+  "source_root": "contracts",
+  "sources": {
+    "contracts/EducationalInsurance.sol": "df8b9bae2baa438bcb8f9ab41e97a9feda81e69faf48669791250e3725df2316"
+  },
+  "specification": "recording-schema.json",
+  "tests": {
+    "contracts/ObserveInsurance.t.sol": "4c85ec05bc8feeacf1eaa45a38c0bfc3a312d1210a13fd6eebd68a8349507dc2"
+  }
+}

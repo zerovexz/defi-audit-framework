@@ -1,0 +1,26 @@
+{
+  "build": "solc",
+  "category": "capability-benchmark",
+  "compiler": "0.8.30",
+  "documentation": {
+    "README.md": "ede9c31ed6227c7d0db640b7d1a29ac8428a4c30c0665699c305503c8eb25735",
+    "specification.json": "3b9d803d80f6ee079964e140447d6d0e7f83d5ed48a61f1095acbd77bf0a01ec"
+  },
+  "review": "recorded_relations",
+  "scan": "contracts/Cases.sol",
+  "schema": 4,
+  "source_policy": {
+    "rule": "explicit-clock-v1",
+    "sources": [
+      "contracts/Cases.sol"
+    ]
+  },
+  "source_root": "contracts",
+  "sources": {
+    "contracts/Cases.sol": "51910da0c6979cd57a9367c40096a6abd539e6a295264362d8031c88943405e7"
+  },
+  "specification": "specification.json",
+  "tests": {
+    "checks/Observe.t.sol": "0541a9284dc622aece7ac79af00498ca28eb71fdaf0488b57fe29ceb29403a67"
+  }
+}

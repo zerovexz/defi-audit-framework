@@ -1,0 +1,1548 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "initial-supply"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 100
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "initial-supply",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "initial-reserve-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 10000
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "initial-reserve-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "initial-reserve-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 10000
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "initial-reserve-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-swap-out"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 1720
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "first-swap-out",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-swap-fee"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 10
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "first-swap-fee",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "prejoin-a-fee-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 10
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "prejoin-a-fee-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "b-join-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 10990
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "b-join-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "b-join-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 8280
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "b-join-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "postjoin-supply"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 200
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "postjoin-supply",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "postjoin-a-fee-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 10
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "postjoin-a-fee-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "postjoin-b-fee-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "postjoin-b-fee-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "postjoin-reserve-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 21980
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "postjoin-reserve-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "postjoin-reserve-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 16560
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "postjoin-reserve-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reverse-swap-out"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 628
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "reverse-swap-out",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reverse-swap-fee"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 10
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "reverse-swap-fee",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "postreverse-reserve-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 21352
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "postreverse-reserve-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "postreverse-reserve-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 17550
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "postreverse-reserve-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "postreverse-a-fee-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "postreverse-a-fee-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "postreverse-b-fee-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "postreverse-b-fee-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "partial-exit-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 5338
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "partial-exit-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "partial-exit-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 4387
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "partial-exit-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "postexit-supply"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 150
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "postexit-supply",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "postexit-a-shares"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 50
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "postexit-a-shares",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "postexit-b-shares"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 100
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "postexit-b-shares",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "postexit-a-fee-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 10
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "postexit-a-fee-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "postexit-a-fee-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "postexit-a-fee-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "third-swap-out"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 924
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "third-swap-out",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "third-swap-fee"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 6
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "third-swap-fee",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-reserve-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 16608
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "final-reserve-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-reserve-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 12239
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "final-reserve-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "preclaim-a-fee-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 12
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "preclaim-a-fee-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "preclaim-b-fee-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 4
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "preclaim-b-fee-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "preclaim-a-fee-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "preclaim-a-fee-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "preclaim-b-fee-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "preclaim-b-fee-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "preclaim-vault-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 16
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "preclaim-vault-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "preclaim-vault-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 10
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "preclaim-vault-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reject-zero-join"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "reject-zero-join",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reject-nonproportional-join"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "reject-nonproportional-join",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reject-overexit"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "reject-overexit",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reject-slippage"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "reject-slippage",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reject-overclaim"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "reject-overclaim",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reject-unfunded-swap"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "reject-unfunded-swap",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "a-claim-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 12
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "a-claim-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "a-claim-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "a-claim-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "b-claim-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 4
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "b-claim-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "b-claim-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "b-claim-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reject-repeat-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "reject-repeat-a",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reject-repeat-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "reject-repeat-b",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-vault-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "final-vault-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-vault-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "final-vault-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-liability-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "final-liability-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-liability-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "final-liability-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-wallet-a-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 25350
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "final-wallet-a-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-wallet-a-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 24392
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "final-wallet-a-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-wallet-b-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 19014
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "final-wallet-b-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-wallet-b-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 21725
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "final-wallet-b-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-wallet-t-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 29028
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "final-wallet-t-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-wallet-t-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 31644
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "final-wallet-t-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-conservation-x"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 90000
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "final-conservation-x",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "final-conservation-y"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 90000
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "final-conservation-y",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-swap-rounding"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "first-swap-rounding",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reverse-swap-rounding"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "reverse-swap-rounding",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "third-swap-rounding"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "third-swap-rounding",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "all-transitions-reconciled"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Fixed X squared Y pool; two approved LPs; ordinary assets; exact fee indices on representable scale 600.",
+      "id": "all-transitions-reconciled",
+      "limit": "Finite local trace; no arbitrary weights, rational denominators, unusual assets or deployed assurance.",
+      "purpose": "assessment",
+      "requirement": "lp-entry-exit-fee-ledger",
+      "when": null
+    }
+  ],
+  "description": "Weighted pool entry, exit and historical LP fee entitlement.",
+  "measurements": {
+    "a-claim-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-43",
+      "unit": "asset-unit"
+    },
+    "a-claim-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-44",
+      "unit": "asset-unit"
+    },
+    "all-transitions-reconciled": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-64",
+      "unit": "status"
+    },
+    "b-claim-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-45",
+      "unit": "asset-unit"
+    },
+    "b-claim-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-46",
+      "unit": "asset-unit"
+    },
+    "b-join-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-07",
+      "unit": "asset-unit"
+    },
+    "b-join-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-08",
+      "unit": "asset-unit"
+    },
+    "final-conservation-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-59",
+      "unit": "asset-unit"
+    },
+    "final-conservation-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-60",
+      "unit": "asset-unit"
+    },
+    "final-liability-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-51",
+      "unit": "asset-unit"
+    },
+    "final-liability-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-52",
+      "unit": "asset-unit"
+    },
+    "final-reserve-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-29",
+      "unit": "asset-unit"
+    },
+    "final-reserve-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-30",
+      "unit": "asset-unit"
+    },
+    "final-vault-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-49",
+      "unit": "asset-unit"
+    },
+    "final-vault-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-50",
+      "unit": "asset-unit"
+    },
+    "final-wallet-a-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-53",
+      "unit": "asset-unit"
+    },
+    "final-wallet-a-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-54",
+      "unit": "asset-unit"
+    },
+    "final-wallet-b-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-55",
+      "unit": "asset-unit"
+    },
+    "final-wallet-b-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-56",
+      "unit": "asset-unit"
+    },
+    "final-wallet-t-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-57",
+      "unit": "asset-unit"
+    },
+    "final-wallet-t-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-58",
+      "unit": "asset-unit"
+    },
+    "first-swap-fee": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-05",
+      "unit": "asset-unit"
+    },
+    "first-swap-out": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-04",
+      "unit": "asset-unit"
+    },
+    "first-swap-rounding": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-61",
+      "unit": "status"
+    },
+    "initial-reserve-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-02",
+      "unit": "asset-unit"
+    },
+    "initial-reserve-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-03",
+      "unit": "asset-unit"
+    },
+    "initial-supply": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-01",
+      "unit": "asset-unit"
+    },
+    "partial-exit-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-20",
+      "unit": "asset-unit"
+    },
+    "partial-exit-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-21",
+      "unit": "asset-unit"
+    },
+    "postexit-a-fee-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-25",
+      "unit": "asset-unit"
+    },
+    "postexit-a-fee-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-26",
+      "unit": "asset-unit"
+    },
+    "postexit-a-shares": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-23",
+      "unit": "asset-unit"
+    },
+    "postexit-b-shares": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-24",
+      "unit": "asset-unit"
+    },
+    "postexit-supply": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-22",
+      "unit": "asset-unit"
+    },
+    "postjoin-a-fee-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-10",
+      "unit": "asset-unit"
+    },
+    "postjoin-b-fee-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-11",
+      "unit": "asset-unit"
+    },
+    "postjoin-reserve-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-12",
+      "unit": "asset-unit"
+    },
+    "postjoin-reserve-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-13",
+      "unit": "asset-unit"
+    },
+    "postjoin-supply": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-09",
+      "unit": "asset-unit"
+    },
+    "postreverse-a-fee-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-18",
+      "unit": "asset-unit"
+    },
+    "postreverse-b-fee-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-19",
+      "unit": "asset-unit"
+    },
+    "postreverse-reserve-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-16",
+      "unit": "asset-unit"
+    },
+    "postreverse-reserve-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-17",
+      "unit": "asset-unit"
+    },
+    "preclaim-a-fee-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-31",
+      "unit": "asset-unit"
+    },
+    "preclaim-a-fee-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-33",
+      "unit": "asset-unit"
+    },
+    "preclaim-b-fee-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-32",
+      "unit": "asset-unit"
+    },
+    "preclaim-b-fee-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-34",
+      "unit": "asset-unit"
+    },
+    "preclaim-vault-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-35",
+      "unit": "asset-unit"
+    },
+    "preclaim-vault-y": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-36",
+      "unit": "asset-unit"
+    },
+    "prejoin-a-fee-x": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-06",
+      "unit": "asset-unit"
+    },
+    "reject-nonproportional-join": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-38",
+      "unit": "status"
+    },
+    "reject-overclaim": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-41",
+      "unit": "status"
+    },
+    "reject-overexit": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-39",
+      "unit": "status"
+    },
+    "reject-repeat-a": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-47",
+      "unit": "status"
+    },
+    "reject-repeat-b": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-48",
+      "unit": "status"
+    },
+    "reject-slippage": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-40",
+      "unit": "status"
+    },
+    "reject-unfunded-swap": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-42",
+      "unit": "status"
+    },
+    "reject-zero-join": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-37",
+      "unit": "status"
+    },
+    "reverse-swap-fee": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-15",
+      "unit": "asset-unit"
+    },
+    "reverse-swap-out": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-14",
+      "unit": "asset-unit"
+    },
+    "reverse-swap-rounding": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-62",
+      "unit": "status"
+    },
+    "third-swap-fee": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-28",
+      "unit": "asset-unit"
+    },
+    "third-swap-out": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-27",
+      "unit": "asset-unit"
+    },
+    "third-swap-rounding": {
+      "origin": "independent_reference",
+      "property": "WEIGHTED-63",
+      "unit": "status"
+    }
+  },
+  "provenance": "Independent Fraction reference frozen before candidate runtime; sha256 f86b40fdd694b5b2655969065c9d54e5860481e387f5a6d8d6203df37e7fcf01",
+  "recording_order": [
+    "initial-supply",
+    "initial-reserve-x",
+    "initial-reserve-y",
+    "first-swap-out",
+    "first-swap-fee",
+    "prejoin-a-fee-x",
+    "b-join-x",
+    "b-join-y",
+    "postjoin-supply",
+    "postjoin-a-fee-x",
+    "postjoin-b-fee-x",
+    "postjoin-reserve-x",
+    "postjoin-reserve-y",
+    "reverse-swap-out",
+    "reverse-swap-fee",
+    "postreverse-reserve-x",
+    "postreverse-reserve-y",
+    "postreverse-a-fee-y",
+    "postreverse-b-fee-y",
+    "partial-exit-x",
+    "partial-exit-y",
+    "postexit-supply",
+    "postexit-a-shares",
+    "postexit-b-shares",
+    "postexit-a-fee-x",
+    "postexit-a-fee-y",
+    "third-swap-out",
+    "third-swap-fee",
+    "final-reserve-x",
+    "final-reserve-y",
+    "preclaim-a-fee-x",
+    "preclaim-b-fee-x",
+    "preclaim-a-fee-y",
+    "preclaim-b-fee-y",
+    "preclaim-vault-x",
+    "preclaim-vault-y",
+    "reject-zero-join",
+    "reject-nonproportional-join",
+    "reject-overexit",
+    "reject-slippage",
+    "reject-overclaim",
+    "reject-unfunded-swap",
+    "a-claim-x",
+    "a-claim-y",
+    "b-claim-x",
+    "b-claim-y",
+    "reject-repeat-a",
+    "reject-repeat-b",
+    "final-vault-x",
+    "final-vault-y",
+    "final-liability-x",
+    "final-liability-y",
+    "final-wallet-a-x",
+    "final-wallet-a-y",
+    "final-wallet-b-x",
+    "final-wallet-b-y",
+    "final-wallet-t-x",
+    "final-wallet-t-y",
+    "final-conservation-x",
+    "final-conservation-y",
+    "first-swap-rounding",
+    "reverse-swap-rounding",
+    "third-swap-rounding",
+    "all-transitions-reconciled"
+  ],
+  "route": "solidity",
+  "schema": 1
+}

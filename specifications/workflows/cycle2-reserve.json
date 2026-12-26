@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/cycle2-reserve.json",
+    "sha256": "d144c0c098278d1cf324388d0533f0ec5bdc4c97806cfeae964dc9c897dfe667"
+  },
+  "description": "Prepared educational cycle2-reserve execution.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "b977b4d39211506aa7ee65c9bddb5f727a63b23539187b2475b973ff8eacd611",
+      "mode": "execute",
+      "source": "assessments/cycle2-reserve"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "External specification review, production behavior and unobserved lifecycle paths remain incomplete."
+  ]
+}

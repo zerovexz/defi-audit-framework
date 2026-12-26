@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "fixture_manifest_sha256": "5eabeae504792e808e2912ccfd325c38c4b6c302e3f4855f77808ed96c9e8243",
+  "inputs": {
+    "collateral": 100,
+    "ltv_numerator": 3,
+    "ltv_denominator": 5,
+    "primary_price_tenths": 30,
+    "fallback_price_tenths": 28,
+    "funding_open": 200,
+    "draw": 120,
+    "initial_reserve": 35,
+    "liquidation_proceeds": 0,
+    "recovery_deposit": 27
+  },
+  "expected": {
+    "F23-PRIMARY-CAP": 180,
+    "F23-OPEN-FUNDING": 200,
+    "F23-FUNDING-DECLINED": 1,
+    "F23-DECLINED-DEBT": 0,
+    "F23-DECLINED-CASH": 200,
+    "F23-DECLINED-BORROWER": 0,
+    "F23-FALLBACK-CAP": 168,
+    "F23-OVER-CAP-REJECTED": 1,
+    "F23-FUNDED-DEBT": 120,
+    "F23-FUNDED-CASH": 80,
+    "F23-FUNDED-BORROWER": 120,
+    "F23-CHARGED-OFF-DEBT": 0,
+    "F23-RESERVE-DEBIT": 0,
+    "F23-RESERVE-CREDIT": 115,
+    "F23-OPEN-RESIDUAL": 85,
+    "F23-DUPLICATE-LOSS-REJECTED": 1,
+    "F23-EXCESS-CASH-REJECTED": 1,
+    "F23-NO-EXCESS-CASH": 115,
+    "F23-NO-EXCESS-RESIDUAL": 85,
+    "F23-RECOVERY-CREDIT": 142,
+    "F23-RECOVERY-BUDGET": 0,
+    "F23-FINAL-RESIDUAL": 58,
+    "F23-CLOSED-CASH-SUM": 262,
+    "F23-REPEAT-RECOVERY-REJECTED": 1
+  },
+  "unsupported": [
+    "External token settlement",
+    "Rate accrual",
+    "Deployed clock trust",
+    "Nonzero liquidation proceeds and borrower surplus"
+  ]
+}

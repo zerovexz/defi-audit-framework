@@ -1,0 +1,83 @@
+{
+  "schema": 4,
+  "version": "4.0.0",
+  "limitation_updates": {
+    "oracle-unit-consistency": "Bounded oracle input fixture uses two approved local quote sources and a supplied clock. Live feed integrity and confidence intervals require their own admission.",
+    "domain-epoch-rotation": "Bounded local EOA signature scheme with two synthetic keys and one trusted rotation operator.",
+    "governance-expiry-window": "A fixed inclusive upper execution tick and a single local Council policy. Production scheduling and changing voter weights require separate scope."
+  },
+  "new_requirements": [
+    {
+      "module": "E",
+      "id": "vyper-share-preview",
+      "title": "Bounded Vyper share preview",
+      "categories": [
+        "vault-accounting"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-006"
+      ],
+      "languages": [
+        "Vyper"
+      ],
+      "assumptions": "The fixture uses unsigned quantities of at most 128 bits, no fees and one share scale.",
+      "interfaces": "Pure preview with contributed assets, supply and backing as independent inputs.",
+      "expected": "Use the floor of proportional shares for a backed supply and the declared one-to-one empty initialization. Reject inconsistent empty or over-width inputs.",
+      "engines": [
+        "vyper",
+        "forge"
+      ],
+      "provenance": "https://eips.ethereum.org/EIPS/eip-4626",
+      "limitations": "Floor arithmetic follows the reference. The fixture has a narrower domain and no ERC-4626 integration or compliance claim.",
+      "support": "documented"
+    },
+    {
+      "module": "E",
+      "id": "vyper-typed-accounting-interface",
+      "title": "Vyper typed accounting interface",
+      "categories": [
+        "vault-accounting"
+      ],
+      "taxonomy": [
+        "DF-003"
+      ],
+      "languages": [
+        "Vyper"
+      ],
+      "assumptions": "Pin the Vyper release, source and expected three-input ABI before compilation.",
+      "interfaces": "Typed Vyper parser/compiler output and a fixed project-owned incompatible-type control.",
+      "expected": "The compiler emits the approved typed share interface and rejects an incompatible return type.",
+      "engines": [
+        "vyper"
+      ],
+      "provenance": "https://docs.vyperlang.org/en/stable/types.html",
+      "limitations": "Evidence applies to one reviewed interface under Vyper 0.4.3. No broad compiler correctness guarantee.",
+      "support": "documented"
+    },
+    {
+      "module": "O",
+      "id": "receipt-relational-partition",
+      "title": "Receipt journal reconciles with cleared backing",
+      "categories": [
+        "cross-chain-accounting"
+      ],
+      "taxonomy": [
+        "DF-012",
+        "DF-014"
+      ],
+      "languages": [
+        "Alloy"
+      ],
+      "assumptions": "Exactly two approved receipt identities. Each has one backing disposition in the abstract journal.",
+      "interfaces": "Finite recorded receipt set and total backing disposition relation.",
+      "expected": "The recorded set equals the set with cleared backing. The model admits mixed dispositions, excludes a recorded unsupported receipt, and admits the contradiction when reconciliation is removed.",
+      "engines": [
+        "alloy"
+      ],
+      "provenance": "https://alloy.readthedocs.io/en/latest/language/commands.html",
+      "limitations": "Snapshot relation only. No temporal, cryptographic or production finality guarantee.",
+      "support": "documented"
+    }
+  ]
+}

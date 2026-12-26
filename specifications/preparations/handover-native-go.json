@@ -1,0 +1,28 @@
+{
+  "alias": "package",
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "native-assessment.json"
+    ],
+    "tests": []
+  },
+  "interface": {
+    "path": "specifications/interfaces/cycle2-native-go.json",
+    "sha256": "98815d2f68adc687ba97bb84eb916fcc014891cdc368b145c96ab50601b7b099"
+  },
+  "name": "handover-native-go",
+  "profile": "three-account-u64",
+  "project": "handover-native-go",
+  "route": "native-go",
+  "schema": 1,
+  "settings": {
+    "wire_format": "three-account-u64"
+  },
+  "source": "assessments/cycle2-native",
+  "source_root": null,
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

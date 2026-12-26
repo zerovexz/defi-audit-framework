@@ -1,0 +1,1128 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "regular-share-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 16
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "regular-share-a",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "regular-share-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 33
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "regular-share-b",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "regular-share-c"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 50
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "regular-share-c",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "regular-residual"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 2
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "regular-residual",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "regular-minimum-due"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 72
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "regular-minimum-due",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "regular-stressed-value"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 80
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "regular-stressed-value",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "regular-covered"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "regular-covered",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "regular-unpaid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "regular-unpaid",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "regular-surplus"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 10
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "regular-surplus",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "fact": "regular-share-a"
+            },
+            "op": "sum",
+            "right": {
+              "fact": "regular-share-b"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "left": {
+              "fact": "regular-share-c"
+            },
+            "op": "sum",
+            "right": {
+              "fact": "regular-residual"
+            }
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 101
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "regular-pool-reconciles",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "regular-covered"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "regular-unpaid"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "regular-debt-reconciles",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shortfall-share-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "shortfall-share-a",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shortfall-share-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 8
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "shortfall-share-b",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shortfall-share-c"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 8
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "shortfall-share-c",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shortfall-residual"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 1
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "shortfall-residual",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shortfall-minimum-due"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 102
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "shortfall-minimum-due",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shortfall-stressed-value"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "shortfall-stressed-value",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shortfall-covered"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "shortfall-covered",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shortfall-unpaid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "shortfall-unpaid",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "shortfall-surplus"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "shortfall-surplus",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "fact": "shortfall-share-a"
+            },
+            "op": "sum",
+            "right": {
+              "fact": "shortfall-share-b"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "left": {
+              "fact": "shortfall-share-c"
+            },
+            "op": "sum",
+            "right": {
+              "fact": "shortfall-residual"
+            }
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 17
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "shortfall-pool-reconciles",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "shortfall-covered"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "shortfall-unpaid"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "shortfall-debt-reconciles",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "balanced-share-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "balanced-share-a",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "balanced-share-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "balanced-share-b",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "balanced-share-c"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 60
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "balanced-share-c",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "balanced-residual"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "balanced-residual",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "balanced-minimum-due"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 410
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "balanced-minimum-due",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "balanced-stressed-value"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 25
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "balanced-stressed-value",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "balanced-covered"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 25
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "balanced-covered",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "balanced-unpaid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "balanced-unpaid",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "balanced-surplus"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "balanced-surplus",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "fact": "balanced-share-a"
+            },
+            "op": "sum",
+            "right": {
+              "fact": "balanced-share-b"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "left": {
+              "fact": "balanced-share-c"
+            },
+            "op": "sum",
+            "right": {
+              "fact": "balanced-residual"
+            }
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 120
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "balanced-pool-reconciles",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "balanced-covered"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "balanced-unpaid"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 25
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "balanced-debt-reconciles",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "zero-share-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "zero-share-a",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "zero-share-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "zero-share-b",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "zero-share-c"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "zero-share-c",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "zero-residual"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "zero-residual",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "zero-minimum-due"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "zero-minimum-due",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "zero-stressed-value"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "zero-stressed-value",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "zero-covered"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "zero-covered",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "zero-unpaid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "zero-unpaid",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "zero-surplus"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "zero-surplus",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "fact": "zero-share-a"
+            },
+            "op": "sum",
+            "right": {
+              "fact": "zero-share-b"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "left": {
+              "fact": "zero-share-c"
+            },
+            "op": "sum",
+            "right": {
+              "fact": "zero-residual"
+            }
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "zero-pool-reconciles",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "zero-covered"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "zero-unpaid"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Nonnegative unit quantities, three fixed share positions, and an externally supplied deterministic stress rate.",
+      "id": "zero-debt-reconciles",
+      "limit": "Only four local input vectors. Contract computes quantities without performing asset delivery.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    }
+  ],
+  "description": "Independently specified entitlement and settlement accounting sample.",
+  "packages": {
+    "package": {
+      "input_sha256": "3023fe8d7c171e78bf7d4c49bd6f197fabb7dbb46c976174b9822c4f966cc8bb",
+      "manifest_sha256": "51afdc68e8561ad19b1f78484c59db8b80164f4f80e4b4a32171b7d8f0d755b7",
+      "measurements": {
+        "balanced-covered": {
+          "origin": "independent_reference",
+          "property": "SETTLE-25",
+          "unit": "asset-unit"
+        },
+        "balanced-minimum-due": {
+          "origin": "independent_reference",
+          "property": "SETTLE-23",
+          "unit": "asset-unit"
+        },
+        "balanced-residual": {
+          "origin": "independent_reference",
+          "property": "SETTLE-22",
+          "unit": "asset-unit"
+        },
+        "balanced-share-a": {
+          "origin": "independent_reference",
+          "property": "SETTLE-19",
+          "unit": "asset-unit"
+        },
+        "balanced-share-b": {
+          "origin": "independent_reference",
+          "property": "SETTLE-20",
+          "unit": "asset-unit"
+        },
+        "balanced-share-c": {
+          "origin": "independent_reference",
+          "property": "SETTLE-21",
+          "unit": "asset-unit"
+        },
+        "balanced-stressed-value": {
+          "origin": "independent_reference",
+          "property": "SETTLE-24",
+          "unit": "asset-unit"
+        },
+        "balanced-surplus": {
+          "origin": "independent_reference",
+          "property": "SETTLE-27",
+          "unit": "asset-unit"
+        },
+        "balanced-unpaid": {
+          "origin": "independent_reference",
+          "property": "SETTLE-26",
+          "unit": "asset-unit"
+        },
+        "regular-covered": {
+          "origin": "independent_reference",
+          "property": "SETTLE-7",
+          "unit": "asset-unit"
+        },
+        "regular-minimum-due": {
+          "origin": "independent_reference",
+          "property": "SETTLE-5",
+          "unit": "asset-unit"
+        },
+        "regular-residual": {
+          "origin": "independent_reference",
+          "property": "SETTLE-4",
+          "unit": "asset-unit"
+        },
+        "regular-share-a": {
+          "origin": "independent_reference",
+          "property": "SETTLE-1",
+          "unit": "asset-unit"
+        },
+        "regular-share-b": {
+          "origin": "independent_reference",
+          "property": "SETTLE-2",
+          "unit": "asset-unit"
+        },
+        "regular-share-c": {
+          "origin": "independent_reference",
+          "property": "SETTLE-3",
+          "unit": "asset-unit"
+        },
+        "regular-stressed-value": {
+          "origin": "independent_reference",
+          "property": "SETTLE-6",
+          "unit": "asset-unit"
+        },
+        "regular-surplus": {
+          "origin": "independent_reference",
+          "property": "SETTLE-9",
+          "unit": "asset-unit"
+        },
+        "regular-unpaid": {
+          "origin": "independent_reference",
+          "property": "SETTLE-8",
+          "unit": "asset-unit"
+        },
+        "shortfall-covered": {
+          "origin": "independent_reference",
+          "property": "SETTLE-16",
+          "unit": "asset-unit"
+        },
+        "shortfall-minimum-due": {
+          "origin": "independent_reference",
+          "property": "SETTLE-14",
+          "unit": "asset-unit"
+        },
+        "shortfall-residual": {
+          "origin": "independent_reference",
+          "property": "SETTLE-13",
+          "unit": "asset-unit"
+        },
+        "shortfall-share-a": {
+          "origin": "independent_reference",
+          "property": "SETTLE-10",
+          "unit": "asset-unit"
+        },
+        "shortfall-share-b": {
+          "origin": "independent_reference",
+          "property": "SETTLE-11",
+          "unit": "asset-unit"
+        },
+        "shortfall-share-c": {
+          "origin": "independent_reference",
+          "property": "SETTLE-12",
+          "unit": "asset-unit"
+        },
+        "shortfall-stressed-value": {
+          "origin": "independent_reference",
+          "property": "SETTLE-15",
+          "unit": "asset-unit"
+        },
+        "shortfall-surplus": {
+          "origin": "independent_reference",
+          "property": "SETTLE-18",
+          "unit": "asset-unit"
+        },
+        "shortfall-unpaid": {
+          "origin": "independent_reference",
+          "property": "SETTLE-17",
+          "unit": "asset-unit"
+        },
+        "zero-covered": {
+          "origin": "independent_reference",
+          "property": "SETTLE-34",
+          "unit": "asset-unit"
+        },
+        "zero-minimum-due": {
+          "origin": "independent_reference",
+          "property": "SETTLE-32",
+          "unit": "asset-unit"
+        },
+        "zero-residual": {
+          "origin": "independent_reference",
+          "property": "SETTLE-31",
+          "unit": "asset-unit"
+        },
+        "zero-share-a": {
+          "origin": "independent_reference",
+          "property": "SETTLE-28",
+          "unit": "asset-unit"
+        },
+        "zero-share-b": {
+          "origin": "independent_reference",
+          "property": "SETTLE-29",
+          "unit": "asset-unit"
+        },
+        "zero-share-c": {
+          "origin": "independent_reference",
+          "property": "SETTLE-30",
+          "unit": "asset-unit"
+        },
+        "zero-stressed-value": {
+          "origin": "independent_reference",
+          "property": "SETTLE-33",
+          "unit": "asset-unit"
+        },
+        "zero-surplus": {
+          "origin": "independent_reference",
+          "property": "SETTLE-36",
+          "unit": "asset-unit"
+        },
+        "zero-unpaid": {
+          "origin": "independent_reference",
+          "property": "SETTLE-35",
+          "unit": "asset-unit"
+        }
+      },
+      "project": "offline-settlement",
+      "route": "solidity"
+    }
+  },
+  "schema": 2
+}

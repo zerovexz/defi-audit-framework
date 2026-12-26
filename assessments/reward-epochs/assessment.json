@@ -1,0 +1,20 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/EpochRewards.sol": "6c429be2aec349648a538344ec011a1c72699abe124ef1914533a6310789ca6a"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "5057e44e93360d00d319df21b8d769fa423f351d6f74699bdf6be3cd86367c6d"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "d4a4d491b7c66b03cfb0438de75211305bf7295e93bb0270f8a405e6dae35627",
+    "specification.json": "4b4c2f9e4cb95ac5d45dfabe13f66389d5042c721b0088ef0e26a53215835fa8"
+  },
+  "category": "reward-epochs",
+  "specification": "specification.json",
+  "scan": null
+}

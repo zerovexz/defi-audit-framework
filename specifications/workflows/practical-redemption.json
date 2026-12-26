@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/practical-redemption.json",
+    "sha256": "b2b37ef10c25a989ecd63fd714f2c9ea46cf262f1e4dd7454f129eb653e7e8db"
+  },
+  "description": "Approved local educational reserve settlement.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "b7be7fb373352e234b6e09fbd4298e384c7447c322a32b0e0c2ca813a7133293",
+      "mode": "execute",
+      "source": "assessments/settle-redemption-debit"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Market accuracy, external token behavior and real custody are unassessed."
+  ]
+}

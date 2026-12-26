@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "profile": "local_vyper_development_check",
+  "provenance": "The stated floor arithmetic is independently specified against https://eips.ethereum.org/EIPS/eip-4626. Labels are scoped only to the project-authored pure preview programs.",
+  "cases": [
+    {
+      "manifest_sha256": "c9d30a076eceef041bdea03271ddeddf16748f4e6996f84e21c563aec541cd36",
+      "expected_failed_tests": []
+    },
+    {
+      "manifest_sha256": "ba07a94fbe8d2bef707349e0b54c970bd11a9473e1bb603cf593dd93588c488a",
+      "expected_failed_tests": [
+        "test_ExactShares()",
+        "test_FractionRoundsDown()"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "property": "V10-FIRST-DEPOSIT",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "deposit",
+      "assumptions": "First deposit when total supply is zero mints one share per asset."
+    },
+    {
+      "property": "V10-DEPOSIT-ROUND",
+      "operator": "floor_mul_div",
+      "origin": "benchmark_specification",
+      "symbol": "previewDeposit",
+      "assumptions": "Deposit preview rounds share output down."
+    },
+    {
+      "property": "V10-WITHDRAW-ROUND",
+      "operator": "ceil_mul_div",
+      "origin": "benchmark_specification",
+      "symbol": "previewWithdraw",
+      "assumptions": "Withdrawal preview rounds required shares up."
+    },
+    {
+      "property": "V10-REDEEM-PREVIEW",
+      "operator": "floor_mul_div",
+      "origin": "benchmark_specification",
+      "symbol": "previewRedeem",
+      "assumptions": "Redemption preview rounds asset output down."
+    },
+    {
+      "property": "V10-FULL-REDEEM",
+      "operator": "sum",
+      "origin": "independent_reference",
+      "symbol": "redeem",
+      "assumptions": "One owner redeems all shares after a controlled funding increment."
+    }
+  ],
+  "limitations": [
+    "Minimal underlying balance accounting without fees, yield strategy execution, rebasing or transfer fees.",
+    "Five selected ERC-4626 operations, using a local standard ERC-20 asset."
+  ]
+}

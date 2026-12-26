@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/prototype-compile-control.json",
+    "sha256": "5e8ba0aede8135a96f4edb5a5520960adc555b4e2085bd48449dbe443534f999"
+  },
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "7873c8594ff0c82e83ff8a076ddaf8a7891d975f2eacd5a84b4f71956964f50b",
+      "mode": "execute",
+      "source": "assessments/prototype-compile-control"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "The control deliberately cannot compile. Its runtime evidence is incomplete."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "wire_format": "three-account-u64",
+  "unit": "synthetic-cent",
+  "cases": [
+    {"id": "adjusted-two-postings", "opening": [101, 43, 21], "commit": true, "postings": [[0, 2, 31], [2, 1, 45]]},
+    {"id": "debit-exceeded", "opening": [4, 2, 6], "commit": true, "postings": [[2, 1, 6], [0, 1, 5]]},
+    {"id": "credit-exceeded", "opening": [18446744073709551614, 3, 5], "commit": true, "postings": [[2, 1, 1], [1, 0, 2]]},
+    {"id": "operator-cancelled", "opening": [3, 7, 11], "commit": false, "postings": [[1, 2, 6], [2, 0, 12]]},
+    {"id": "full-debit", "opening": [2, 10, 4], "commit": true, "postings": [[1, 2, 10]]},
+    {"id": "intermediate-balance", "opening": [2, 0, 0], "commit": true, "postings": [[0, 1, 3], [1, 0, 3]]}
+  ]
+}

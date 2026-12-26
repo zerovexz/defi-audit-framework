@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "providers": [
+    {
+      "id": "openai-primary",
+      "role": "primary",
+      "enabled": false,
+      "endpoint": "https://api.openai.com/v1/responses",
+      "credential_origin": "https://api.openai.com",
+      "model": "gpt-5.4-2026-03-05",
+      "credential_names": [
+        "OPENAI_API_KEY"
+      ],
+      "budget_micros": 30000,
+      "max_requests": 1,
+      "concurrency": 1,
+      "api": "responses",
+      "account": "example-openai",
+      "requests_per_minute": 1,
+      "input_micros_per_million": 2500000,
+      "output_micros_per_million": 15000000,
+      "input_limit": 8192,
+      "output_limit": 384
+    },
+    {
+      "id": "deepseek-worker",
+      "role": "worker",
+      "enabled": false,
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "credential_origin": "https://api.deepseek.com",
+      "model": "deepseek-flash",
+      "credential_names": [
+        "DEEPSEEK_API_KEY"
+      ],
+      "budget_micros": 3500,
+      "max_requests": 1,
+      "concurrency": 1,
+      "api": "chat",
+      "account": "example-deepseek",
+      "requests_per_minute": 1,
+      "input_micros_per_million": 300000,
+      "output_micros_per_million": 1200000,
+      "input_limit": 8192,
+      "output_limit": 384
+    }
+  ]
+}

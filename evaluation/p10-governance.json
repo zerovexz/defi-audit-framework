@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "manifest_sha256": "ab676a748e8568e20968355842b033bed2c0b48f8bf8bfae376ea274dec042b9",
+  "labels": {
+    "G10-INCUMBENT": "matched_control",
+    "G10-ROLE-BOUNDARY": "matched_control",
+    "G10-ACCEPT": "matched_control",
+    "G10-NEW-OWNER": "matched_control",
+    "G10-PENDING-CLEAR": "matched_control"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "foundation-ledger",
+  "source": "fixtures/ledger.json",
+  "sha256": "dc06d4e52e18d30a50586b709fad123399467d43a215a571114c3d5dd0738aff",
+  "permission": "project-owned synthetic diagnostic",
+  "techniques": [
+    "read-ledger"
+  ],
+  "environment": "local",
+  "network": false,
+  "language": "JSON",
+  "build": null,
+  "compiler": null,
+  "expected": "assets equal liabilities",
+  "exclude": [
+    "all other files and targets"
+  ]
+}

@@ -1,0 +1,82 @@
+// SPDX-License-Identifier: MIT
+pragma solidity 0.8.30;
+import "./Book.sol";
+contract Recorder {
+event Observation(uint256 index,uint256 actual,uint256 b,uint256 c,uint256 d);
+event Frame(uint256 step,bool afterOperation,uint256[16] values);
+event Call(uint256 step,uint256 who,uint256 op,uint256 amount,uint256 aux,bool accepted,bytes data);
+function test_RecordObservations() public {
+Book book=new Book(); emit Frame(0,false,book.snapshot());
+uint256[4][] memory inputs=new uint256[4][](62);
+inputs[0]=[uint256(2),2,101,0];
+inputs[1]=[uint256(0),0,71,0];
+inputs[2]=[uint256(2),2,97,1];
+inputs[3]=[uint256(1),1,59,0];
+inputs[4]=[uint256(0),3,1,0];
+inputs[5]=[uint256(1),3,1,1];
+inputs[6]=[uint256(2),2,400,0];
+inputs[7]=[uint256(0),1,100,0];
+inputs[8]=[uint256(2),2,2,1];
+inputs[9]=[uint256(1),0,1,0];
+inputs[10]=[uint256(1),3,1,0];
+inputs[11]=[uint256(2),2,99,0];
+inputs[12]=[uint256(1),1,500,0];
+inputs[13]=[uint256(2),2,201,0];
+inputs[14]=[uint256(2),0,200,0];
+inputs[15]=[uint256(2),2,100,1];
+inputs[16]=[uint256(1),0,199,0];
+inputs[17]=[uint256(1),3,1,0];
+inputs[18]=[uint256(1),1,7,0];
+inputs[19]=[uint256(2),2,399,1];
+inputs[20]=[uint256(2),3,1,0];
+inputs[21]=[uint256(0),3,99,1];
+inputs[22]=[uint256(2),0,1,0];
+inputs[23]=[uint256(2),3,399,1];
+inputs[24]=[uint256(2),1,399,0];
+inputs[25]=[uint256(2),2,2,1];
+inputs[26]=[uint256(2),2,0,1];
+inputs[27]=[uint256(2),2,399,1];
+inputs[28]=[uint256(0),1,7,0];
+inputs[29]=[uint256(2),3,0,1];
+inputs[30]=[uint256(2),3,100,0];
+inputs[31]=[uint256(2),0,400,0];
+inputs[32]=[uint256(1),1,200,0];
+inputs[33]=[uint256(2),0,1,0];
+inputs[34]=[uint256(2),0,500,0];
+inputs[35]=[uint256(2),2,31,0];
+inputs[36]=[uint256(0),1,7,0];
+inputs[37]=[uint256(0),0,31,0];
+inputs[38]=[uint256(1),1,400,0];
+inputs[39]=[uint256(2),0,100,0];
+inputs[40]=[uint256(1),3,200,1];
+inputs[41]=[uint256(2),3,1,0];
+inputs[42]=[uint256(0),1,201,0];
+inputs[43]=[uint256(2),1,0,0];
+inputs[44]=[uint256(0),1,400,0];
+inputs[45]=[uint256(1),1,0,0];
+inputs[46]=[uint256(1),3,400,1];
+inputs[47]=[uint256(2),3,500,0];
+inputs[48]=[uint256(0),3,99,1];
+inputs[49]=[uint256(0),1,201,0];
+inputs[50]=[uint256(0),3,7,1];
+inputs[51]=[uint256(0),3,199,0];
+inputs[52]=[uint256(2),1,500,0];
+inputs[53]=[uint256(2),2,7,1];
+inputs[54]=[uint256(2),2,100,1];
+inputs[55]=[uint256(2),1,500,0];
+inputs[56]=[uint256(0),3,500,1];
+inputs[57]=[uint256(2),2,199,1];
+inputs[58]=[uint256(2),2,99,1];
+inputs[59]=[uint256(9),0,1,0];
+inputs[60]=[uint256(0),99,1,0];
+inputs[61]=[uint256(0),0,0,0];
+for(uint256 j=0;j<inputs.length;j++){
+uint256[4] memory a=inputs[j];uint256 i=j+1;
+emit Frame(i,false,book.snapshot());
+(bool ok,bytes memory data)=address(book).call(abi.encodeCall(Book.step,(a[0],a[1],a[2],a[3])));
+emit Call(i,a[0],a[1],a[2],a[3],ok,data);emit Frame(i,true,book.snapshot());
+}
+uint256[16] memory s=book.snapshot();
+emit Observation(1,s[0],0,0,0);
+}
+}

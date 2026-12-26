@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "src",
+  "sources": {
+    "src/tokens/ERC4626.sol": "f7febaa5999e4b4255e5c4fb3f898428fe74a7b153110064f44d973e85479276",
+    "src/tokens/ERC20.sol": "a3a7e839f42762ef24623581542a916e838f3c7c0bef647963d1fdad0f9d208a",
+    "src/utils/FixedPointMathLib.sol": "edfd7fa8ec4087d252f637df16669599d5c0ac803ab465730f8cc3a5e8a8d55a",
+    "src/utils/SafeTransferLib.sol": "aeda1e7c2966b2c435afffaa76001ec3e7bc3abf6c585ebe24ccf2930aa452d2"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "d2148acc6ae3a6e625b02e4cc8504017c71f952b523cf05515f72aec2a2253f8"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "LICENSE": "2342e3df1d1c72d9ee74f5ad3161a769f623e206c4d7ef7192f86ad119b8fe4b",
+    "README.md": "6ce3caa9c12cdaf10d6a7f05d88ae651917f1aa80d5d52780e9700c1a4ebf842",
+    "specification.json": "c2edcc923e7b53da8ae662a369155556084ac7393da3614910c9af4d368e57f6",
+    "AGPL-3.0.txt": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+  },
+  "category": "tokenized-vault",
+  "specification": "specification.json",
+  "scan": null
+}

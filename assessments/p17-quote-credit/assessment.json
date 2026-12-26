@@ -1,0 +1,21 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "source",
+  "sources": {
+    "source/feeds/QuotePolicy.sol": "2f775ef6db3226f486a304dbadb78e7df8f0b1bb3b41b1cc62b05cb6399e11ac",
+    "source/lending/CreditBook.sol": "550e9e6174f0c7be0cefec66db64591bd9cdeb6af3765e81a925e58f67034dde"
+  },
+  "tests": {
+    "tests/Observe.t.sol": "ec9691620dd69ed8b548dd1f1c24b4a4533dfa07be334bf964d1c9494f2dc548"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "88e9c628ccafa17ad2998661aad692b562ccfd889a5dafa1ccd069e5d8168c1f",
+    "specification.json": "808ca4f820c54e4f49762abd9d258c55da5e1338fbd514c7121708ca5ab1aeab"
+  },
+  "category": "credit-operations",
+  "specification": "specification.json",
+  "scan": null
+}

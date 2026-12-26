@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/adv-bridge-rollback-quarantine.json",
+    "sha256": "38fa8f33b0346eb21e3f69d871f5ac027172edb2a6c997b5bfe5603eb6cf5427"
+  },
+  "description": "Approved isolated two-book educational bridge.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "92961e4da21b8fbd63218ecc3070ad256a93d0af834a48ae25b3e1d7a01913b5",
+      "mode": "execute",
+      "source": "assessments/adv-bridge-rollback-quarantine"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Real chains, proof authentication, external assets, network liveness, durable process state and postfinal reorganization."
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "description": "Explicitly reviewed local educational scope.",
+  "packages": {
+    "lending": {
+      "approval": {
+        "path": "runs/integrated-assessments/f1f3da3d5cac7c38154c0575cdf0d97d56cd465d7cd875661091e618dcfb56bb/approval.json",
+        "sha256": "31b2eac6fa3547522b1854a1e015dd9882a3f64d043ce91296ddada58d670f59"
+      },
+      "assessment": {
+        "path": "runs/integrated-assessments/f1f3da3d5cac7c38154c0575cdf0d97d56cd465d7cd875661091e618dcfb56bb/result.json",
+        "sha256": "2cc7393466d19c0c665c47328e597bf49e07a4ad31991e4a40c3fbbc1cb682f6"
+      },
+      "obligations": {
+        "collateral-boundary": {
+          "checks": [
+            "first-loan",
+            "first-limit",
+            "pledged-loan-bound"
+          ],
+          "kind": "typed",
+          "requirement": "collateral-transition-health",
+          "scope": "First debt and pledged ceiling under the approved local clock."
+        },
+        "external-custody": {
+          "checks": [
+            "external-custodian-observation"
+          ],
+          "kind": "typed",
+          "requirement": "token-delivery",
+          "scope": "Independent custodian observation would be required."
+        },
+        "illustrative-budget": {
+          "checks": [
+            "observed-budget-fifty"
+          ],
+          "kind": "typed",
+          "requirement": "collateral-transition-health",
+          "scope": "Independent 50-unit negative control for the observed 60-unit debt."
+        },
+        "stale-repayment": {
+          "checks": [
+            "stale-repayment-first-debt",
+            "stale-repayment-reserve"
+          ],
+          "kind": "typed",
+          "requirement": "collateral-transition-health",
+          "scope": "Debt and reserve after a repayment with an expired quote."
+        }
+      }
+    },
+    "perpetual": {
+      "approval": {
+        "path": "runs/integrated-assessments/115a68a8a3fa88bdb5113085fd54fb821109fa3f68411a1ff7b2e9bdfc18570d/approval.json",
+        "sha256": "b51eb74097b4ad11cc3a44760bc5f279cb1dae1c22fd808391bc282fd72cdf57"
+      },
+      "assessment": {
+        "path": "runs/integrated-assessments/115a68a8a3fa88bdb5113085fd54fb821109fa3f68411a1ff7b2e9bdfc18570d/result.json",
+        "sha256": "a77a6b1c8d51b6d841133bf3dc7148aeeb04f184d10f423016f57b20262f5c8e"
+      },
+      "obligations": {
+        "external-mark": {
+          "checks": [],
+          "kind": "unsupported",
+          "requirement": "oracle-source-validation",
+          "scope": "The margin model consumes a synthetic mark without market provenance."
+        },
+        "keeper-credit": {
+          "checks": [
+            "positive-keeper-credit",
+            "keeper-beneficiary-witness"
+          ],
+          "kind": "typed",
+          "requirement": "signed-accounting",
+          "scope": "A positive keeper credit and separately attributed beneficiary witness are required."
+        },
+        "margin-trace": {
+          "checks": [],
+          "kind": "trace",
+          "requirement": "composition-accounting",
+          "scope": "Pinned finite source trace with margin, liabilities and internal funding state."
+        }
+      }
+    },
+    "vyper": {
+      "approval": {
+        "path": "runs/integrated-assessments/87bf0db0d5ad31149cc1a7b6aa8e15d688e1433a5366a81f7499828dd5ae6e0f/approval.json",
+        "sha256": "055960ee09da3a78bbfda67936fc049974af232e411321d73ad231a892aead95"
+      },
+      "assessment": {
+        "path": "runs/integrated-assessments/87bf0db0d5ad31149cc1a7b6aa8e15d688e1433a5366a81f7499828dd5ae6e0f/result.json",
+        "sha256": "0085aa4aa3e19a95f6a0f3d8c151107138ec4be689c1df766dd8c75729c78ff1"
+      },
+      "obligations": {
+        "deferred-payment": {
+          "checks": [
+            "row-08",
+            "row-09",
+            "row-10",
+            "row-11"
+          ],
+          "kind": "typed",
+          "requirement": "vyper-component-settlement",
+          "scope": "Underfunded payment preserves cash and the queued liability."
+        },
+        "funded-payment": {
+          "checks": [
+            "row-12",
+            "row-13",
+            "row-14",
+            "row-15",
+            "closed-conservation"
+          ],
+          "kind": "typed",
+          "requirement": "vyper-component-settlement",
+          "scope": "Settlement and component balances after the retained funded retry."
+        },
+        "multi-asset-custody": {
+          "checks": [],
+          "kind": "unsupported",
+          "requirement": "token-delivery",
+          "scope": "Admitted Vyper profile models fixed custody units and types."
+        }
+      }
+    },
+    "waterfall": {
+      "approval": {
+        "path": "runs/integrated-assessments/a37dd7c28a50df7bc60b8a87410ef3b376d539ad6dbae78adc30e5efa27feb59/approval.json",
+        "sha256": "c2f8babca2be331c86dc64bcc7afba19686d2fae9b1094d4771565a681349db8"
+      },
+      "assessment": {
+        "path": "runs/integrated-assessments/a37dd7c28a50df7bc60b8a87410ef3b376d539ad6dbae78adc30e5efa27feb59/result.json",
+        "sha256": "73ef314667197010fe5142be400c4eb498afc8570caef4ba397328923c6ca6df"
+      },
+      "obligations": {
+        "external-borrower": {
+          "checks": [
+            "borrower-return-receipt"
+          ],
+          "kind": "typed",
+          "requirement": "temporary-liquidity-close",
+          "scope": "Prefer confirmation from an actual borrower receipt for round-trip settlement."
+        },
+        "insufficient-collateral": {
+          "checks": [
+            "shortfall-covered",
+            "shortfall-unpaid",
+            "shortfall-surplus",
+            "shortfall-debt-reconciles"
+          ],
+          "kind": "typed",
+          "requirement": "composition-accounting",
+          "scope": "Cash coverage, unpaid debt and surplus in the separately labeled shortfall case."
+        },
+        "rounded-entitlement": {
+          "checks": [
+            "regular-share-a",
+            "regular-share-b",
+            "regular-share-c",
+            "regular-residual"
+          ],
+          "kind": "typed",
+          "requirement": "composition-accounting",
+          "scope": "Four-quantity regular-case allocation and residual."
+        }
+      }
+    },
+    "weighted": {
+      "approval": {
+        "path": "runs/integrated-assessments/d0f884c116a30a08ddc46aa8d1aee94b4c37f678b5d5d6053cee52064a1b2cc5/approval.json",
+        "sha256": "2f4521503fe450a007770d82a5145f2c69a7b758eaef118d9d1c90de864ac0dd"
+      },
+      "assessment": {
+        "path": "runs/integrated-assessments/d0f884c116a30a08ddc46aa8d1aee94b4c37f678b5d5d6053cee52064a1b2cc5/result.json",
+        "sha256": "c3112d44caac02a840f879dffa38cea181162d89f19953db829c5b42edf8e86b"
+      },
+      "obligations": {
+        "oracle-prices": {
+          "checks": [],
+          "kind": "unsupported",
+          "requirement": "oracle-source-validation",
+          "scope": "No external price source is admitted in the weighted interface."
+        },
+        "token-delivery": {
+          "checks": [],
+          "kind": "unsupported",
+          "requirement": "token-delivery",
+          "scope": "The weighted book uses internal wallet slots without token transfers."
+        },
+        "weighted-trace": {
+          "checks": [],
+          "kind": "trace",
+          "requirement": "composition-accounting",
+          "scope": "Complete finite trace of approved reserve, share and fee-accounting transitions."
+        }
+      }
+    }
+  },
+  "schema": 1
+}

@@ -1,0 +1,141 @@
+{
+  "schema": 2,
+  "parent": "specifications/requirement-evidence-v1.json",
+  "anchors": [
+    {
+      "requirement": "debt-index-accrual",
+      "support": "implementation",
+      "job": "8881f981329c4c5da7e1665d53db7615",
+      "sha256": "dcb40020184733ea48d5cd04db68c621886b4966074b50c8436cd08a94613f03",
+      "tool": "implementation_observation",
+      "property": "F15-INDEXED-DEBT",
+      "checks": 1
+    },
+    {
+      "requirement": "temporary-liquidity-close",
+      "support": "implementation",
+      "job": "8881f981329c4c5da7e1665d53db7615",
+      "sha256": "dcb40020184733ea48d5cd04db68c621886b4966074b50c8436cd08a94613f03",
+      "tool": "implementation_observation",
+      "property": "F15-FEE-RECONCILES",
+      "checks": 1
+    },
+    {
+      "requirement": "redemption-eligibility",
+      "support": "implementation",
+      "job": "b64e5dedf3944b3fa7e2d14d0d4a8743",
+      "sha256": "5c3b008c135294fc27038622e3331d91acb737c28a0c1f019b0bc3077f97f1f2",
+      "tool": "implementation_observation",
+      "property": "J15-RESERVE-FLOOR",
+      "checks": 1
+    },
+    {
+      "requirement": "reward-cooldown",
+      "support": "implementation",
+      "job": "b64e5dedf3944b3fa7e2d14d0d4a8743",
+      "sha256": "5c3b008c135294fc27038622e3331d91acb737c28a0c1f019b0bc3077f97f1f2",
+      "tool": "implementation_observation",
+      "property": "J15-EXACT-BOUNDARY",
+      "checks": 1
+    },
+    {
+      "requirement": "governance-lifecycle",
+      "support": "implementation",
+      "job": "e4d21ba11f29467d87a6835b0d194214",
+      "sha256": "cfeadfe43b267b09d2b8f30869d164b24fa8d951be9f05c5efe77594b58ddb8b",
+      "tool": "implementation_observation",
+      "property": "M15-AT-BOUNDARY",
+      "checks": 1
+    },
+    {
+      "requirement": "emergency-authority",
+      "support": "implementation",
+      "job": "e4d21ba11f29467d87a6835b0d194214",
+      "sha256": "cfeadfe43b267b09d2b8f30869d164b24fa8d951be9f05c5efe77594b58ddb8b",
+      "tool": "implementation_observation",
+      "property": "M15-RESTORE-ROLE",
+      "checks": 1
+    },
+    {
+      "requirement": "derivative-netting",
+      "support": "implementation",
+      "job": "38f2a1ff7d254f97a15a230e0a361aec",
+      "sha256": "7027f94c5d5754b971dee1d50c9ad087379c9cd25dcb7584690120657850b6d2",
+      "tool": "implementation_observation",
+      "property": "K15-LOSS-RECONCILIATION",
+      "checks": 1
+    },
+    {
+      "requirement": "proof-serialization-format",
+      "support": "proof",
+      "job": "ff6af721e0be4dbe8fac4b4c93a3034c",
+      "sha256": "6a938f9efc3ae05eb16da3436f852a59272a7b0be7dfc862c10161a8bb179f69",
+      "tool": "gnark-framing",
+      "property": "Q15-PROOF-FRAMING",
+      "checks": 6
+    },
+    {
+      "requirement": "specification-dimensional-consistency",
+      "support": "model",
+      "job": "b9ab2f350a394b329e83fad925c5b7b9",
+      "sha256": "2d6b6f9c3850075d13f3d91fb15cda911d1dc952809cd79f7ee2fb8d61b3c8ca",
+      "tool": "spec-assurance",
+      "property": "E15-CREDIT-DIMENSION",
+      "checks": 1
+    },
+    {
+      "requirement": "independent-credit-identity",
+      "support": "model",
+      "job": "b9ab2f350a394b329e83fad925c5b7b9",
+      "sha256": "2d6b6f9c3850075d13f3d91fb15cda911d1dc952809cd79f7ee2fb8d61b3c8ca",
+      "tool": "spec-assurance",
+      "property": "E15-CREDIT-RECONCILES",
+      "checks": 2
+    },
+    {
+      "requirement": "floor-quantization-bucket",
+      "support": "model",
+      "job": "b9ab2f350a394b329e83fad925c5b7b9",
+      "sha256": "2d6b6f9c3850075d13f3d91fb15cda911d1dc952809cd79f7ee2fb8d61b3c8ca",
+      "tool": "spec-assurance",
+      "property": "E15-FLOOR-QUANTIZATION",
+      "checks": 2
+    },
+    {
+      "requirement": "specification-domain-nonempty",
+      "support": "model",
+      "job": "b9ab2f350a394b329e83fad925c5b7b9",
+      "sha256": "2d6b6f9c3850075d13f3d91fb15cda911d1dc952809cd79f7ee2fb8d61b3c8ca",
+      "tool": "spec-assurance",
+      "property": "E15-ASSUMPTION-DOMAIN",
+      "checks": 1
+    },
+    {
+      "requirement": "instrumented-postcondition-agreement",
+      "support": "implementation",
+      "job": "8f85b73ecdea4d82904b47a005c5a569",
+      "sha256": "b00bc773f561b534630a4eca299bb9058b0970a58fc5292da5ddbccab3f7e47f",
+      "tool": "scribble",
+      "property": "E15-INSTRUMENTED-IDENTITY",
+      "checks": 2
+    },
+    {
+      "requirement": "receipt-restart-exactly-once",
+      "support": "implementation",
+      "job": "952828b97ce64ca1834df6054195143c",
+      "sha256": "6cd81af2e83edf0b4bd421264cc2424dc69a7fe49b8ea2698305af389b6ec6e1",
+      "tool": "receipt-restart",
+      "property": "O15-RECEIPT-RESTART",
+      "checks": 4
+    },
+    {
+      "requirement": "weighted-balance-scale",
+      "support": "implementation",
+      "job": "ffe75c300d5746c6accc1863b70c8882",
+      "sha256": "484282ba79f93883dbb038c34e867601bfcc098d6bf71bfd358e7f52804d2051",
+      "tool": "implementation_observation",
+      "property": "G15-UPPER-PRODUCT",
+      "checks": 1
+    }
+  ]
+}

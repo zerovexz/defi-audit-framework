@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "toolchain": "1.27.5",
+  "profile": "unused-assignment-v1",
+  "files": {
+    "go.mod": "a43a6aef07a444e4ad3f626de9897179f4fe93948ed112a656d617a36aaa2805",
+    "clean/ledger.go": "7a9a768aaf653da85b49eb01c95719fcc1efa0eb1e80ae16372c817ee500fe5d",
+    "seeded/ledger.go": "f0276c57cce2e6890c9a0df8e85a958ae46d4c19138041561e9736a672674dee"
+  }
+}

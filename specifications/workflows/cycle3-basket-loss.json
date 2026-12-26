@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/cycle3-basket-loss.json",
+    "sha256": "1f00f211d67de7a14bb9aa922f0c4a6fa8d52fb6acff2820945a271d3871c13d"
+  },
+  "description": "Approved educational two-asset basket cycle3-basket-loss.",
+  "packages": {
+    "basket": {
+      "manifest_sha256": "ff4ab4c184ed7ba7d13af97684494f297a617256a2c865d90832dacbcf00fa4c",
+      "mode": "execute",
+      "source": "assessments/cycle3-basket-loss"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Independent source/specification review, market price trust, live tokens and general liveness are not established."
+  ]
+}

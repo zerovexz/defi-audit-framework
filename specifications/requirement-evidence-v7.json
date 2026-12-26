@@ -1,0 +1,513 @@
+{
+  "schema": 7,
+  "anchors": [
+    {
+      "requirement": "authorization-handoff",
+      "project": "p13-recovery",
+      "properties": [
+        "R13-NONPENDING",
+        "R13-OLD-AUTHORITY",
+        "R13-NEW-AUTHORITY",
+        "R13-OLD-AUTH-REJECTED",
+        "R13-NEW-AUTH-CONFIG"
+      ],
+      "scope": "Two-step handoff of the fixture\u2019s configuration role.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "da4df989477e4741bbca1918a5f98d45",
+      "tool": "forge-package",
+      "checks": 5,
+      "gap": null,
+      "sha256": "bfa48b532c59d87aed8a8c5987d44c1986fbd4ec453863f3925812ba7b3f3e88"
+    },
+    {
+      "requirement": "callback-coherence",
+      "project": "p13-recovery",
+      "properties": [
+        "R13-CALLBACK-REQUEST",
+        "R13-CALLBACK-LIABILITY",
+        "R13-CALLBACK-ASSETS"
+      ],
+      "scope": "Request, liability and assets observed at the one synchronous callback.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "da4df989477e4741bbca1918a5f98d45",
+      "tool": "forge-package",
+      "checks": 3,
+      "gap": null,
+      "sha256": "bfa48b532c59d87aed8a8c5987d44c1986fbd4ec453863f3925812ba7b3f3e88"
+    },
+    {
+      "requirement": "settlement-atomicity",
+      "project": "p13-recovery",
+      "properties": [
+        "R13-RECEIVER-REJECTS",
+        "R13-ROLLBACK-ASSETS",
+        "R13-ROLLBACK-LIABILITY",
+        "R13-ROLLBACK-REQUEST",
+        "R13-RETRY-RECONCILES"
+      ],
+      "scope": "Rejection preserves three named state values, followed by a successful retry.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "da4df989477e4741bbca1918a5f98d45",
+      "tool": "forge-package",
+      "checks": 5,
+      "gap": null,
+      "sha256": "bfa48b532c59d87aed8a8c5987d44c1986fbd4ec453863f3925812ba7b3f3e88"
+    },
+    {
+      "requirement": "uptime-recovery",
+      "project": "p13-recovery",
+      "properties": [
+        "R13-CREDIT-OUTAGE",
+        "R13-SETTLE-OUTAGE",
+        "R13-STATUS-READ",
+        "R13-GRACE-CREDIT",
+        "R13-GRACE-SETTLE",
+        "R13-RECOVERED-CREDIT"
+      ],
+      "scope": "One local dependency with explicit outage, read failure and grace boundaries.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "da4df989477e4741bbca1918a5f98d45",
+      "tool": "forge-package",
+      "checks": 6,
+      "gap": null,
+      "sha256": "bfa48b532c59d87aed8a8c5987d44c1986fbd4ec453863f3925812ba7b3f3e88"
+    },
+    {
+      "requirement": "token-delivery",
+      "project": "p11-token-compat",
+      "properties": [
+        "B11-OPTIONAL-RETURN",
+        "B11-BALANCE"
+      ],
+      "scope": "Ordinary debited and delivered balances for the local empty-return token.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "37905224f0884c3cb2e1016bcabf5df0",
+      "tool": "forge-package",
+      "checks": 2,
+      "gap": null,
+      "sha256": "0897d417f5fdc78828ed528b119d6f0347b37ccea15e6935f631480b75b801da"
+    },
+    {
+      "requirement": "stableswap-invariant",
+      "project": "p13-stableswap",
+      "properties": [
+        "G13-BALANCED",
+        "G13-SKEW",
+        "G13-SYMMETRY",
+        "G13-LOW-AMPLIFICATION",
+        "G13-NEAR-EQUALITY",
+        "G13-WIDTH-BOUNDARY"
+      ],
+      "scope": "Six two-reserve invariant values within the declared integer tolerance.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "66b08c85a854406f869201de707cad40",
+      "tool": "forge-package",
+      "checks": 6,
+      "gap": null,
+      "sha256": "a4dcadf9cb183ac292a6149510cfe97594086fe527f9780144a984a8d518b5bd"
+    },
+    {
+      "requirement": "stableswap-domain",
+      "project": "p13-stableswap",
+      "properties": [
+        "G13-ZERO-RESERVE",
+        "G13-ZERO-AMPLIFICATION"
+      ],
+      "scope": "The fixed implementation rejects the two invalid domain boundary inputs.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "66b08c85a854406f869201de707cad40",
+      "tool": "forge-package",
+      "checks": 2,
+      "gap": null,
+      "sha256": "a4dcadf9cb183ac292a6149510cfe97594086fe527f9780144a984a8d518b5bd"
+    },
+    {
+      "requirement": "bridge-backing",
+      "project": "p12-bridge",
+      "properties": [
+        "O12-ESCROW",
+        "O12-ORDER",
+        "O12-FINAL",
+        "O12-ASSET",
+        "O12-DOMAIN",
+        "O12-COMMITMENT",
+        "O12-FAILED-ATOMIC",
+        "O12-FIRST-SUPPLY",
+        "O12-DUPLICATE",
+        "O12-RESERVE-RECONCILE",
+        "O12-RECEIPT-TIP"
+      ],
+      "scope": "Two same-VM components with a trusted reviewer and idealized finality.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "4d3bd263c9a140928718cccec6ebf09f",
+      "tool": "forge-package",
+      "checks": 11,
+      "gap": null,
+      "sha256": "3ce8a34d6379cf8ecc49e7d60f8922e855536d57165cbafb081e21705f63e65a"
+    },
+    {
+      "requirement": "role-policy",
+      "project": "p15-governance",
+      "properties": [
+        "M15-PAUSE-ROLE",
+        "M15-RESTORE-ROLE",
+        "M15-NO-CONFIG-BYPASS",
+        "M15-RESTORED",
+        "M15-LIMIT-RETAINED"
+      ],
+      "scope": "Declared emergency roles reject a configuration bypass and retain the policy limit.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "e4d21ba11f29467d87a6835b0d194214",
+      "tool": "forge-package",
+      "checks": 5,
+      "gap": null,
+      "sha256": "cfeadfe43b267b09d2b8f30869d164b24fa8d951be9f05c5efe77594b58ddb8b"
+    },
+    {
+      "requirement": "callback-guard",
+      "project": "p13-recovery",
+      "properties": [
+        "R13-CALLBACK-REQUEST",
+        "R13-CALLBACK-LOCK",
+        "R13-UNLOCK"
+      ],
+      "scope": "Active guard observed during the synchronous hook and released afterward.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "da4df989477e4741bbca1918a5f98d45",
+      "tool": "forge-package",
+      "checks": 3,
+      "gap": null,
+      "sha256": "bfa48b532c59d87aed8a8c5987d44c1986fbd4ec453863f3925812ba7b3f3e88"
+    },
+    {
+      "requirement": "initialization-once",
+      "project": "p12-authorization",
+      "properties": [
+        "C12-DIRECT-INITIALIZER",
+        "A12-INITIALIZER-ONCE",
+        "C12-OPENING-STORAGE"
+      ],
+      "scope": "Direct and repeated initialization rejection for the approved proxy and deployment sequence.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "1e081bce8c4a4456942dde79a5b002c3",
+      "tool": "forge-package",
+      "checks": 3,
+      "gap": null,
+      "sha256": "1d9904f6941a1f4465194c6f3523d72bfbf5623f9a8ea5d71f5c40f4e4e69954"
+    },
+    {
+      "requirement": "token-transfer-outcome",
+      "project": "p11-token-compat",
+      "properties": [
+        "B11-OPTIONAL-RETURN",
+        "B11-FALSE-RETURN"
+      ],
+      "scope": "An empty return is accepted and an explicit false return is rejected by the reviewed helper.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "gap": "The false-return fixture has no pending liability. Preservation of an application liability when a token reports failure remains unmeasured.",
+      "job": "37905224f0884c3cb2e1016bcabf5df0",
+      "tool": "forge-package",
+      "checks": 2,
+      "sha256": "0897d417f5fdc78828ed528b119d6f0347b37ccea15e6935f631480b75b801da"
+    },
+    {
+      "requirement": "domain-nonce-time",
+      "project": "p12-authorization",
+      "properties": [
+        "D12-DOMAIN",
+        "D12-CONTRACT-SIGNATURE",
+        "D12-NONCE",
+        "D12-EXPIRY",
+        "D12-NONCE-ATOMIC"
+      ],
+      "scope": "Declared EIP-712 domain, inclusive expiry, nonce reuse rejection and failure atomicity.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "1e081bce8c4a4456942dde79a5b002c3",
+      "tool": "forge-package",
+      "checks": 5,
+      "gap": null,
+      "sha256": "1d9904f6941a1f4465194c6f3523d72bfbf5623f9a8ea5d71f5c40f4e4e69954"
+    },
+    {
+      "requirement": "contract-signature",
+      "project": "p12-authorization",
+      "properties": [
+        "D12-DOMAIN",
+        "D12-CONTRACT-SIGNATURE",
+        "D12-NONCE-ATOMIC"
+      ],
+      "scope": "The pinned local signer returns the validity selector for the accepted payload and a rejecting selector for the wrong domain.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "1e081bce8c4a4456942dde79a5b002c3",
+      "tool": "forge-package",
+      "checks": 3,
+      "gap": null,
+      "sha256": "1d9904f6941a1f4465194c6f3523d72bfbf5623f9a8ea5d71f5c40f4e4e69954"
+    },
+    {
+      "requirement": "signed-accounting",
+      "project": "p12-market",
+      "properties": [
+        "K12-SIGNED-MARGIN"
+      ],
+      "scope": "One checked signed margin reconciliation with negative P&L and positive funding.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "fe427f0eb9184f9aa480d8aec0d02b41",
+      "tool": "forge-package",
+      "checks": 1,
+      "gap": null,
+      "sha256": "8f929320d10268f42a90bdc7cb357088e051d97f7c855c52003d51560855cd36"
+    },
+    {
+      "requirement": "precision-assertion",
+      "project": "p12-deep-models",
+      "properties": [
+        "E12-COMPILER-ASSERT"
+      ],
+      "scope": "Compiler-generated SMT constraints reach UNSAT for the corrected property and SAT for its negative control. The obligation is solver-bounded.",
+      "evidence_rule": "smt_controls",
+      "support": "model",
+      "tool": "smtchecker-z3",
+      "checks": 2,
+      "job": "ab09688e723a4136b67a7d4eaa6fd0cc",
+      "gap": null,
+      "sha256": "df6958c8c24aa660cd4decbf48ef9d07554a0c940bf4335c4bf272bcd38f7bf7"
+    },
+    {
+      "requirement": "vault-share-pricing",
+      "project": "p10-vault",
+      "properties": [
+        "V10-FIRST-DEPOSIT",
+        "V10-DEPOSIT-ROUND",
+        "V10-WITHDRAW-ROUND",
+        "V10-REDEEM-PREVIEW",
+        "V10-FULL-REDEEM"
+      ],
+      "scope": "Five Solmate ERC-4626 deposit, preview rounding and redemption controls with ordinary local transfers.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "4abbc1704ec54c5aa400553007c1b6e0",
+      "tool": "forge-package",
+      "checks": 5,
+      "gap": null,
+      "sha256": "8bd83fc14893b7b76c8f3cf4dcc487c7b074574516def4b3e97f7a97ab49f269"
+    },
+    {
+      "requirement": "collateral-borrow-cap",
+      "project": "p17-quote-credit",
+      "properties": [
+        "F17-PRIMARY-CAP",
+        "F17-INITIAL-DEBT",
+        "F17-OVER-CAP-REJECTED",
+        "F17-REJECTED-DEBT-PRESERVED",
+        "F17-FALLBACK-CAP",
+        "F17-FALLBACK-DRAW",
+        "F17-FALLBACK-DEBT"
+      ],
+      "scope": "One approved quote feeds the credit cap. Eligible fallback and over-cap rejection cover observed debt.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "147ba15d5d674080837ce42f85eb863f",
+      "tool": "forge-package",
+      "checks": 7,
+      "gap": null,
+      "sha256": "282201b78d8bae77cfaac9a7b489aff50eb97820021a20225e5ef6a33d5d8239"
+    },
+    {
+      "requirement": "weighted-invariant",
+      "project": "p11-baseline",
+      "properties": [
+        "G-WEIGHTED"
+      ],
+      "scope": "Two finite weighted-product snapshots with opposed expected results. No general numerical bound.",
+      "evidence_rule": "exact_controls",
+      "support": "model",
+      "tool": "fraction-models",
+      "checks": 1,
+      "job": "99a364a2aca44534aacb38ee2dbdd8b4",
+      "gap": null,
+      "sha256": "de1f4e1f37c73aa5a3f6110814437445504936cc6471c4ccb5a694bff02ea63f"
+    },
+    {
+      "requirement": "stableswap-convergence",
+      "project": "p13-stableswap",
+      "properties": [
+        "G13-BALANCED",
+        "G13-SKEW",
+        "G13-SYMMETRY",
+        "G13-LOW-AMPLIFICATION",
+        "G13-NEAR-EQUALITY",
+        "G13-WIDTH-BOUNDARY"
+      ],
+      "scope": "Six successful integer iterations agree with independent cubic root bracketing within the declared tolerance.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "66b08c85a854406f869201de707cad40",
+      "tool": "forge-package",
+      "checks": 6,
+      "gap": null,
+      "sha256": "a4dcadf9cb183ac292a6149510cfe97594086fe527f9780144a984a8d518b5bd"
+    },
+    {
+      "requirement": "oracle-source-validation",
+      "project": "p16-oracle-policy",
+      "properties": [
+        "H16-PRIMARY-AT-MAX-AGE",
+        "H16-FALLBACK-VALUATION",
+        "H16-FALLBACK-STALE-PRIMARY",
+        "H16-WRONG-DENOMINATION",
+        "H16-WRONG-BASE",
+        "H16-UNSUPPORTED-SCALE",
+        "H16-FUTURE-TICK",
+        "H16-FALLBACK-OUTAGE",
+        "H16-NO-ADMISSIBLE-QUOTE"
+      ],
+      "scope": "Test feed identity, scale, time, fallback and fail-closed eligibility.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "d8502fcfc841428fa857d2069b8686b7",
+      "tool": "forge-package",
+      "checks": 9,
+      "gap": null,
+      "sha256": "43865e071f03e1c7bdfbfd12b3a64a003e2a464d3e0123aa953f25607fe1bb3d"
+    },
+    {
+      "requirement": "stress-liquidity-solvency",
+      "project": "p12-deep-models",
+      "properties": [
+        "I12-GRID"
+      ],
+      "scope": "27 fixed stress scenarios distinguish mark solvency from liquid withdrawal funding.",
+      "evidence_rule": "stress_grid",
+      "support": "model",
+      "tool": "mpmath-stress",
+      "checks": 1,
+      "job": "ab09688e723a4136b67a7d4eaa6fd0cc",
+      "gap": null,
+      "sha256": "df6958c8c24aa660cd4decbf48ef9d07554a0c940bf4335c4bf272bcd38f7bf7"
+    },
+    {
+      "requirement": "backing-supply",
+      "project": "p12-market",
+      "properties": [
+        "J12-SUPPLY",
+        "J12-RESERVE",
+        "J12-BACKING-GATE"
+      ],
+      "scope": "Same-VM synthetic burn and reserve debits plus a backed-issuance guard.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "fe427f0eb9184f9aa480d8aec0d02b41",
+      "tool": "forge-package",
+      "checks": 3,
+      "gap": null,
+      "sha256": "8f929320d10268f42a90bdc7cb357088e051d97f7c855c52003d51560855cd36"
+    },
+    {
+      "requirement": "reward-funded-liability",
+      "project": "p10-rewards",
+      "properties": [
+        "R10-FIRST-END",
+        "R10-FIRST-CLAIMS",
+        "R10-TOTAL-CLAIMS",
+        "R10-CASH-RECONCILE",
+        "R10-FUNDING-GATE"
+      ],
+      "scope": "Two fixed funded reward epochs reconcile aggregate payments and remaining cash. The altered recorder row is excluded.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "bdc497d27aab41e48ba22c47a1d18448",
+      "tool": "forge-package",
+      "checks": 5,
+      "gap": null,
+      "sha256": "a02724e6dd231f192c6086f284d289cc9c50b4511ed626307c59fd659195a322"
+    },
+    {
+      "requirement": "composition-accounting",
+      "project": "p14-token-delivery",
+      "properties": [
+        "B14-CREDIT-NET",
+        "B14-USER-DEBIT",
+        "B14-MIN-SHARES",
+        "B14-BALANCE-ROLLBACK",
+        "B14-ALLOWANCE-ROLLBACK",
+        "B14-SHARE-ROLLBACK",
+        "B14-MIN-RECEIPT",
+        "B14-RECEIPT-ROLLBACK",
+        "B14-BURN-ROLLBACK"
+      ],
+      "scope": "The original market comparison linked valuation and credit. The later token/vault pair supplies linked balance, allowance and share rollback observations.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "25cdef7e957e498cac2560672fbdcf9d",
+      "tool": "forge-package",
+      "checks": 9,
+      "gap": null,
+      "sha256": "5c277c81ba521d7a9cf46de88fe17ce16874dcf10ccbd54cb956161c9df8081a"
+    },
+    {
+      "requirement": "async-delivery-fairness",
+      "project": "p13-settlement",
+      "properties": [
+        "O13-SETTLEMENT-RECOVERY"
+      ],
+      "scope": "Two committed receipts settle under modeled weak fairness and idealized finality. The false invariant control is rejected.",
+      "evidence_rule": "temporal_controls",
+      "support": "model",
+      "tool": "tlc-settlement",
+      "checks": 2,
+      "job": "e699cec9a3644b97a4aacea6ac1596cb",
+      "gap": null,
+      "sha256": "4a384f4138f41caf3ef2fd9c246b0bcd44108a776a7dfd7e078150bd8bf7531c"
+    },
+    {
+      "requirement": "native-width-rollback",
+      "project": "p13-native-parity",
+      "properties": [
+        "P13-NATIVE-DIFFERENTIAL"
+      ],
+      "scope": "Go and Rust match the independent reference for 14 uint64 acceptance, cancellation and range cases.",
+      "evidence_rule": "matched_controls",
+      "support": "implementation",
+      "tool": "native-parity",
+      "checks": 14,
+      "job": "88db9f8822e149a39402456ff098d297",
+      "gap": null,
+      "sha256": "aea53c5fe48495f6415e97f03db00c4ef470fa2f490d37040546b07124c8c52a"
+    },
+    {
+      "requirement": "withdrawal-availability",
+      "project": "p13-recovery",
+      "properties": [
+        "R13-SETTLE-OUTAGE",
+        "R13-GRACE-SETTLE",
+        "R13-RECEIVER-REJECTS",
+        "R13-ROLLBACK-REQUEST",
+        "R13-RETRY-RECONCILES"
+      ],
+      "scope": "One queued request survives rejection and settles after the reviewed readiness transition.",
+      "evidence_rule": "recorded_relations",
+      "support": "implementation",
+      "job": "da4df989477e4741bbca1918a5f98d45",
+      "tool": "forge-package",
+      "checks": 5,
+      "gap": null,
+      "sha256": "bfa48b532c59d87aed8a8c5987d44c1986fbd4ec453863f3925812ba7b3f3e88"
+    }
+  ]
+}

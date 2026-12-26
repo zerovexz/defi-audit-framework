@@ -1,0 +1,26 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/oz/interfaces/draft-IERC6093.sol": "df936240c9a5d342582cbda70dd773b1c1d0e0dda3042b1c17b902ef0c36827b",
+    "contracts/oz/token/ERC20/ERC20.sol": "9f906af4cba6e7e091dc12d45e6687e1239cf82d17678198424250fd64ab96bd",
+    "contracts/oz/token/ERC20/extensions/IERC20Metadata.sol": "0b7132f17d14d1d84b41b0bb429be62dafdff00fd3470f68724d8018eb07f57a",
+    "contracts/oz/token/ERC20/IERC20.sol": "01b6f5c4fa45fd38822b286ecef6daf983d27306dd6362496fa71b3e4600b72c",
+    "contracts/oz/utils/Context.sol": "847fda5460fee70f56f4200f59b82ae622bb03c79c77e67af010e31b7e2cc5b6",
+    "contracts/ConstantProductLedger.sol": "eb25a2987ea1436af36a71ac0e81d051e1ed85631a87e42ceb9a6afb0481442f"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "7293042a3dcab8eb3f89d0d3612ced77a7d9fd85aae6fdbc2d2b810c0e755b21"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "OZ-LICENSE": "13cd784a6c31361f0e0c6aa3b410a1cb9a079868b7314c13e3eb8a75351746b9",
+    "specification.json": "ac633fad8fd87f4cd8d86e716ff87e6779158aca47a4b90e58f696f91a0400ba",
+    "README.md": "cad94d70edf06cd639cfb452d3340e07f47a70889f6f789e28abe7bf12d03756"
+  },
+  "category": "constant-product",
+  "specification": "specification.json",
+  "scan": null
+}

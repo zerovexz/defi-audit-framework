@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/adv-he4v2-k62.json",
+    "sha256": "e31bbc1314e239d12b755af9081722709f9f77657adb3cfddeecbbab2326d9c0"
+  },
+  "description": "Independent educational implementation portfolio.",
+  "packages": {
+    "book": {
+      "manifest_sha256": "ee04bc97be8929f34368514a7f14db55e09b6e4d67f1ccf0daaaf56d5fe89c91",
+      "mode": "execute",
+      "source": "assessments/adv-he4v2-k62"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Unbounded input domains, authentication and real token integration."
+  ]
+}

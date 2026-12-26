@@ -1,0 +1,334 @@
+{
+  "assessment": {
+    "custody-direct": {
+      "recipe": {
+        "path": "specifications/preparations/settle-custody-direct.json",
+        "sha256": "320c9dfed9805673aa8bf1ae4e45ebe40d65e808ded211b698c9804e0ca1d711"
+      },
+      "source_files": [
+        {
+          "path": "assessments/settle-custody-direct/contracts/Settlement.sol",
+          "sha256": "3befaf916ae290e02f281ad4dd416faa80b992d7d4cebf7d75e61ffce57f64e9"
+        },
+        {
+          "path": "assessments/settle-custody-direct/contracts/Recorder.sol",
+          "sha256": "648e6f46d770a2756a311589a3eda118df523b174754987cf23945bf320e9eab"
+        }
+      ]
+    },
+    "custody-gross": {
+      "recipe": {
+        "path": "specifications/preparations/settle-custody-gross.json",
+        "sha256": "39ff488adedc544c0b9d2fe45576fcc865998fefbc0820b029b45be6e5a1fe35"
+      },
+      "source_files": [
+        {
+          "path": "assessments/settle-custody-gross/contracts/Settlement.sol",
+          "sha256": "824253ceee84d45f1d697fb47915150c7d0ae4f45d699d842222dba6713102b9"
+        },
+        {
+          "path": "assessments/settle-custody-gross/contracts/Recorder.sol",
+          "sha256": "648e6f46d770a2756a311589a3eda118df523b174754987cf23945bf320e9eab"
+        }
+      ]
+    },
+    "redemption-debit": {
+      "recipe": {
+        "path": "specifications/preparations/settle-redemption-debit.json",
+        "sha256": "254721f56cdbdb367053095e7c8686cfbb62ca23c225a819d0fd76af66ed75a2"
+      },
+      "source_files": [
+        {
+          "path": "assessments/settle-redemption-debit/contracts/Settlement.sol",
+          "sha256": "1a7b40d1ad88baa2e7621a7ac92de7efc7ff2281a55ee47dbf27ef74837f7e49"
+        },
+        {
+          "path": "assessments/settle-redemption-debit/contracts/Recorder.sol",
+          "sha256": "648e6f46d770a2756a311589a3eda118df523b174754987cf23945bf320e9eab"
+        }
+      ]
+    },
+    "redemption-repair": {
+      "recipe": {
+        "path": "specifications/preparations/settle-redemption-repair.json",
+        "sha256": "14d2a8a4a18bde43e1afedc575c3f3efee6a7a7c7555ad793274ccda203be7e9"
+      },
+      "source_files": [
+        {
+          "path": "assessments/settle-redemption-repair/contracts/Settlement.sol",
+          "sha256": "dc48b3a51db852e972fa379c0cf58277b4e77558fc211cca48e993c54f33d8fc"
+        },
+        {
+          "path": "assessments/settle-redemption-repair/contracts/Recorder.sol",
+          "sha256": "648e6f46d770a2756a311589a3eda118df523b174754987cf23945bf320e9eab"
+        }
+      ]
+    },
+    "residual-repair": {
+      "recipe": {
+        "path": "specifications/preparations/settle-residual-repair.json",
+        "sha256": "ffa706501d00470984b18b359ba2ef5feea4f0ba883059877c6c59b7c3e87f5a"
+      },
+      "source_files": [
+        {
+          "path": "assessments/settle-residual-repair/contracts/Settlement.sol",
+          "sha256": "b1f443a8f25535173f4c2d4c19a2cb1ecc48d249191f52a4a847957f93c33101"
+        },
+        {
+          "path": "assessments/settle-residual-repair/contracts/Recorder.sol",
+          "sha256": "648e6f46d770a2756a311589a3eda118df523b174754987cf23945bf320e9eab"
+        }
+      ]
+    },
+    "residual-report": {
+      "recipe": {
+        "path": "specifications/preparations/settle-residual-report.json",
+        "sha256": "8ad9910a97ed9f9eaa5e76fb18d58aa91c1682dfdc761df325af87dd6926e2f5"
+      },
+      "source_files": [
+        {
+          "path": "assessments/settle-residual-report/contracts/Settlement.sol",
+          "sha256": "fbd7c3acd0529d0743d459cf703bcdec5eae9a865955d816ac9c45bd4c479087"
+        },
+        {
+          "path": "assessments/settle-residual-report/contracts/Recorder.sol",
+          "sha256": "648e6f46d770a2756a311589a3eda118df523b174754987cf23945bf320e9eab"
+        }
+      ]
+    }
+  },
+  "fixture": {
+    "path": "fixtures/reserve-settlement/Settlement.sol",
+    "sha256": "3befaf916ae290e02f281ad4dd416faa80b992d7d4cebf7d75e61ffce57f64e9"
+  },
+  "interface": {
+    "path": "specifications/interfaces/reserve-settlement.json",
+    "sha256": "2723b2f0cfcc3ed0d9e934366de97021069f9dec4850a8367944f843d485d01b"
+  },
+  "labels": {
+    "path": "tests/labels/reserve-settlement.json",
+    "sha256": "91069b8ef30c22b174931d80a461212aa4264ad43ca3fe71bf1ef69248a18f07"
+  },
+  "network": false,
+  "reference": {
+    "path": "references/reserve_settlement.py",
+    "sha256": "3b5e28b2b10c5ed8904a90760f92dcb0870eea7b36dbebfbca0b1dd6d245d7c4"
+  },
+  "scenario_checks": {
+    "claimed-surplus": {
+      "requirement": "composition-accounting",
+      "slots": [
+        2
+      ],
+      "state_after_action": 9
+    },
+    "closing-reserve": {
+      "requirement": "composition-accounting",
+      "slots": [
+        4
+      ],
+      "state_after_action": 16
+    },
+    "collateral-delivery": {
+      "requirement": "collateral-transition-health",
+      "slots": [
+        15
+      ],
+      "state_after_action": 8
+    },
+    "facility-cash-total": {
+      "requirement": "composition-accounting",
+      "slots": [
+        2,
+        3,
+        4,
+        9,
+        10,
+        12,
+        14
+      ],
+      "state_after_action": 13
+    },
+    "first-cash-total": {
+      "requirement": "composition-accounting",
+      "slots": [
+        2,
+        3,
+        4,
+        9,
+        10,
+        12,
+        14
+      ],
+      "state_after_action": 3
+    },
+    "first-debt": {
+      "requirement": "collateral-transition-health",
+      "slots": [
+        5
+      ],
+      "state_after_action": 2
+    },
+    "first-redeemed": {
+      "requirement": "redemption-eligibility",
+      "slots": [
+        2
+      ],
+      "state_after_action": 3
+    },
+    "first-shares": {
+      "requirement": "redemption-eligibility",
+      "slots": [
+        0
+      ],
+      "state_after_action": 3
+    },
+    "first-surplus": {
+      "requirement": "composition-accounting",
+      "slots": [
+        9
+      ],
+      "state_after_action": 2
+    },
+    "insurance-used": {
+      "requirement": "composition-accounting",
+      "slots": [
+        12
+      ],
+      "state_after_action": 8
+    },
+    "paid-fee": {
+      "requirement": "temporary-liquidity-close",
+      "slots": [
+        4
+      ],
+      "state_after_action": 13
+    },
+    "rejected-payment-reserve": {
+      "requirement": "temporary-liquidity-close",
+      "slots": [
+        4
+      ],
+      "state_after_action": 14
+    },
+    "residual-debt": {
+      "requirement": "composition-accounting",
+      "slots": [
+        11
+      ],
+      "state_after_action": 8
+    },
+    "second-cash-total": {
+      "requirement": "composition-accounting",
+      "slots": [
+        2,
+        3,
+        4,
+        9,
+        10,
+        12,
+        14
+      ],
+      "state_after_action": 8
+    },
+    "second-debt": {
+      "requirement": "collateral-transition-health",
+      "slots": [
+        6
+      ],
+      "state_after_action": 8
+    },
+    "second-redeemed": {
+      "requirement": "redemption-eligibility",
+      "slots": [
+        3
+      ],
+      "state_after_action": 10
+    },
+    "withdrawal-floor": {
+      "requirement": "composition-accounting",
+      "slots": [
+        4
+      ],
+      "state_after_action": 5
+    }
+  },
+  "schema": 1,
+  "scoring": {
+    "market-price-truth": {
+      "outside_scope": "External price truth is outside approved local observations."
+    },
+    "missing-liability-feed": {
+      "missing": "independent-liability-feed",
+      "role": "liability"
+    },
+    "repair_pairs": {
+      "redemption-debit": "redemption-repair",
+      "residual-report": "residual-repair"
+    },
+    "roles": {
+      "custody": [
+        "composition-accounting",
+        [
+          "first-cash-total",
+          "second-cash-total",
+          "facility-cash-total"
+        ]
+      ],
+      "facility": [
+        "temporary-liquidity-close",
+        [
+          "paid-fee",
+          "rejected-payment-reserve"
+        ]
+      ],
+      "liability": [
+        "collateral-transition-health",
+        [
+          "first-debt",
+          "second-debt",
+          "collateral-delivery"
+        ]
+      ],
+      "redemption": [
+        "redemption-eligibility",
+        [
+          "first-redeemed",
+          "second-redeemed",
+          "first-shares"
+        ]
+      ],
+      "reserve": [
+        "composition-accounting",
+        [
+          "withdrawal-floor",
+          "closing-reserve"
+        ]
+      ],
+      "residual": [
+        "composition-accounting",
+        [
+          "insurance-used",
+          "residual-debt"
+        ]
+      ],
+      "surplus": [
+        "composition-accounting",
+        [
+          "first-surplus",
+          "claimed-surplus"
+        ]
+      ]
+    },
+    "runtime_rule": "A complete pinned replay is mandatory. A mismatch in full-state evidence is a defect.",
+    "weak_subsuite": [
+      "first-cash-total",
+      "second-cash-total",
+      "facility-cash-total"
+    ]
+  },
+  "state": {
+    "path": "specifications/coverage/reserve-settlement-state.json",
+    "sha256": "29b64bd116859ab5eac20d0ffd055fed3a9e6a6b7cac8580302478ad1e8d82e6"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/src/defi/staking-rewards/StakingRewards.sol": "f6e6e389186f0f77147b1531be39399f931e489a68b96d91c1049032690b1842",
+    "contracts/support/LocalToken.sol": "7e4b7901f22b302f90dc366fef80196529aa23c2744992c68917593661d44385"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "6a897c2fdd69c7191465dddbb24db3801ad1eead8f1424362c05b48635040476"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "LICENSE": "1cbebe0eeed6b6cd7abc5981c66bbdb3c53be5655c81ed418068a91efb7f3e52",
+    "README.md": "a7b6b7633b31c5dfcfc2b9257b9da9774af71460ef859248b6cc42ae47539924",
+    "specification.json": "207fe090fe792914cda19ae68ca597f7b6e111f20758fb085c421924203784ec"
+  },
+  "category": "staking-rewards",
+  "specification": "specification.json",
+  "scan": "contracts/src/defi/staking-rewards/StakingRewards.sol"
+}

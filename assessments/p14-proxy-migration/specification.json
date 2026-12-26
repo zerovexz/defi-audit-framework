@@ -1,0 +1,121 @@
+{
+  "schema": 3,
+  "checks": [
+    {
+      "property": "C14-BASE-AGGREGATE",
+      "symbol": "outstanding",
+      "requirement": "migration-balance",
+      "assumptions": "The first approved market consists of two booked positions net of payments.",
+      "operator": "sum",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C14-CONTROL-MARKET",
+      "symbol": "outstanding",
+      "requirement": "migration-balance",
+      "assumptions": "The second market keeps its own liability unit balance.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C14-UNAUTHORIZED-UPGRADE",
+      "symbol": "migrate",
+      "requirement": "upgrade-authorized",
+      "assumptions": "An unapproved identity cannot execute the upgrade and initialization.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C14-MIGRATED-AGGREGATE",
+      "symbol": "migrate",
+      "requirement": "migration-balance",
+      "assumptions": "A one-time migration records the independently reconciled aggregate.",
+      "operator": "sum",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C14-MIGRATED-MARKET",
+      "symbol": "migrate",
+      "requirement": "migration-balance",
+      "assumptions": "The migration marker agrees with the admitted market.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C14-POSITION-PRINCIPAL",
+      "symbol": "position",
+      "requirement": "migration-balance",
+      "assumptions": "Principal retains its meaning and value under the new bytecode.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C14-POSITION-PAID",
+      "symbol": "position",
+      "requirement": "migration-balance",
+      "assumptions": "Previously settled units remain the approved payment amount.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C14-POSITION-CYCLE",
+      "symbol": "position",
+      "requirement": "migration-balance",
+      "assumptions": "The original nested checkpoint survives the upgrade.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C14-HOLDER-ISOLATION",
+      "symbol": "position",
+      "requirement": "migration-balance",
+      "assumptions": "A separate holder continues to show independently expected residual.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C14-MARKET-ISOLATION",
+      "symbol": "outstanding",
+      "requirement": "migration-balance",
+      "assumptions": "The nonmigrated market remains intact.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C14-NAMESPACE-CYCLE",
+      "symbol": "policy",
+      "requirement": "namespace-retention",
+      "assumptions": "Configured cycle survives the implementation change.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C14-NAMESPACE-MINIMUM",
+      "symbol": "policy",
+      "requirement": "namespace-retention",
+      "assumptions": "Configured minimum amount survives the implementation change.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C14-MIGRATION-ONCE",
+      "symbol": "migrate",
+      "requirement": "upgrade-authorized",
+      "assumptions": "The same initialization version cannot reapply.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C14-OPERATOR-RETENTION",
+      "symbol": "migrate",
+      "requirement": "upgrade-authorized",
+      "assumptions": "The authorized operator is unchanged by the migration.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Two modeled markets, two distinct holders, one UUPS upgrade and one explicit configuration namespace.",
+    "The static assertions compare the compiler's ordinary layout. Namespaced configuration retention is separately observed at runtime."
+  ]
+}

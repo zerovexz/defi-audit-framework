@@ -1,0 +1,25 @@
+{
+  "assertion_plan": {
+    "path": "specifications/assurance/credit-policy-independent.json",
+    "sha256": "6b6f2f57ef1402bc9e38878410a4dc786163d2fbc88df990657bc948fb90aa05"
+  },
+  "description": "Observation roles in the sealed credit-policy implementation trace.",
+  "obligations": {
+    "observed-credit": {
+      "requirement": "collateral-transition-health",
+      "roles": {
+        "measured": [
+          "debt-conditioned-withdrawal",
+          "debt-free-scope-witness",
+          "first-loan",
+          "observed-budget-fifty",
+          "pledged-loan-bound",
+          "stale-repayment-first-debt",
+          "stale-repayment-reserve"
+        ]
+      },
+      "scope": "Local credit-policy roles with approved scalar runtime evidence."
+    }
+  },
+  "schema": 1
+}

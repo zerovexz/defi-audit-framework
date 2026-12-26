@@ -1,0 +1,457 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "property": "CP-01-RESERVE-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "seed",
+      "assumptions": "reserve-x at seed under the approved fixed sequence."
+    },
+    {
+      "property": "CP-02-RESERVE-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "seed",
+      "assumptions": "reserve-y at seed under the approved fixed sequence."
+    },
+    {
+      "property": "CP-03-CUSTODY-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "seed",
+      "assumptions": "custody-x at seed under the approved fixed sequence."
+    },
+    {
+      "property": "CP-04-CUSTODY-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "seed",
+      "assumptions": "custody-y at seed under the approved fixed sequence."
+    },
+    {
+      "property": "CP-05-SHARES-A",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "seed",
+      "assumptions": "shares-a at seed under the approved fixed sequence."
+    },
+    {
+      "property": "CP-06-SHARES-B",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "seed",
+      "assumptions": "shares-b at seed under the approved fixed sequence."
+    },
+    {
+      "property": "CP-07-TRADER-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "seed",
+      "assumptions": "trader-x at seed under the approved fixed sequence."
+    },
+    {
+      "property": "CP-08-TRADER-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "seed",
+      "assumptions": "trader-y at seed under the approved fixed sequence."
+    },
+    {
+      "property": "CP-09-LP-B-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "seed",
+      "assumptions": "lp-b-x at seed under the approved fixed sequence."
+    },
+    {
+      "property": "CP-10-LP-B-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "seed",
+      "assumptions": "lp-b-y at seed under the approved fixed sequence."
+    },
+    {
+      "property": "CP-11-RESERVE-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "enter",
+      "assumptions": "reserve-x at enter under the approved fixed sequence."
+    },
+    {
+      "property": "CP-12-RESERVE-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "enter",
+      "assumptions": "reserve-y at enter under the approved fixed sequence."
+    },
+    {
+      "property": "CP-13-CUSTODY-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "enter",
+      "assumptions": "custody-x at enter under the approved fixed sequence."
+    },
+    {
+      "property": "CP-14-CUSTODY-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "enter",
+      "assumptions": "custody-y at enter under the approved fixed sequence."
+    },
+    {
+      "property": "CP-15-SHARES-A",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "enter",
+      "assumptions": "shares-a at enter under the approved fixed sequence."
+    },
+    {
+      "property": "CP-16-SHARES-B",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "enter",
+      "assumptions": "shares-b at enter under the approved fixed sequence."
+    },
+    {
+      "property": "CP-17-TRADER-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "enter",
+      "assumptions": "trader-x at enter under the approved fixed sequence."
+    },
+    {
+      "property": "CP-18-TRADER-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "enter",
+      "assumptions": "trader-y at enter under the approved fixed sequence."
+    },
+    {
+      "property": "CP-19-LP-B-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "enter",
+      "assumptions": "lp-b-x at enter under the approved fixed sequence."
+    },
+    {
+      "property": "CP-20-LP-B-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "enter",
+      "assumptions": "lp-b-y at enter under the approved fixed sequence."
+    },
+    {
+      "property": "CP-21-RESERVE-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapX",
+      "assumptions": "reserve-x at swapX under the approved fixed sequence."
+    },
+    {
+      "property": "CP-22-RESERVE-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapX",
+      "assumptions": "reserve-y at swapX under the approved fixed sequence."
+    },
+    {
+      "property": "CP-23-CUSTODY-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapX",
+      "assumptions": "custody-x at swapX under the approved fixed sequence."
+    },
+    {
+      "property": "CP-24-CUSTODY-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapX",
+      "assumptions": "custody-y at swapX under the approved fixed sequence."
+    },
+    {
+      "property": "CP-25-SHARES-A",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapX",
+      "assumptions": "shares-a at swapX under the approved fixed sequence."
+    },
+    {
+      "property": "CP-26-SHARES-B",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapX",
+      "assumptions": "shares-b at swapX under the approved fixed sequence."
+    },
+    {
+      "property": "CP-27-TRADER-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapX",
+      "assumptions": "trader-x at swapX under the approved fixed sequence."
+    },
+    {
+      "property": "CP-28-TRADER-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapX",
+      "assumptions": "trader-y at swapX under the approved fixed sequence."
+    },
+    {
+      "property": "CP-29-LP-B-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapX",
+      "assumptions": "lp-b-x at swapX under the approved fixed sequence."
+    },
+    {
+      "property": "CP-30-LP-B-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapX",
+      "assumptions": "lp-b-y at swapX under the approved fixed sequence."
+    },
+    {
+      "property": "CP-31-RESERVE-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapY",
+      "assumptions": "reserve-x at swapY under the approved fixed sequence."
+    },
+    {
+      "property": "CP-32-RESERVE-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapY",
+      "assumptions": "reserve-y at swapY under the approved fixed sequence."
+    },
+    {
+      "property": "CP-33-CUSTODY-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapY",
+      "assumptions": "custody-x at swapY under the approved fixed sequence."
+    },
+    {
+      "property": "CP-34-CUSTODY-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapY",
+      "assumptions": "custody-y at swapY under the approved fixed sequence."
+    },
+    {
+      "property": "CP-35-SHARES-A",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapY",
+      "assumptions": "shares-a at swapY under the approved fixed sequence."
+    },
+    {
+      "property": "CP-36-SHARES-B",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapY",
+      "assumptions": "shares-b at swapY under the approved fixed sequence."
+    },
+    {
+      "property": "CP-37-TRADER-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapY",
+      "assumptions": "trader-x at swapY under the approved fixed sequence."
+    },
+    {
+      "property": "CP-38-TRADER-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapY",
+      "assumptions": "trader-y at swapY under the approved fixed sequence."
+    },
+    {
+      "property": "CP-39-LP-B-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapY",
+      "assumptions": "lp-b-x at swapY under the approved fixed sequence."
+    },
+    {
+      "property": "CP-40-LP-B-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "swapY",
+      "assumptions": "lp-b-y at swapY under the approved fixed sequence."
+    },
+    {
+      "property": "CP-41-RESERVE-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "partialExit",
+      "assumptions": "reserve-x at partialExit under the approved fixed sequence."
+    },
+    {
+      "property": "CP-42-RESERVE-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "partialExit",
+      "assumptions": "reserve-y at partialExit under the approved fixed sequence."
+    },
+    {
+      "property": "CP-43-CUSTODY-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "partialExit",
+      "assumptions": "custody-x at partialExit under the approved fixed sequence."
+    },
+    {
+      "property": "CP-44-CUSTODY-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "partialExit",
+      "assumptions": "custody-y at partialExit under the approved fixed sequence."
+    },
+    {
+      "property": "CP-45-SHARES-A",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "partialExit",
+      "assumptions": "shares-a at partialExit under the approved fixed sequence."
+    },
+    {
+      "property": "CP-46-SHARES-B",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "partialExit",
+      "assumptions": "shares-b at partialExit under the approved fixed sequence."
+    },
+    {
+      "property": "CP-47-TRADER-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "partialExit",
+      "assumptions": "trader-x at partialExit under the approved fixed sequence."
+    },
+    {
+      "property": "CP-48-TRADER-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "partialExit",
+      "assumptions": "trader-y at partialExit under the approved fixed sequence."
+    },
+    {
+      "property": "CP-49-LP-B-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "partialExit",
+      "assumptions": "lp-b-x at partialExit under the approved fixed sequence."
+    },
+    {
+      "property": "CP-50-LP-B-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "partialExit",
+      "assumptions": "lp-b-y at partialExit under the approved fixed sequence."
+    },
+    {
+      "property": "CP-51-RESERVE-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "claimB",
+      "assumptions": "reserve-x at claimB under the approved fixed sequence."
+    },
+    {
+      "property": "CP-52-RESERVE-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "claimB",
+      "assumptions": "reserve-y at claimB under the approved fixed sequence."
+    },
+    {
+      "property": "CP-53-CUSTODY-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "claimB",
+      "assumptions": "custody-x at claimB under the approved fixed sequence."
+    },
+    {
+      "property": "CP-54-CUSTODY-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "claimB",
+      "assumptions": "custody-y at claimB under the approved fixed sequence."
+    },
+    {
+      "property": "CP-55-SHARES-A",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "claimB",
+      "assumptions": "shares-a at claimB under the approved fixed sequence."
+    },
+    {
+      "property": "CP-56-SHARES-B",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "claimB",
+      "assumptions": "shares-b at claimB under the approved fixed sequence."
+    },
+    {
+      "property": "CP-57-TRADER-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "claimB",
+      "assumptions": "trader-x at claimB under the approved fixed sequence."
+    },
+    {
+      "property": "CP-58-TRADER-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "claimB",
+      "assumptions": "trader-y at claimB under the approved fixed sequence."
+    },
+    {
+      "property": "CP-59-LP-B-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "claimB",
+      "assumptions": "lp-b-x at claimB under the approved fixed sequence."
+    },
+    {
+      "property": "CP-60-LP-B-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "claimB",
+      "assumptions": "lp-b-y at claimB under the approved fixed sequence."
+    },
+    {
+      "property": "CP-61-PENDING-A-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "claimB",
+      "assumptions": "pending-a-x at claimB under the approved fixed sequence."
+    },
+    {
+      "property": "CP-62-PENDING-A-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "claimB",
+      "assumptions": "pending-a-y at claimB under the approved fixed sequence."
+    },
+    {
+      "property": "CP-63-PENDING-B-X",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "claimB",
+      "assumptions": "pending-b-x at claimB under the approved fixed sequence."
+    },
+    {
+      "property": "CP-64-PENDING-B-Y",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "claimB",
+      "assumptions": "pending-b-y at claimB under the approved fixed sequence."
+    }
+  ],
+  "limitations": [
+    "Vanilla project-owned ERC20 assets, 10 percent segregated fees, two providers and one trader.",
+    "One fixed sequence and integer units. The fixture has no external tokens or market data."
+  ]
+}

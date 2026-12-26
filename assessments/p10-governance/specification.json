@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "property": "G10-INCUMBENT",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "transferOwnership",
+      "assumptions": "The incumbent remains owner while a replacement is pending."
+    },
+    {
+      "property": "G10-ROLE-BOUNDARY",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "acceptOwnership",
+      "assumptions": "An account other than the pending owner cannot accept."
+    },
+    {
+      "property": "G10-ACCEPT",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "acceptOwnership",
+      "assumptions": "The pending owner can accept."
+    },
+    {
+      "property": "G10-NEW-OWNER",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "acceptOwnership",
+      "assumptions": "Accepted ownership moves to the pending candidate."
+    },
+    {
+      "property": "G10-PENDING-CLEAR",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "_transferOwnership",
+      "assumptions": "Acceptance clears the pending role."
+    }
+  ],
+  "limitations": [
+    "Two-step administrative transfer only. No voting, governance delays, upgrades or cross-chain execution."
+  ]
+}

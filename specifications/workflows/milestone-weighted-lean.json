@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/milestone-weighted-lean.json",
+    "sha256": "effcd677271d37e5a1701c72341295d493336fef90a55f32d659c986ab578a24"
+  },
+  "description": "Approved educational 2:1 weighted LP accounting with raw independently assessed measurements.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "7dccce0a0fe98b554928d01f085decd7a959a41dfeb81e94e9edec42761a82ed",
+      "mode": "execute",
+      "source": "assessments/milestone-weighted-lean"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "General weighted powers, nonrepresentable fee denominators, arbitrary tokens and production deployment."
+  ]
+}

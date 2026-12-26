@@ -1,0 +1,19 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/cycle2-native-rust.json",
+    "sha256": "13c88c4e7dd51764beb0b174e2515488c91878f7fe2b993019687b550d17b57b"
+  },
+  "description": "Prepared educational cycle2-native-rust execution.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "6bbd2a06d8ca42a171241ee724e50ad6e9ad911a1b8d5011873251e816e01e63",
+      "mode": "execute",
+      "profile": "three-account-u64",
+      "source": "assessments/cycle2-native"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "External specification review, production behavior and unobserved lifecycle paths remain incomplete."
+  ]
+}

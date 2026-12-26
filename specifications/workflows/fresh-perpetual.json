@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/fresh-perpetual.json",
+    "sha256": "b55a5970f300ab12841a5128f6e5475f8c93bd0c0ca2c69905a992f003199883"
+  },
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "b2ba8b3744507a36480cedcca348e80ff93ace6d632bdeb77f8fbfdb2c11d4b3",
+      "mode": "execute",
+      "source": "assessments/fresh-perpetual"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "alias": "pool",
+  "description": "Approved educational signed portfolio accounting observation.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/Cohort.sol"
+    ],
+    "tests": [
+      "contracts/Recorder.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/advanced-cohort-positive-realization--insurance.json",
+    "sha256": "47187c5064a176c8e56c409c17bf21dd1ea1792b878dd61d43ed0bb8ecb7cbd7"
+  },
+  "name": "advanced-cohort-positive-realization--insurance",
+  "profile": "recorded-relations",
+  "project": "advanced-cohort-positive-realization--insurance",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/advanced-cohort-positive-realization--insurance",
+  "source_root": "contracts",
+  "unassessed": [
+    "Real collateral, authorization, oracle truth, liquidation liquidity and production deployment."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "alias": "pool",
+  "description": "Approved isolated two-book educational bridge.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/Bridge.sol"
+    ],
+    "tests": [
+      "contracts/Recorder.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/adv-bridge-rollback-quarantine.json",
+    "sha256": "a57046f122b93eb5550a8f643ab5b22ca7839e3f5bce34e0d594bc51a8b7fbf3"
+  },
+  "name": "adv-bridge-rollback-quarantine",
+  "profile": "recorded-relations",
+  "project": "adv-bridge-rollback-quarantine",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/adv-bridge-rollback-quarantine",
+  "source_root": "contracts",
+  "unassessed": [
+    "Real chains, proof authentication, external assets, network liveness, durable process state and postfinal reorganization."
+  ]
+}

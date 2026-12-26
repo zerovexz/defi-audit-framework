@@ -1,0 +1,281 @@
+{
+  "schema": 1,
+  "scope": "Local defensive obligations added to the measured baseline. Each remains unsupported until its acceptance gate is verified.",
+  "excluded": [
+    {
+      "taxonomy": "18",
+      "reason": "Production RPC, indexers and relayers are outside the approved local implementation scope."
+    },
+    {
+      "taxonomy": "19",
+      "reason": "Website, cloud, credential and general application security were outside the requested protocol focus."
+    },
+    {
+      "taxonomy": "20",
+      "reason": "Frontend, DNS and CDN are outside the requested protocol focus."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "lp-entry-exit-fee-ledger",
+      "module": "G",
+      "requirement": "Weighted pool liquidity change",
+      "assumptions": "A selected weight vector, ordinary assets and independently documented LP fee entitlement.",
+      "acceptance": "Verify joined and withdrawn liquidity plus fee claims across at least two LPs and reconcile each asset balance.",
+      "methods": [
+        "forge",
+        "fraction"
+      ]
+    },
+    {
+      "id": "constant-product-multiuser",
+      "module": "G",
+      "requirement": "Constant-product LP settlement",
+      "assumptions": "One fixed fee policy and at least two providers with ordinary local assets.",
+      "acceptance": "Match independent reserve and LP fee deltas across an entry, two swaps and a partial exit.",
+      "methods": [
+        "forge",
+        "fraction"
+      ]
+    },
+    {
+      "id": "concentrated-position-crossing",
+      "module": "G",
+      "requirement": "Concentrated-liquidity tick crossing",
+      "assumptions": "A fixed spacing, precision and two approved adjacent ranges with explicit crossing order.",
+      "acceptance": "Verify piecewise liquidity changes, fee attribution and exact boundary rounding across both ranges.",
+      "methods": [
+        "forge",
+        "fraction"
+      ]
+    },
+    {
+      "id": "stableswap-liquidity-shock",
+      "module": "G",
+      "requirement": "StableSwap across reserve and liquidity shocks",
+      "assumptions": "Positive reserves, reviewed amplification units and a documented convergence domain.",
+      "acceptance": "Compare exact independent bounds with observed imbalanced deposit, swap and partial exit outcomes.",
+      "methods": [
+        "forge",
+        "fraction",
+        "curvesim"
+      ]
+    },
+    {
+      "id": "collateral-transition-health",
+      "module": "F",
+      "requirement": "Solvency across collateral-decreasing transitions",
+      "assumptions": "Every admitted collateral change uses the same reviewed health unit, price snapshot and margin threshold.",
+      "acceptance": "Compare approved deposits, withdrawals and reserve reallocations against a separate post-state solvency reference and preserve state when a transition is disallowed.",
+      "methods": ["forge", "fraction"]
+    },
+    {
+      "id": "priced-closeout-surplus",
+      "module": "F",
+      "requirement": "Quote-validated liquidation with realized proceeds",
+      "assumptions": "One quote denomination and explicit settlement proceeds after fixed collateral valuation.",
+      "acceptance": "Measure pre/post borrower surplus, actual proceeds, reserve priority and aggregate cash in one composed lifecycle.",
+      "methods": [
+        "forge",
+        "fraction"
+      ]
+    },
+    {
+      "id": "vault-strategy-unwind",
+      "module": "F",
+      "requirement": "Vault strategy unwind and withdrawal priority",
+      "assumptions": "A matched share denomination, explicit settlement order and declared liquid and illiquid inventory.",
+      "acceptance": "Measure two withdrawal scopes, liquid reserve use and reconciled share and asset flows in an approved strategy pair.",
+      "methods": [
+        "forge",
+        "fraction"
+      ]
+    },
+    {
+      "id": "reward-schedule-change",
+      "module": "L",
+      "requirement": "Rewards across allocation and epoch changes",
+      "assumptions": "Pinned caps, accrual precision and explicit funded liabilities per epoch.",
+      "acceptance": "Reconcile past and future claims as weights change with a funded and an unavailable path.",
+      "methods": [
+        "forge",
+        "fraction"
+      ]
+    },
+    {
+      "id": "stable-basket-recovery",
+      "module": "J",
+      "requirement": "Stable-asset basket redemption and recovery",
+      "assumptions": "Reviewed accepted collateral, independent price units and fixed priority.",
+      "acceptance": "Match two collateral balance changes, circulating liability and residual loss through a partial recovery.",
+      "methods": [
+        "forge",
+        "fraction",
+        "tlc"
+      ]
+    },
+    {
+      "id": "perp-cohort-margin",
+      "module": "K",
+      "requirement": "Perpetual margin and portfolio netting",
+      "assumptions": "Two independently priced positions and explicit maintenance margin, signs and insurance order.",
+      "acceptance": "Measure signed funding, position netting, targeted liquidation cost and shared fund balance.",
+      "methods": [
+        "forge",
+        "fraction",
+        "mpmath"
+      ]
+    },
+    {
+      "id": "multivariate-liquidity-stress",
+      "module": "I",
+      "requirement": "Multivariate liquidity sensitivity",
+      "assumptions": "Independently reviewed synthetic distributions and scenario reproducibility.",
+      "acceptance": "Verify ranked sensitivity and counterexamples against exact monotone controls with stated domains.",
+      "methods": [
+        "scipy",
+        "mpmath"
+      ]
+    },
+    {
+      "id": "composed-role-revocation",
+      "module": "A",
+      "requirement": "Cross-contract role lifecycle",
+      "assumptions": "Fixed role delegation, timelock and two separately approved components.",
+      "acceptance": "Demonstrate revoked rights propagate through both paths with bounded scheduled execution and preserved state.",
+      "methods": [
+        "forge"
+      ]
+    },
+    {
+      "id": "callback-redemption-atomicity",
+      "module": "N",
+      "requirement": "Callback and redemption across components",
+      "assumptions": "Explicit callback authority, ordering and recorded liquidity state.",
+      "acceptance": "Measure accepted and rejected paths with both ledgers reconciled after refund and redemption.",
+      "methods": [
+        "forge",
+        "fraction"
+      ]
+    },
+    {
+      "id": "oracle-recovery-confidence",
+      "module": "H",
+      "requirement": "Oracle disagreement and service recovery",
+      "assumptions": "Approved timestamps, confidence bounds and explicitly unresolved time trust.",
+      "acceptance": "Exercise a confidence failure followed by independent fallback and recovery without silent stale accounting.",
+      "methods": [
+        "forge",
+        "fraction"
+      ]
+    },
+    {
+      "id": "bytecode-state-conformance",
+      "module": "E",
+      "requirement": "Multiple EVMs for a fixed stateful transition",
+      "assumptions": "Identical initial state, bytecode, EVM revision and documented gas assumptions.",
+      "acceptance": "Independently measure final state and status in both runtimes after a reviewed transition.",
+      "methods": [
+        "forge",
+        "evmone"
+      ]
+    },
+    {
+      "id": "bridge-finality-rollback",
+      "module": "O",
+      "requirement": "Bridge accounting under finality uncertainty",
+      "assumptions": "An explicit model of delivery and reorganization with trusted commitment inputs.",
+      "acceptance": "Reconcile backing and liabilities through delivery, rollback and recovery with a declared liveness bound.",
+      "methods": [
+        "alloy",
+        "tlc",
+        "fraction"
+      ]
+    },
+    {
+      "id": "native-implementation-admission",
+      "module": "P",
+      "requirement": "Runtime assurance for approved Go and Rust implementations",
+      "assumptions": "Pinned language toolchain and a reviewed source closure for each package.",
+      "acceptance": "Observe compilation and domain behavior for two approved processors beyond the fixed fixture binaries.",
+      "methods": [
+        "go",
+        "rust"
+      ]
+    },
+    {
+      "id": "circuit-source-closure",
+      "module": "Q",
+      "requirement": "Circuit source and compiler binding",
+      "assumptions": "Pinned Circom compiler, reviewed signals and a finite definition of expected public bindings.",
+      "acceptance": "Compare source-level controls with actual constraint and proof evidence using an independently reviewed circuit.",
+      "methods": [
+        "circom",
+        "gnark"
+      ]
+    },
+    {
+      "id": "production-setup-trust",
+      "module": "Q",
+      "requirement": "Proof parameter generation assurance",
+      "assumptions": "A declared trust policy with verifiable contribution and transcript digests.",
+      "acceptance": "Verify approved setup contribution evidence independently of input, proof verification and the fixture key identity.",
+      "methods": [
+        "gnark"
+      ]
+    },
+    {
+      "id": "withdrawal-backpressure",
+      "module": "R",
+      "requirement": "Sustained settlement backpressure",
+      "assumptions": "Explicit throughput limits and assumptions for dependency recovery.",
+      "acceptance": "Measure bounded fairness, accepted/final/rejected states and recovered liabilities with two or more queued actors.",
+      "methods": [
+        "simpy",
+        "tlc",
+        "forge"
+      ]
+    },
+    {
+      "id": "vyper-component-settlement",
+      "module": "E",
+      "requirement": "Vyper cross-contract financial transition",
+      "assumptions": "Reviewed compiled dependency ABI and fixed approval or token behavior.",
+      "acceptance": "Deploy two approved components and verify linked balances and ABI consistency against independent values.",
+      "methods": [
+        "vyper",
+        "forge"
+      ]
+    },
+    {
+      "id": "solana-local-accounting",
+      "module": "P",
+      "requirement": "Solana educational program execution",
+      "assumptions": "Explicit account owners, deployment provenance and pinned local runtime.",
+      "acceptance": "Measure an approved program's balances and committed or rejected state with an independent model.",
+      "methods": [
+        "candidate LiteSVM or Mollusk"
+      ]
+    },
+    {
+      "id": "move-local-resource-ledger",
+      "module": "P",
+      "requirement": "Move educational resource accounting",
+      "assumptions": "Pinned language and VM, declared signer semantics and reviewed resources.",
+      "acceptance": "Measure approved ownership and conservation controls with the local VM and a separate reference.",
+      "methods": [
+        "candidate Move VM"
+      ]
+    },
+    {
+      "id": "cairo-local-state-accounting",
+      "module": "P",
+      "requirement": "Cairo educational state transition",
+      "assumptions": "Pinned compiler and Starknet local execution environment.",
+      "acceptance": "Exercise an approved state transition with balances and rejection state independently matched.",
+      "methods": [
+        "candidate Starknet Foundry"
+      ]
+    }
+  ]
+}

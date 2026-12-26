@@ -1,0 +1,20 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/Accrual.sol": "2d8871079e69e5d8ea1b5470556ed403ec129e69c6e4ffa90a0c20d4febc45ab"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "f549b3cdd174e5d9f34bc78cc5ae97cc8cbed16036abd88eb13b8f563278540b"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "73a9d13e149b1e2411ab62fc84c1df6feb65cd6899e7df336b5eaa8066a86b80",
+    "specification.json": "5240ed7d9bf3c80624732c783debd3e30ea2a01df9b2946e80afbb944c20d75d"
+  },
+  "category": "credit-operations",
+  "specification": "specification.json",
+  "scan": null
+}

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "manifest_sha256": "caa0fe897898e3e95a1d7c4391cff8a5bf1b31a108de4f0a9e3f3e157a748ec7",
+  "labels": {
+    "V10-FIRST-DEPOSIT": "matched_control",
+    "V10-DEPOSIT-ROUND": "matched_control",
+    "V10-WITHDRAW-ROUND": "matched_control",
+    "V10-REDEEM-PREVIEW": "matched_control",
+    "V10-FULL-REDEEM": "matched_control"
+  }
+}

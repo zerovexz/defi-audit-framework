@@ -1,0 +1,1020 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-01"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-01",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-02"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-02",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-03"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-03",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-04"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-04",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-05"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-05",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-06"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-06",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-07"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-07",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-08"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-08",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-09"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-09",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-10"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-10",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-11"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-11",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-12"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-12",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-13"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-13",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-14"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-14",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-15"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-15",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-16"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-16",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-17"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-17",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-18"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-18",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-19"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-19",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-20"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-20",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-21"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 90
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-21",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-22"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 69
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-22",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-23"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 10
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-23",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-24"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 9
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-24",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-25"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 1
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-25",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-26"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 140
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-26",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-27"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-27",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-28"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-28",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-29"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 130
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-29",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-30"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 29
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-30",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-31"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 40
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-31",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-32"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 360
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-32",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-33"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 320
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-33",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-34"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 36
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-34",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-35"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 32
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-35",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-36"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-36",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-37"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 36
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-37",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-38"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 54
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-38",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-39"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 36
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-39",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-40"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 36
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-40",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-41"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-41",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-42"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 210
+        }
+      },
+      "assumptions": "Two accounts/instruments; signed exact quote units, gross maintenance, configured funding, selective settlement and finite insurance.",
+      "id": "measurement-42",
+      "limit": "Fixed educational internal accounting; no authorization, market-price, execution-liquidity, flash-resistance or general margin adequacy claim.",
+      "purpose": "assessment",
+      "requirement": "perp-cohort-margin",
+      "when": null
+    }
+  ],
+  "description": "Cohort funding-withdrawal",
+  "measurements": {
+    "measurement-01": {
+      "origin": "independent_reference",
+      "property": "COHORT-01",
+      "unit": "status"
+    },
+    "measurement-02": {
+      "origin": "independent_reference",
+      "property": "COHORT-02",
+      "unit": "status"
+    },
+    "measurement-03": {
+      "origin": "independent_reference",
+      "property": "COHORT-03",
+      "unit": "status"
+    },
+    "measurement-04": {
+      "origin": "independent_reference",
+      "property": "COHORT-04",
+      "unit": "status"
+    },
+    "measurement-05": {
+      "origin": "independent_reference",
+      "property": "COHORT-05",
+      "unit": "status"
+    },
+    "measurement-06": {
+      "origin": "independent_reference",
+      "property": "COHORT-06",
+      "unit": "status"
+    },
+    "measurement-07": {
+      "origin": "independent_reference",
+      "property": "COHORT-07",
+      "unit": "status"
+    },
+    "measurement-08": {
+      "origin": "independent_reference",
+      "property": "COHORT-08",
+      "unit": "status"
+    },
+    "measurement-09": {
+      "origin": "independent_reference",
+      "property": "COHORT-09",
+      "unit": "status"
+    },
+    "measurement-10": {
+      "origin": "independent_reference",
+      "property": "COHORT-10",
+      "unit": "status"
+    },
+    "measurement-11": {
+      "origin": "independent_reference",
+      "property": "COHORT-11",
+      "unit": "status"
+    },
+    "measurement-12": {
+      "origin": "independent_reference",
+      "property": "COHORT-12",
+      "unit": "status"
+    },
+    "measurement-13": {
+      "origin": "independent_reference",
+      "property": "COHORT-13",
+      "unit": "status"
+    },
+    "measurement-14": {
+      "origin": "independent_reference",
+      "property": "COHORT-14",
+      "unit": "status"
+    },
+    "measurement-15": {
+      "origin": "independent_reference",
+      "property": "COHORT-15",
+      "unit": "status"
+    },
+    "measurement-16": {
+      "origin": "independent_reference",
+      "property": "COHORT-16",
+      "unit": "status"
+    },
+    "measurement-17": {
+      "origin": "independent_reference",
+      "property": "COHORT-17",
+      "unit": "status"
+    },
+    "measurement-18": {
+      "origin": "independent_reference",
+      "property": "COHORT-18",
+      "unit": "status"
+    },
+    "measurement-19": {
+      "origin": "independent_reference",
+      "property": "COHORT-19",
+      "unit": "status"
+    },
+    "measurement-20": {
+      "origin": "independent_reference",
+      "property": "COHORT-20",
+      "unit": "status"
+    },
+    "measurement-21": {
+      "origin": "independent_reference",
+      "property": "COHORT-21",
+      "unit": "quote-unit"
+    },
+    "measurement-22": {
+      "origin": "independent_reference",
+      "property": "COHORT-22",
+      "unit": "quote-unit"
+    },
+    "measurement-23": {
+      "origin": "independent_reference",
+      "property": "COHORT-23",
+      "unit": "quote-unit"
+    },
+    "measurement-24": {
+      "origin": "independent_reference",
+      "property": "COHORT-24",
+      "unit": "quote-unit"
+    },
+    "measurement-25": {
+      "origin": "independent_reference",
+      "property": "COHORT-25",
+      "unit": "quote-unit"
+    },
+    "measurement-26": {
+      "origin": "independent_reference",
+      "property": "COHORT-26",
+      "unit": "quote-unit"
+    },
+    "measurement-27": {
+      "origin": "independent_reference",
+      "property": "COHORT-27",
+      "unit": "quote-unit"
+    },
+    "measurement-28": {
+      "origin": "independent_reference",
+      "property": "COHORT-28",
+      "unit": "quote-unit"
+    },
+    "measurement-29": {
+      "origin": "independent_reference",
+      "property": "COHORT-29",
+      "unit": "quote-unit"
+    },
+    "measurement-30": {
+      "origin": "independent_reference",
+      "property": "COHORT-30",
+      "unit": "quote-unit"
+    },
+    "measurement-31": {
+      "origin": "independent_reference",
+      "property": "COHORT-31",
+      "unit": "quote-unit"
+    },
+    "measurement-32": {
+      "origin": "independent_reference",
+      "property": "COHORT-32",
+      "unit": "quote-unit"
+    },
+    "measurement-33": {
+      "origin": "independent_reference",
+      "property": "COHORT-33",
+      "unit": "quote-unit"
+    },
+    "measurement-34": {
+      "origin": "independent_reference",
+      "property": "COHORT-34",
+      "unit": "quote-unit"
+    },
+    "measurement-35": {
+      "origin": "independent_reference",
+      "property": "COHORT-35",
+      "unit": "quote-unit"
+    },
+    "measurement-36": {
+      "origin": "independent_reference",
+      "property": "COHORT-36",
+      "unit": "status"
+    },
+    "measurement-37": {
+      "origin": "independent_reference",
+      "property": "COHORT-37",
+      "unit": "quote-unit"
+    },
+    "measurement-38": {
+      "origin": "independent_reference",
+      "property": "COHORT-38",
+      "unit": "quote-unit"
+    },
+    "measurement-39": {
+      "origin": "independent_reference",
+      "property": "COHORT-39",
+      "unit": "quote-unit"
+    },
+    "measurement-40": {
+      "origin": "independent_reference",
+      "property": "COHORT-40",
+      "unit": "quote-unit"
+    },
+    "measurement-41": {
+      "origin": "independent_reference",
+      "property": "COHORT-41",
+      "unit": "status"
+    },
+    "measurement-42": {
+      "origin": "independent_reference",
+      "property": "COHORT-42",
+      "unit": "quote-unit"
+    }
+  },
+  "provenance": "Independent signed integer reference dace90e745d69787448ef919e31ff947bf308a131737b7e4f5b78eb7b09d8c55",
+  "recording_order": [
+    "measurement-01",
+    "measurement-02",
+    "measurement-03",
+    "measurement-04",
+    "measurement-05",
+    "measurement-06",
+    "measurement-07",
+    "measurement-08",
+    "measurement-09",
+    "measurement-10",
+    "measurement-11",
+    "measurement-12",
+    "measurement-13",
+    "measurement-14",
+    "measurement-15",
+    "measurement-16",
+    "measurement-17",
+    "measurement-18",
+    "measurement-19",
+    "measurement-20",
+    "measurement-21",
+    "measurement-22",
+    "measurement-23",
+    "measurement-24",
+    "measurement-25",
+    "measurement-26",
+    "measurement-27",
+    "measurement-28",
+    "measurement-29",
+    "measurement-30",
+    "measurement-31",
+    "measurement-32",
+    "measurement-33",
+    "measurement-34",
+    "measurement-35",
+    "measurement-36",
+    "measurement-37",
+    "measurement-38",
+    "measurement-39",
+    "measurement-40",
+    "measurement-41",
+    "measurement-42"
+  ],
+  "route": "solidity",
+  "schema": 1
+}

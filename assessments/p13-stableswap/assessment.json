@@ -1,0 +1,20 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/Invariant.sol": "415f49ca30aab04326fae3fcc95a476bd8c73eff27d864993e40517d780575ef"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "a4ed70cfccda899f9c41bad33c6ad0b0f1951e9957d5f43b254124ca6be23922"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "b85daffa2c72053701fbbc86ddd33a1d7604dcf6944fb5f87d4815e6c2296bc8",
+    "specification.json": "aa2730237a337da44f05f3eaad661ee33a356dcac0dd96220c8c9f4fb3c02319"
+  },
+  "category": "stableswap-accounting",
+  "specification": "specification.json",
+  "scan": null
+}

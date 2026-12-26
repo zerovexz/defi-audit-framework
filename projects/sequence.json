@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "synthetic-vault-sequence",
+  "source": "fixtures/sequence",
+  "authorization": "project-owned synthetic ledger controls",
+  "engine_actions": ["forge-sequence-fuzz", "medusa-sequence-fuzz"],
+  "property": "SEQ-001",
+  "network": false
+}

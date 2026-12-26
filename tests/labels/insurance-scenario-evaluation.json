@@ -1,0 +1,19 @@
+{
+  "author": "Claude Code separately judged the described synthetic cases without graded outputs.",
+  "change_reason": "The first pass scored absence as failure of the coverage process. Reassessment used insufficient evidence for the financial property when no eligible check discriminates it.",
+  "explicit_evidence_ontology": {
+    "budget": "violated",
+    "cash": "satisfied",
+    "full": "satisfied",
+    "guard": "insufficient_evidence",
+    "omission": "insufficient_evidence"
+  },
+  "original": {
+    "budget": "violated",
+    "cash": "satisfied",
+    "full": "satisfied",
+    "guard": "violated",
+    "omission": "violated"
+  },
+  "schema": 1
+}

@@ -1,0 +1,87 @@
+{
+  "description": "Explicitly reviewed local educational scope.",
+  "packages": {
+    "native": {
+      "approval": {
+        "path": "runs/integrated-assessments/c8fb4aa9eb2629902aff13bdfb40319e38bb451496ff93199a6dc0e1a9249b6b/approval.json",
+        "sha256": "97f857951e7800fcc2fa39265c5b7263be44933b0c9293669f60a959b341cdb8"
+      },
+      "assessment": {
+        "path": "runs/integrated-assessments/c8fb4aa9eb2629902aff13bdfb40319e38bb451496ff93199a6dc0e1a9249b6b/result.json",
+        "sha256": "4ded6c5afab6ec558803549d01652c97b9bdeb223b14fcf2acfce310da405106"
+      },
+      "obligations": {
+        "custom-native-source": {
+          "checks": [],
+          "kind": "unsupported",
+          "requirement": "native-admitted-schema-compatibility",
+          "scope": "The route admits input data and its fixed processor; arbitrary native packages require a separately qualified harness."
+        },
+        "native-payout": {
+          "checks": [
+            "reserve-payout-committed",
+            "reserve-payout-account-0",
+            "reserve-payout-account-1",
+            "reserve-payout-account-2"
+          ],
+          "kind": "typed",
+          "requirement": "native-admitted-schema-compatibility",
+          "scope": "All three accounts and the committed payout decision."
+        },
+        "native-rollback": {
+          "checks": [
+            "rejected-prefix-committed",
+            "rejected-prefix-account-0",
+            "rejected-prefix-account-1",
+            "rejected-prefix-account-2"
+          ],
+          "kind": "typed",
+          "requirement": "native-admitted-schema-compatibility",
+          "scope": "All accounts after a rejected prefix in the admitted native batch."
+        }
+      }
+    },
+    "redemption": {
+      "approval": {
+        "path": "runs/integrated-assessments/7d67f19285384b01e09a0db3228c49c430f7631e332be12837ee31f8db8fd2b6/approval.json",
+        "sha256": "2c05c85225cf1b0cac7962eee259fb90a07604a4dcbdcf83cf56edcd94dc85b3"
+      },
+      "assessment": {
+        "path": "runs/integrated-assessments/7d67f19285384b01e09a0db3228c49c430f7631e332be12837ee31f8db8fd2b6/result.json",
+        "sha256": "d3a6c312e025dd01fc3a7cfb693a611eb78aa890419c4ef61cb6cb01a19e94f0"
+      },
+      "obligations": {
+        "claim-payout": {
+          "checks": [
+            "first-redeemed"
+          ],
+          "kind": "typed",
+          "requirement": "redemption-eligibility",
+          "scope": "Observed actual client cash after the first ordinary par redemption."
+        },
+        "liability-retirement": {
+          "checks": [
+            "first-debt",
+            "second-debt"
+          ],
+          "kind": "typed",
+          "requirement": "collateral-transition-health",
+          "scope": "Observed first- and second-position debt retirement under the supplied mark."
+        },
+        "production-custody": {
+          "checks": [],
+          "kind": "unsupported",
+          "requirement": "token-delivery",
+          "scope": "No external token or custodian participates in this fixture."
+        },
+        "whole-trace": {
+          "checks": [],
+          "kind": "trace",
+          "requirement": "composition-accounting",
+          "scope": "Replay of the existing authored underpayment control."
+        }
+      }
+    }
+  },
+  "schema": 1
+}

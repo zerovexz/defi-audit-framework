@@ -1,0 +1,484 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "success-payer-before"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "lamports",
+          "value": 1000000000
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-success-payer-before",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "success-payer-after"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "lamports",
+          "value": 999994983
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-success-payer-after",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "success-recipient-before"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "lamports",
+          "value": 1000000000
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-success-recipient-before",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "success-recipient-after"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "lamports",
+          "value": 1000000017
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-success-recipient-after",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "success-third-before"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "lamports",
+          "value": 1000000000
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-success-third-before",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "success-third-after"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "lamports",
+          "value": 1000000000
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-success-third-after",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "success-fee"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "lamports",
+          "value": 5000
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-success-fee",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "success-committed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-success-committed",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "success-simulation-unchanged"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-success-simulation-unchanged",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rollback-payer-before"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "lamports",
+          "value": 999994983
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-rollback-payer-before",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rollback-payer-after"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "lamports",
+          "value": 999989983
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-rollback-payer-after",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rollback-recipient-before"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "lamports",
+          "value": 1000000017
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-rollback-recipient-before",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rollback-recipient-after"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "lamports",
+          "value": 1000000017
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-rollback-recipient-after",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rollback-third-before"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "lamports",
+          "value": 1000000000
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-rollback-third-before",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rollback-third-after"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "lamports",
+          "value": 1000000000
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-rollback-third-after",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rollback-fee"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "lamports",
+          "value": 5000
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-rollback-fee",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rollback-committed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-rollback-committed",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rollback-simulation-unchanged"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Pinned native System Program with supplied synthetic accounts and one-signature fee.",
+      "id": "solana-rollback-simulation-unchanged",
+      "limit": "Existing qualified scenario only; no cluster, SBF/CPI/SPL or production setup provenance.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "solana-local-accounting",
+      "when": null
+    }
+  ],
+  "description": "Independent educational accounting and lifecycle assertions.",
+  "packages": {
+    "package": {
+      "input_sha256": "0e3ef277463e8377257267e8d4a315218840b8d73d348f1bc409e1de73ebe845",
+      "manifest_sha256": "7cebbf25fa3cfac8bcbcf14900d296c923408dcbad249d7a0de0f017ae0400c8",
+      "measurements": {
+        "rollback-committed": {
+          "case": "rollback",
+          "metric": "committed",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "status"
+        },
+        "rollback-fee": {
+          "case": "rollback",
+          "metric": "fee",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "lamports"
+        },
+        "rollback-payer-after": {
+          "case": "rollback",
+          "metric": "payer-after",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "lamports"
+        },
+        "rollback-payer-before": {
+          "case": "rollback",
+          "metric": "payer-before",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "lamports"
+        },
+        "rollback-recipient-after": {
+          "case": "rollback",
+          "metric": "recipient-after",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "lamports"
+        },
+        "rollback-recipient-before": {
+          "case": "rollback",
+          "metric": "recipient-before",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "lamports"
+        },
+        "rollback-simulation-unchanged": {
+          "case": "rollback",
+          "metric": "simulation-unchanged",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "status"
+        },
+        "rollback-third-after": {
+          "case": "rollback",
+          "metric": "third-after",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "lamports"
+        },
+        "rollback-third-before": {
+          "case": "rollback",
+          "metric": "third-before",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "lamports"
+        },
+        "success-committed": {
+          "case": "success",
+          "metric": "committed",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "status"
+        },
+        "success-fee": {
+          "case": "success",
+          "metric": "fee",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "lamports"
+        },
+        "success-payer-after": {
+          "case": "success",
+          "metric": "payer-after",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "lamports"
+        },
+        "success-payer-before": {
+          "case": "success",
+          "metric": "payer-before",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "lamports"
+        },
+        "success-recipient-after": {
+          "case": "success",
+          "metric": "recipient-after",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "lamports"
+        },
+        "success-recipient-before": {
+          "case": "success",
+          "metric": "recipient-before",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "lamports"
+        },
+        "success-simulation-unchanged": {
+          "case": "success",
+          "metric": "simulation-unchanged",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "status"
+        },
+        "success-third-after": {
+          "case": "success",
+          "metric": "third-after",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "lamports"
+        },
+        "success-third-before": {
+          "case": "success",
+          "metric": "third-before",
+          "origin": "independent_reference",
+          "property": "P28-SYSTEM-TRANSFER",
+          "unit": "lamports"
+        }
+      },
+      "project": "cycle2-solana",
+      "route": "solana-system"
+    }
+  },
+  "schema": 2
+}

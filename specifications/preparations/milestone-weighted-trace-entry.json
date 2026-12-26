@@ -1,0 +1,34 @@
+{
+  "alias": "pool",
+  "description": "Approved educational 2:1 weighted LP accounting with raw independently assessed measurements.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/Asset.sol",
+      "contracts/Pool.sol"
+    ],
+    "tests": [
+      "contracts/Recorder.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/milestone-weighted-trace-entry.json",
+    "sha256": "bc53a78ba426401d32d1b3fda3fe7608fc008cf2db76531d856441d067766ab6"
+  },
+  "name": "milestone-weighted-trace-entry",
+  "profile": "recorded-relations",
+  "project": "milestone-weighted-trace-entry",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/milestone-weighted-trace-entry",
+  "source_root": "contracts",
+  "unassessed": [
+    "General weighted powers, nonrepresentable fee denominators, arbitrary tokens and production deployment."
+  ]
+}

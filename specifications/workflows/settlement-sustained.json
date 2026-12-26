@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/settlement-sustained.json",
+    "sha256": "f8a4612cb64d0f9e1c1fd3c478c6b2940abf52757c74c4e9a23582c375ee7527"
+  },
+  "description": "Supplemental original-source sustained queue measurement.",
+  "packages": {
+    "book": {
+      "manifest_sha256": "51ca8e65687d06cca533bae3409dbce4f34dbac9dc392703fdaa1dedeaf9a413",
+      "mode": "execute",
+      "source": "assessments/settlement-sustained"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "General callback gas, unbounded persistent retry storage and production deployment behavior remain outside this trace."
+  ]
+}

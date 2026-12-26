@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "profile": "independent-binary-liquidity",
+  "factors": [
+    "withdrawal",
+    "reserve",
+    "backstop"
+  ],
+  "low": [
+    40,
+    50,
+    0
+  ],
+  "high": [
+    110,
+    75,
+    30
+  ],
+  "law": "Independent equiprobable low/high states on each factor",
+  "unit": "settlement-unit"
+}

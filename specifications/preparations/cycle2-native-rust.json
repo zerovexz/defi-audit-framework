@@ -1,0 +1,28 @@
+{
+  "alias": "package",
+  "description": "Prepared educational cycle2-native-rust execution.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "native-assessment.json"
+    ],
+    "tests": []
+  },
+  "interface": {
+    "path": "specifications/interfaces/cycle2-native-rust.json",
+    "sha256": "452cd4502e0c650674a8bc38fe7e4b9322819ae33dad5decd0649ab029aaa702"
+  },
+  "name": "cycle2-native-rust",
+  "profile": "three-account-u64",
+  "project": "cycle2-native",
+  "route": "native-rust",
+  "schema": 1,
+  "settings": {
+    "wire_format": "three-account-u64"
+  },
+  "source": "assessments/cycle2-native",
+  "source_root": null,
+  "unassessed": [
+    "External specification review, production behavior and unobserved lifecycle paths remain incomplete."
+  ]
+}

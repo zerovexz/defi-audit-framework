@@ -1,0 +1,13 @@
+{
+  "schema": 2,
+  "toolchain": "1.27.5",
+  "profile": "unused-assignment-v1",
+  "files": {
+    "go.mod": "53992d0e2b6430c7a17aac5d4cc8912d418311812344f5a66fd4276024d2ad7f",
+    "vendor/modules.txt": "ab74ffbeca49d06dabee9e0209d0239ad5682ad24c92621e4aacf9d7abee4c7d",
+    "clean/ledger.go": "7360fdb6cca86662a6150824670605715d620055fab2cf81f4d42a82fabc3f12",
+    "seeded/ledger.go": "678bdf6d9bd4215692cfef810ed2d2deda15c7cbbde7584c0a20ba0ba94808dc",
+    "vendor/golang.org/x/exp/LICENSE": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
+    "vendor/golang.org/x/exp/constraints/constraints.go": "df47f0b0b0a132deb00b6aebe0a5d752a7c8214827494bc910e576d445bbd5d4"
+  }
+}

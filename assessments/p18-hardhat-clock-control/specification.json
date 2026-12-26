@@ -1,0 +1,56 @@
+{
+  "schema": 7,
+  "checks": [
+    {
+      "property": "R18-EARLY-REJECT",
+      "symbol": "redeem",
+      "requirement": "explicit-clock-release-window",
+      "assumptions": "Reject a tick immediately before the declared inclusive window.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R18-BEFORE-BALANCE",
+      "symbol": "available",
+      "requirement": "explicit-clock-release-window",
+      "assumptions": "Preserve the reserve when the clock is out of the window.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R18-OPEN-BOUNDARY",
+      "symbol": "available",
+      "requirement": "explicit-clock-release-window",
+      "assumptions": "The first tick admits the declared debit of seven.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R18-CLOSE-BOUNDARY",
+      "symbol": "available",
+      "requirement": "explicit-clock-release-window",
+      "assumptions": "The last tick admits a second debit of thirteen.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R18-LATE-REJECT",
+      "symbol": "redeem",
+      "requirement": "explicit-clock-release-window",
+      "assumptions": "Reject a tick immediately after the declared inclusive end.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "R18-AFTER-BALANCE",
+      "symbol": "available",
+      "requirement": "explicit-clock-release-window",
+      "assumptions": "The expired request does not debit the reserve.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Fixed local reserve and injected tick. No claim about trusted time or the Hardhat execution environment."
+  ]
+}

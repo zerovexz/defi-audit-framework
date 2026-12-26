@@ -1,0 +1,296 @@
+{
+  "schema": 9,
+  "checks": [
+    {
+      "property": "OZ24-DEPOSIT-PREVIEW",
+      "requirement": "vault-share-pricing",
+      "symbol": "previewDeposit",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-DEPOSIT-MINTED",
+      "requirement": "vault-share-pricing",
+      "symbol": "deposit",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-ASSETS-BEFORE-DEPOSIT",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalAssets",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-ASSETS-AFTER-DEPOSIT",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalAssets",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-SHARES-BEFORE-DEPOSIT",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalSupply",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-SHARES-AFTER-DEPOSIT",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalSupply",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-WITHDRAW-PREVIEW",
+      "requirement": "vault-share-pricing",
+      "symbol": "previewWithdraw",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-WITHDRAW-BURNED",
+      "requirement": "vault-share-pricing",
+      "symbol": "withdraw",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-ASSETS-BEFORE-WITHDRAW",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalAssets",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-ASSETS-AFTER-WITHDRAW",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalAssets",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-SHARES-BEFORE-WITHDRAW",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalSupply",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-SHARES-AFTER-WITHDRAW",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalSupply",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-REDEEM-PREVIEW",
+      "requirement": "vault-share-pricing",
+      "symbol": "previewRedeem",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-REDEEM-PAID",
+      "requirement": "vault-share-pricing",
+      "symbol": "redeem",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-ASSETS-BEFORE-REDEEM",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalAssets",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-ASSETS-AFTER-REDEEM",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalAssets",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-SHARES-BEFORE-REDEEM",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalSupply",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "OZ24-SHARES-AFTER-REDEEM",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalSupply",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-DEPOSIT-PREVIEW",
+      "requirement": "vault-share-pricing",
+      "symbol": "previewDeposit",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-DEPOSIT-MINTED",
+      "requirement": "vault-share-pricing",
+      "symbol": "deposit",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-ASSETS-BEFORE-DEPOSIT",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalAssets",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-ASSETS-AFTER-DEPOSIT",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalAssets",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-SHARES-BEFORE-DEPOSIT",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalSupply",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-SHARES-AFTER-DEPOSIT",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalSupply",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-WITHDRAW-PREVIEW",
+      "requirement": "vault-share-pricing",
+      "symbol": "previewWithdraw",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-WITHDRAW-BURNED",
+      "requirement": "vault-share-pricing",
+      "symbol": "withdraw",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-ASSETS-BEFORE-WITHDRAW",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalAssets",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-ASSETS-AFTER-WITHDRAW",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalAssets",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-SHARES-BEFORE-WITHDRAW",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalSupply",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-SHARES-AFTER-WITHDRAW",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalSupply",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-REDEEM-PREVIEW",
+      "requirement": "vault-share-pricing",
+      "symbol": "previewRedeem",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-REDEEM-PAID",
+      "requirement": "vault-share-pricing",
+      "symbol": "redeem",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-ASSETS-BEFORE-REDEEM",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalAssets",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-ASSETS-AFTER-REDEEM",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalAssets",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-SHARES-BEFORE-REDEEM",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalSupply",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    },
+    {
+      "property": "SM24-SHARES-AFTER-REDEEM",
+      "requirement": "vault-share-pricing",
+      "symbol": "totalSupply",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "assumptions": "Same-transaction asset and share observations on a local ordinary ERC-20 with no external state changes between preview and execution."
+    }
+  ],
+  "limitations": [
+    "Only ordinary local tokens, direct asset donation and fixed transaction order. The two share unit scales differ."
+  ]
+}

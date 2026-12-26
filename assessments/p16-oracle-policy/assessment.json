@@ -1,0 +1,20 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/QuotePolicy.sol": "2f775ef6db3226f486a304dbadb78e7df8f0b1bb3b41b1cc62b05cb6399e11ac"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "ca3441c0d2c71148c74b3cacd05c97de45158516c7a91acef50fe7f968236d9a"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "a965146ffbae408c9069d046bf0195087fd0ccfb6afcfa67ef1225ce40857da5",
+    "specification.json": "91498cd99621051b53f54bc4de362aa1f661002521b5e4ce8edb376b6e1ec43a"
+  },
+  "category": "credit-operations",
+  "specification": "specification.json",
+  "scan": null
+}

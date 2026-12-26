@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/cycle3-basket.json",
+    "sha256": "e5339c152b53b09963b3c959f8b104775db70b4fa1999a8c08bb1113eed1bc5a"
+  },
+  "description": "Approved educational two-asset basket cycle3-basket.",
+  "packages": {
+    "basket": {
+      "manifest_sha256": "49018025aec9b7eb73fc01b0a44b8c12260f30b70f74d0249fe24d01908eb9da",
+      "mode": "execute",
+      "source": "assessments/cycle3-basket"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Independent source/specification review, market price trust, live tokens and general liveness are not established."
+  ]
+}

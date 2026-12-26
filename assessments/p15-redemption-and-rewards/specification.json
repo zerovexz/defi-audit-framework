@@ -1,0 +1,137 @@
+{
+  "schema": 4,
+  "checks": [
+    {
+      "property": "J15-DENOMINATION",
+      "symbol": "request",
+      "requirement": "redemption-eligibility",
+      "assumptions": "Unapproved denomination cannot create a liability.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J15-TAIL-PRESERVED",
+      "symbol": "request",
+      "requirement": "redemption-eligibility",
+      "assumptions": "An ineligible request cannot move the queue tail.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J15-LIABILITY-BOOKED",
+      "symbol": "request",
+      "requirement": "redemption-eligibility",
+      "assumptions": "Two eligible requests sum to one hundred liability units.",
+      "operator": "sum",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J15-ORDER",
+      "symbol": "settle",
+      "requirement": "redemption-eligibility",
+      "assumptions": "A later receipt cannot settle before the outstanding first receipt.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J15-LIQUIDITY-BOUND",
+      "symbol": "settle",
+      "requirement": "redemption-eligibility",
+      "assumptions": "Available assets less the reserve floor are insufficient for the first claim.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J15-FAILED-PRESERVES-CLAIM",
+      "symbol": "settle",
+      "requirement": "redemption-eligibility",
+      "assumptions": "A liquidity failure preserves the claim amount.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J15-POST-RETRY-ASSETS",
+      "symbol": "settle",
+      "requirement": "redemption-eligibility",
+      "assumptions": "Liquid backing falls by the first completed claim amount.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J15-POST-RETRY-LIABILITY",
+      "symbol": "settle",
+      "requirement": "redemption-eligibility",
+      "assumptions": "The first completed claim removes the corresponding liability.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J15-RESERVE-FLOOR",
+      "symbol": "settle",
+      "requirement": "redemption-eligibility",
+      "assumptions": "Exact reserve floor remains available after eligible ordered delivery.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J15-EMPTY-LIABILITY",
+      "symbol": "settle",
+      "requirement": "redemption-eligibility",
+      "assumptions": "Both successful settlements leave no outstanding liability.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J15-NEXT-RECEIPT",
+      "symbol": "settle",
+      "requirement": "redemption-eligibility",
+      "assumptions": "The queue records the next unsettled receipt.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J15-COOLDOWN-REJECTION",
+      "symbol": "claim",
+      "requirement": "reward-cooldown",
+      "assumptions": "A tick one unit before unlock is rejected.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J15-UNPAID-PRESERVED",
+      "symbol": "claim",
+      "requirement": "reward-cooldown",
+      "assumptions": "Early rejection preserves the funded amount still owed.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J15-EXACT-BOUNDARY",
+      "symbol": "claim",
+      "requirement": "reward-cooldown",
+      "assumptions": "The declared inclusive tick permits the full approved claim.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J15-DUPLICATE-REJECTION",
+      "symbol": "claim",
+      "requirement": "reward-cooldown",
+      "assumptions": "A funded reward can be consumed only once.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J15-REWARD-RECONCILIATION",
+      "symbol": "claim",
+      "requirement": "reward-cooldown",
+      "assumptions": "Paid and outstanding units conserve the original funding.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Two local queue receipts and operator-approved denomination. Reserve balances are modeled units.",
+    "One prepaid reward and one inclusive clock boundary. No time-varying allocation or token transfers."
+  ]
+}

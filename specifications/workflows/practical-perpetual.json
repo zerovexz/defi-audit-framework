@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/practical-perpetual.json",
+    "sha256": "6f743db035c41175a425c5523e4ba5332163cb874e92a6b374eed2b3626c7e37"
+  },
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "b6dbb79aa58ef0b04739d86128ddab5c4bd566f07fedb8610d3cff025b02e96f",
+      "mode": "execute",
+      "source": "assessments/integrated-n880"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/handover-native-go.json",
+    "sha256": "532ccc2d467cdfb9fc63795f46ef86c915422fc32fa337b15b118854411229cf"
+  },
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "6bbd2a06d8ca42a171241ee724e50ad6e9ad911a1b8d5011873251e816e01e63",
+      "mode": "execute",
+      "profile": "three-account-u64",
+      "source": "assessments/cycle2-native"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

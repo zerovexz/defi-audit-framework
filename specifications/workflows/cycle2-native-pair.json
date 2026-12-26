@@ -1,0 +1,25 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/cycle2-native-pair.json",
+    "sha256": "2d6bbe52b7a000ff3269a24ffa1aacfdcb7b197e7d5831b3bcf7b1f1b52aa93c"
+  },
+  "description": "Fresh Go and Rust data processor execution with separate assertions.",
+  "packages": {
+    "go": {
+      "manifest_sha256": "6bbd2a06d8ca42a171241ee724e50ad6e9ad911a1b8d5011873251e816e01e63",
+      "mode": "execute",
+      "profile": "three-account-u64",
+      "source": "assessments/cycle2-native"
+    },
+    "rust": {
+      "manifest_sha256": "6bbd2a06d8ca42a171241ee724e50ad6e9ad911a1b8d5011873251e816e01e63",
+      "mode": "execute",
+      "profile": "three-account-u64",
+      "source": "assessments/cycle2-native"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Supplied native source compilation and external specification review remain incomplete."
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "property": "H12-FRESH-PRICE",
+      "operator": "floor_mul_div",
+      "symbol": "quote",
+      "assumptions": "Primary timestamp is exactly at the maximum-age boundary.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F12-CREDIT-LIMIT",
+      "operator": "floor_mul_div",
+      "symbol": "creditLimit",
+      "assumptions": "Maximum credit is sixty percent of approved normalized collateral value.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "N12-CONSUMER-MARK",
+      "operator": "floor_mul_div",
+      "symbol": "mark",
+      "assumptions": "Both clients consume the same validated price before applying their own rules.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "H12-FALLBACK",
+      "operator": "floor_mul_div",
+      "symbol": "quote",
+      "assumptions": "One tick past the primary freshness window selects a fresh fallback.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "H12-NONPOSITIVE",
+      "operator": "floor_mul_div",
+      "symbol": "quote",
+      "assumptions": "A negative primary value cannot displace a valid fallback.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "H12-FEED-FAILURE",
+      "operator": "floor_mul_div",
+      "symbol": "quote",
+      "assumptions": "A dependency failure selects the valid fallback.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "H12-DEPENDENCY-GATE",
+      "operator": "equal",
+      "symbol": "quote",
+      "assumptions": "Marked dependency outage blocks valuation even with a fallback.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "H12-CONFIDENCE",
+      "operator": "equal",
+      "symbol": "quote",
+      "assumptions": "When neither dependency has a valid confident observation, valuation is rejected.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F12-RESIDUAL",
+      "operator": "difference",
+      "symbol": "closeDebt",
+      "assumptions": "Partial settlement leaves the recorded debt minus paid installments.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F12-SETTLEMENT-BALANCE",
+      "operator": "equal",
+      "symbol": "closeDebt",
+      "assumptions": "Applied amount plus residual equals the original liability.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "K12-SIGNED-MARGIN",
+      "operator": "difference",
+      "symbol": "margin",
+      "assumptions": "Negative P&L plus positive funding consume twenty units of margin.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J12-SUPPLY",
+      "operator": "difference",
+      "symbol": "redeem",
+      "assumptions": "Burning twenty units reduces supply by twenty.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J12-RESERVE",
+      "operator": "difference",
+      "symbol": "redeem",
+      "assumptions": "One-for-one settlement reduces recorded backing by twenty.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "J12-BACKING-GATE",
+      "operator": "equal",
+      "symbol": "book",
+      "assumptions": "Additional issuance exceeding the associated reserve increase is rejected.",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Synthetic reported price, tick and confidence inputs. No chain feed, trading, liquidation protocol, peg or market-order behavior.",
+    "Price uses 10^6 output units. Feed answer must fit uint128 and at most eighteen decimals. Lending and backing operations use bounded uint64 or uint16 inputs."
+  ]
+}

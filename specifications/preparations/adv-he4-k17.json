@@ -1,0 +1,33 @@
+{
+  "alias": "book",
+  "description": "Independent educational implementation portfolio.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/Book.sol"
+    ],
+    "tests": [
+      "contracts/Recorder.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/adv-he4-k17.json",
+    "sha256": "e0d6b0f2f95bdf8a1d319ffa70a666d4cd4b2e26e220208a004a6d40259d5890"
+  },
+  "name": "adv-he4-k17",
+  "profile": "recorded-relations",
+  "project": "adv-he4-k17",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/adv-he4-k17",
+  "source_root": "contracts",
+  "unassessed": [
+    "Unbounded input domains, authentication and real token integration."
+  ]
+}

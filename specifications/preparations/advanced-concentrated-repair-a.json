@@ -1,0 +1,34 @@
+{
+  "alias": "pool",
+  "description": "Approved educational concentrated liquidity implementation and full-state observer.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/Asset.sol",
+      "contracts/RangePool.sol"
+    ],
+    "tests": [
+      "contracts/Recorder.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/advanced-concentrated-repair-a.json",
+    "sha256": "2b35843018a2d864c7e256d91f4fea34124a122c09ea2d8d16ffa42bc68fade3"
+  },
+  "name": "advanced-concentrated-repair-a",
+  "profile": "recorded-relations",
+  "project": "advanced-concentrated-repair-a",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/advanced-concentrated-repair-a",
+  "source_root": "contracts",
+  "unassessed": [
+    "General concentrated-liquidity AMMs, unusual assets, live pricing and production deployment."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "id": "synthetic-lending",
+  "source": "fixtures/lending",
+  "authorization": "project-owned synthetic lending ledger and independent arithmetic controls",
+  "engine_actions": ["forge-accrual-controls", "sympy-exact-model"],
+  "network": false
+}

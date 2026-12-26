@@ -1,0 +1,1990 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "reserved-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 130
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "reserved-cash",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reserved-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 45
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "reserved-liability",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reserved-credit-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 40
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "reserved-credit-a",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reserved-credit-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 25
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "reserved-credit-b",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reserved-credit-c"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "reserved-credit-c",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reserved-received-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "reserved-received-a",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reserved-received-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "reserved-received-b",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reserved-received-c"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "reserved-received-c",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reserved-completed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "reserved-completed",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "excess-request-accepted"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "excess-request-accepted",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "refunded-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 130
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "refunded-cash",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "refunded-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 35
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "refunded-liability",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "refunded-credit-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 40
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "refunded-credit-a",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "refunded-credit-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 25
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "refunded-credit-b",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "refunded-credit-c"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "refunded-credit-c",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "refunded-received-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "refunded-received-a",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "refunded-received-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "refunded-received-b",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "refunded-received-c"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "refunded-received-c",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "refunded-completed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "refunded-completed",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "repeated-refund-accepted"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "repeated-refund-accepted",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "outage-first-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "outage-first-paid",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "outage-second-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "outage-second-paid",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "outage-head"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "outage-head",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "outage-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 130
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "outage-cash",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "outage-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 35
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "outage-liability",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "outage-credit-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 40
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "outage-credit-a",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "outage-credit-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 25
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "outage-credit-b",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "outage-credit-c"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "outage-credit-c",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "outage-received-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "outage-received-a",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "outage-received-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "outage-received-b",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "outage-received-c"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "outage-received-c",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "outage-completed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "outage-completed",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovery-first-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "recovery-first-paid",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "partial-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 115
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "partial-cash",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "partial-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "partial-liability",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "partial-credit-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 40
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "partial-credit-a",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "partial-credit-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 25
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "partial-credit-b",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "partial-credit-c"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "partial-credit-c",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "partial-received-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "partial-received-a",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "partial-received-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "partial-received-b",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "partial-received-c"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "partial-received-c",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "partial-completed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "partial-completed",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "failed-claim-consumed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "failed-claim-consumed",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "failed-receiver-credit"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "failed-receiver-credit",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "recovered-paid",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 95
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "recovered-cash",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "recovered-liability",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-credit-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 40
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "recovered-credit-a",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-credit-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 25
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "recovered-credit-b",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-credit-c"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "recovered-credit-c",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-received-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "recovered-received-a",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-received-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "recovered-received-b",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-received-c"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "recovered-received-c",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-completed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 2
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "recovered-completed",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "new-claim-paid"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "new-claim-paid",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 88
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "closed-cash",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-liability"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "closed-liability",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-credit-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 40
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "closed-credit-a",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-credit-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 25
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "closed-credit-b",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-credit-c"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 23
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "closed-credit-c",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-received-a"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "closed-received-a",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-received-b"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 15
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "closed-received-b",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-received-c"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 7
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "closed-received-c",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-completed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 3
+        }
+      },
+      "assumptions": "Three internal-unit claimants; readiness and one receiver recovery are supplied. Batches scan at most 16 original entries.",
+      "id": "closed-completed",
+      "limit": "One reviewed lifecycle. No external token transfer, permanent-failure liveness or deployed dependency trust.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "withdrawal-backpressure",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reserved-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "left": {
+              "left": {
+                "fact": "reserved-liability"
+              },
+              "op": "sum",
+              "right": {
+                "fact": "reserved-credit-a"
+              }
+            },
+            "op": "sum",
+            "right": {
+              "fact": "reserved-credit-b"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "reserved-credit-c"
+          }
+        }
+      },
+      "assumptions": "130 funded internal units, no mint or burn after initial funding.",
+      "id": "reserved-liability-partition",
+      "limit": "Snapshot identity over the observed lifecycle only.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "left": {
+                "fact": "reserved-cash"
+              },
+              "op": "sum",
+              "right": {
+                "fact": "reserved-received-a"
+              }
+            },
+            "op": "sum",
+            "right": {
+              "fact": "reserved-received-b"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "reserved-received-c"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 130
+        }
+      },
+      "assumptions": "130 funded internal units, no mint or burn after initial funding.",
+      "id": "reserved-unit-conservation",
+      "limit": "Snapshot identity over the observed lifecycle only.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "refunded-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "left": {
+              "left": {
+                "fact": "refunded-liability"
+              },
+              "op": "sum",
+              "right": {
+                "fact": "refunded-credit-a"
+              }
+            },
+            "op": "sum",
+            "right": {
+              "fact": "refunded-credit-b"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "refunded-credit-c"
+          }
+        }
+      },
+      "assumptions": "130 funded internal units, no mint or burn after initial funding.",
+      "id": "refunded-liability-partition",
+      "limit": "Snapshot identity over the observed lifecycle only.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "left": {
+                "fact": "refunded-cash"
+              },
+              "op": "sum",
+              "right": {
+                "fact": "refunded-received-a"
+              }
+            },
+            "op": "sum",
+            "right": {
+              "fact": "refunded-received-b"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "refunded-received-c"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 130
+        }
+      },
+      "assumptions": "130 funded internal units, no mint or burn after initial funding.",
+      "id": "refunded-unit-conservation",
+      "limit": "Snapshot identity over the observed lifecycle only.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "outage-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "left": {
+              "left": {
+                "fact": "outage-liability"
+              },
+              "op": "sum",
+              "right": {
+                "fact": "outage-credit-a"
+              }
+            },
+            "op": "sum",
+            "right": {
+              "fact": "outage-credit-b"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "outage-credit-c"
+          }
+        }
+      },
+      "assumptions": "130 funded internal units, no mint or burn after initial funding.",
+      "id": "outage-liability-partition",
+      "limit": "Snapshot identity over the observed lifecycle only.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "left": {
+                "fact": "outage-cash"
+              },
+              "op": "sum",
+              "right": {
+                "fact": "outage-received-a"
+              }
+            },
+            "op": "sum",
+            "right": {
+              "fact": "outage-received-b"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "outage-received-c"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 130
+        }
+      },
+      "assumptions": "130 funded internal units, no mint or burn after initial funding.",
+      "id": "outage-unit-conservation",
+      "limit": "Snapshot identity over the observed lifecycle only.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "partial-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "left": {
+              "left": {
+                "fact": "partial-liability"
+              },
+              "op": "sum",
+              "right": {
+                "fact": "partial-credit-a"
+              }
+            },
+            "op": "sum",
+            "right": {
+              "fact": "partial-credit-b"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "partial-credit-c"
+          }
+        }
+      },
+      "assumptions": "130 funded internal units, no mint or burn after initial funding.",
+      "id": "partial-liability-partition",
+      "limit": "Snapshot identity over the observed lifecycle only.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "left": {
+                "fact": "partial-cash"
+              },
+              "op": "sum",
+              "right": {
+                "fact": "partial-received-a"
+              }
+            },
+            "op": "sum",
+            "right": {
+              "fact": "partial-received-b"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "partial-received-c"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 130
+        }
+      },
+      "assumptions": "130 funded internal units, no mint or burn after initial funding.",
+      "id": "partial-unit-conservation",
+      "limit": "Snapshot identity over the observed lifecycle only.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recovered-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "left": {
+              "left": {
+                "fact": "recovered-liability"
+              },
+              "op": "sum",
+              "right": {
+                "fact": "recovered-credit-a"
+              }
+            },
+            "op": "sum",
+            "right": {
+              "fact": "recovered-credit-b"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "recovered-credit-c"
+          }
+        }
+      },
+      "assumptions": "130 funded internal units, no mint or burn after initial funding.",
+      "id": "recovered-liability-partition",
+      "limit": "Snapshot identity over the observed lifecycle only.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "left": {
+                "fact": "recovered-cash"
+              },
+              "op": "sum",
+              "right": {
+                "fact": "recovered-received-a"
+              }
+            },
+            "op": "sum",
+            "right": {
+              "fact": "recovered-received-b"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "recovered-received-c"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 130
+        }
+      },
+      "assumptions": "130 funded internal units, no mint or burn after initial funding.",
+      "id": "recovered-unit-conservation",
+      "limit": "Snapshot identity over the observed lifecycle only.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-cash"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "left": {
+              "left": {
+                "fact": "closed-liability"
+              },
+              "op": "sum",
+              "right": {
+                "fact": "closed-credit-a"
+              }
+            },
+            "op": "sum",
+            "right": {
+              "fact": "closed-credit-b"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "closed-credit-c"
+          }
+        }
+      },
+      "assumptions": "130 funded internal units, no mint or burn after initial funding.",
+      "id": "closed-liability-partition",
+      "limit": "Snapshot identity over the observed lifecycle only.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "left": {
+                "fact": "closed-cash"
+              },
+              "op": "sum",
+              "right": {
+                "fact": "closed-received-a"
+              }
+            },
+            "op": "sum",
+            "right": {
+              "fact": "closed-received-b"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "closed-received-c"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 130
+        }
+      },
+      "assumptions": "130 funded internal units, no mint or burn after initial funding.",
+      "id": "closed-unit-conservation",
+      "limit": "Snapshot identity over the observed lifecycle only.",
+      "package": "book",
+      "purpose": "assessment",
+      "requirement": "callback-redemption-atomicity",
+      "when": null
+    }
+  ],
+  "description": "Independent queued settlement lifecycle and conservation checks.",
+  "packages": {
+    "book": {
+      "input_sha256": "3d7f375648f8a5354044e4d6e4e33e9f4dc7d6f9c269a52f70ef301ec3307ae2",
+      "manifest_sha256": "2235a2ab55994520aaadaab231536333e6f3568e3002e2c5004adb324891336c",
+      "measurements": {
+        "closed-cash": {
+          "origin": "independent_reference",
+          "property": "FLOW-56",
+          "unit": "settlement-unit"
+        },
+        "closed-completed": {
+          "origin": "independent_reference",
+          "property": "FLOW-64",
+          "unit": "status"
+        },
+        "closed-credit-a": {
+          "origin": "independent_reference",
+          "property": "FLOW-58",
+          "unit": "settlement-unit"
+        },
+        "closed-credit-b": {
+          "origin": "independent_reference",
+          "property": "FLOW-59",
+          "unit": "settlement-unit"
+        },
+        "closed-credit-c": {
+          "origin": "independent_reference",
+          "property": "FLOW-60",
+          "unit": "settlement-unit"
+        },
+        "closed-liability": {
+          "origin": "independent_reference",
+          "property": "FLOW-57",
+          "unit": "settlement-unit"
+        },
+        "closed-received-a": {
+          "origin": "independent_reference",
+          "property": "FLOW-61",
+          "unit": "settlement-unit"
+        },
+        "closed-received-b": {
+          "origin": "independent_reference",
+          "property": "FLOW-62",
+          "unit": "settlement-unit"
+        },
+        "closed-received-c": {
+          "origin": "independent_reference",
+          "property": "FLOW-63",
+          "unit": "settlement-unit"
+        },
+        "excess-request-accepted": {
+          "origin": "independent_reference",
+          "property": "FLOW-10",
+          "unit": "status"
+        },
+        "failed-claim-consumed": {
+          "origin": "independent_reference",
+          "property": "FLOW-43",
+          "unit": "status"
+        },
+        "failed-receiver-credit": {
+          "origin": "independent_reference",
+          "property": "FLOW-44",
+          "unit": "settlement-unit"
+        },
+        "new-claim-paid": {
+          "origin": "independent_reference",
+          "property": "FLOW-55",
+          "unit": "status"
+        },
+        "outage-cash": {
+          "origin": "independent_reference",
+          "property": "FLOW-24",
+          "unit": "settlement-unit"
+        },
+        "outage-completed": {
+          "origin": "independent_reference",
+          "property": "FLOW-32",
+          "unit": "status"
+        },
+        "outage-credit-a": {
+          "origin": "independent_reference",
+          "property": "FLOW-26",
+          "unit": "settlement-unit"
+        },
+        "outage-credit-b": {
+          "origin": "independent_reference",
+          "property": "FLOW-27",
+          "unit": "settlement-unit"
+        },
+        "outage-credit-c": {
+          "origin": "independent_reference",
+          "property": "FLOW-28",
+          "unit": "settlement-unit"
+        },
+        "outage-first-paid": {
+          "origin": "independent_reference",
+          "property": "FLOW-21",
+          "unit": "status"
+        },
+        "outage-head": {
+          "origin": "independent_reference",
+          "property": "FLOW-23",
+          "unit": "status"
+        },
+        "outage-liability": {
+          "origin": "independent_reference",
+          "property": "FLOW-25",
+          "unit": "settlement-unit"
+        },
+        "outage-received-a": {
+          "origin": "independent_reference",
+          "property": "FLOW-29",
+          "unit": "settlement-unit"
+        },
+        "outage-received-b": {
+          "origin": "independent_reference",
+          "property": "FLOW-30",
+          "unit": "settlement-unit"
+        },
+        "outage-received-c": {
+          "origin": "independent_reference",
+          "property": "FLOW-31",
+          "unit": "settlement-unit"
+        },
+        "outage-second-paid": {
+          "origin": "independent_reference",
+          "property": "FLOW-22",
+          "unit": "status"
+        },
+        "partial-cash": {
+          "origin": "independent_reference",
+          "property": "FLOW-34",
+          "unit": "settlement-unit"
+        },
+        "partial-completed": {
+          "origin": "independent_reference",
+          "property": "FLOW-42",
+          "unit": "status"
+        },
+        "partial-credit-a": {
+          "origin": "independent_reference",
+          "property": "FLOW-36",
+          "unit": "settlement-unit"
+        },
+        "partial-credit-b": {
+          "origin": "independent_reference",
+          "property": "FLOW-37",
+          "unit": "settlement-unit"
+        },
+        "partial-credit-c": {
+          "origin": "independent_reference",
+          "property": "FLOW-38",
+          "unit": "settlement-unit"
+        },
+        "partial-liability": {
+          "origin": "independent_reference",
+          "property": "FLOW-35",
+          "unit": "settlement-unit"
+        },
+        "partial-received-a": {
+          "origin": "independent_reference",
+          "property": "FLOW-39",
+          "unit": "settlement-unit"
+        },
+        "partial-received-b": {
+          "origin": "independent_reference",
+          "property": "FLOW-40",
+          "unit": "settlement-unit"
+        },
+        "partial-received-c": {
+          "origin": "independent_reference",
+          "property": "FLOW-41",
+          "unit": "settlement-unit"
+        },
+        "recovered-cash": {
+          "origin": "independent_reference",
+          "property": "FLOW-46",
+          "unit": "settlement-unit"
+        },
+        "recovered-completed": {
+          "origin": "independent_reference",
+          "property": "FLOW-54",
+          "unit": "status"
+        },
+        "recovered-credit-a": {
+          "origin": "independent_reference",
+          "property": "FLOW-48",
+          "unit": "settlement-unit"
+        },
+        "recovered-credit-b": {
+          "origin": "independent_reference",
+          "property": "FLOW-49",
+          "unit": "settlement-unit"
+        },
+        "recovered-credit-c": {
+          "origin": "independent_reference",
+          "property": "FLOW-50",
+          "unit": "settlement-unit"
+        },
+        "recovered-liability": {
+          "origin": "independent_reference",
+          "property": "FLOW-47",
+          "unit": "settlement-unit"
+        },
+        "recovered-paid": {
+          "origin": "independent_reference",
+          "property": "FLOW-45",
+          "unit": "status"
+        },
+        "recovered-received-a": {
+          "origin": "independent_reference",
+          "property": "FLOW-51",
+          "unit": "settlement-unit"
+        },
+        "recovered-received-b": {
+          "origin": "independent_reference",
+          "property": "FLOW-52",
+          "unit": "settlement-unit"
+        },
+        "recovered-received-c": {
+          "origin": "independent_reference",
+          "property": "FLOW-53",
+          "unit": "settlement-unit"
+        },
+        "recovery-first-paid": {
+          "origin": "independent_reference",
+          "property": "FLOW-33",
+          "unit": "status"
+        },
+        "refunded-cash": {
+          "origin": "independent_reference",
+          "property": "FLOW-11",
+          "unit": "settlement-unit"
+        },
+        "refunded-completed": {
+          "origin": "independent_reference",
+          "property": "FLOW-19",
+          "unit": "status"
+        },
+        "refunded-credit-a": {
+          "origin": "independent_reference",
+          "property": "FLOW-13",
+          "unit": "settlement-unit"
+        },
+        "refunded-credit-b": {
+          "origin": "independent_reference",
+          "property": "FLOW-14",
+          "unit": "settlement-unit"
+        },
+        "refunded-credit-c": {
+          "origin": "independent_reference",
+          "property": "FLOW-15",
+          "unit": "settlement-unit"
+        },
+        "refunded-liability": {
+          "origin": "independent_reference",
+          "property": "FLOW-12",
+          "unit": "settlement-unit"
+        },
+        "refunded-received-a": {
+          "origin": "independent_reference",
+          "property": "FLOW-16",
+          "unit": "settlement-unit"
+        },
+        "refunded-received-b": {
+          "origin": "independent_reference",
+          "property": "FLOW-17",
+          "unit": "settlement-unit"
+        },
+        "refunded-received-c": {
+          "origin": "independent_reference",
+          "property": "FLOW-18",
+          "unit": "settlement-unit"
+        },
+        "repeated-refund-accepted": {
+          "origin": "independent_reference",
+          "property": "FLOW-20",
+          "unit": "status"
+        },
+        "reserved-cash": {
+          "origin": "independent_reference",
+          "property": "FLOW-01",
+          "unit": "settlement-unit"
+        },
+        "reserved-completed": {
+          "origin": "independent_reference",
+          "property": "FLOW-09",
+          "unit": "status"
+        },
+        "reserved-credit-a": {
+          "origin": "independent_reference",
+          "property": "FLOW-03",
+          "unit": "settlement-unit"
+        },
+        "reserved-credit-b": {
+          "origin": "independent_reference",
+          "property": "FLOW-04",
+          "unit": "settlement-unit"
+        },
+        "reserved-credit-c": {
+          "origin": "independent_reference",
+          "property": "FLOW-05",
+          "unit": "settlement-unit"
+        },
+        "reserved-liability": {
+          "origin": "independent_reference",
+          "property": "FLOW-02",
+          "unit": "settlement-unit"
+        },
+        "reserved-received-a": {
+          "origin": "independent_reference",
+          "property": "FLOW-06",
+          "unit": "settlement-unit"
+        },
+        "reserved-received-b": {
+          "origin": "independent_reference",
+          "property": "FLOW-07",
+          "unit": "settlement-unit"
+        },
+        "reserved-received-c": {
+          "origin": "independent_reference",
+          "property": "FLOW-08",
+          "unit": "settlement-unit"
+        }
+      },
+      "project": "product-settlement-broken",
+      "route": "solidity"
+    }
+  },
+  "schema": 2
+}

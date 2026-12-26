@@ -1,0 +1,826 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "reserve-payout-committed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "reserve-payout-committed",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reserve-payout-account-0"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 65
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "reserve-payout-account-0",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reserve-payout-account-1"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 28
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "reserve-payout-account-1",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "reserve-payout-account-2"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 7
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "reserve-payout-account-2",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "fact": "reserve-payout-account-0"
+            },
+            "op": "sum",
+            "right": {
+              "fact": "reserve-payout-account-1"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "reserve-payout-account-2"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 100
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "reserve-payout-conservation",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rejected-prefix-committed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "rejected-prefix-committed",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rejected-prefix-account-0"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 12
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "rejected-prefix-account-0",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rejected-prefix-account-1"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 4
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "rejected-prefix-account-1",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "rejected-prefix-account-2"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 1
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "rejected-prefix-account-2",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "fact": "rejected-prefix-account-0"
+            },
+            "op": "sum",
+            "right": {
+              "fact": "rejected-prefix-account-1"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "rejected-prefix-account-2"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 17
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "rejected-prefix-conservation",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "cancelled-batch-committed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "cancelled-batch-committed",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "cancelled-batch-account-0"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 32
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "cancelled-batch-account-0",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "cancelled-batch-account-1"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 7
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "cancelled-batch-account-1",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "cancelled-batch-account-2"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 2
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "cancelled-batch-account-2",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "fact": "cancelled-batch-account-0"
+            },
+            "op": "sum",
+            "right": {
+              "fact": "cancelled-batch-account-1"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "cancelled-batch-account-2"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 41
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "cancelled-batch-conservation",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "overflow-prefix-committed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "overflow-prefix-committed",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "overflow-prefix-account-0"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 3
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "overflow-prefix-account-0",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "overflow-prefix-account-1"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 18446744073709551614
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "overflow-prefix-account-1",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "overflow-prefix-account-2"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "overflow-prefix-account-2",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "fact": "overflow-prefix-account-0"
+            },
+            "op": "sum",
+            "right": {
+              "fact": "overflow-prefix-account-1"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "overflow-prefix-account-2"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 18446744073709551617
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "overflow-prefix-conservation",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "bad-account-committed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "bad-account-committed",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "bad-account-account-0"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 8
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "bad-account-account-0",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "bad-account-account-1"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "bad-account-account-1",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "bad-account-account-2"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 3
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "bad-account-account-2",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "fact": "bad-account-account-0"
+            },
+            "op": "sum",
+            "right": {
+              "fact": "bad-account-account-1"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "bad-account-account-2"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 16
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "bad-account-conservation",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "success-boundary-committed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "success-boundary-committed",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "success-boundary-account-0"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "success-boundary-account-0",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "success-boundary-account-1"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 18446744073709551615
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "success-boundary-account-1",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "success-boundary-account-2"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 1
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "success-boundary-account-2",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "fact": "success-boundary-account-0"
+            },
+            "op": "sum",
+            "right": {
+              "fact": "success-boundary-account-1"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "success-boundary-account-2"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "reserve-unit",
+          "value": 18446744073709551616
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "success-boundary-conservation",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "native-admitted-schema-compatibility",
+      "when": null
+    }
+  ],
+  "description": "Independent educational accounting and lifecycle assertions.",
+  "packages": {
+    "package": {
+      "input_sha256": "92c7df61b7a2f4fba9b2141d389b2a0336cfcc5e73e0c1d2148697e05d432369",
+      "manifest_sha256": "6bbd2a06d8ca42a171241ee724e50ad6e9ad911a1b8d5011873251e816e01e63",
+      "measurements": {
+        "bad-account-account-0": {
+          "case": "bad-account",
+          "metric": "account-0",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "bad-account-account-1": {
+          "case": "bad-account",
+          "metric": "account-1",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "bad-account-account-2": {
+          "case": "bad-account",
+          "metric": "account-2",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "bad-account-committed": {
+          "case": "bad-account",
+          "metric": "committed",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "status"
+        },
+        "cancelled-batch-account-0": {
+          "case": "cancelled-batch",
+          "metric": "account-0",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "cancelled-batch-account-1": {
+          "case": "cancelled-batch",
+          "metric": "account-1",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "cancelled-batch-account-2": {
+          "case": "cancelled-batch",
+          "metric": "account-2",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "cancelled-batch-committed": {
+          "case": "cancelled-batch",
+          "metric": "committed",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "status"
+        },
+        "overflow-prefix-account-0": {
+          "case": "overflow-prefix",
+          "metric": "account-0",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "overflow-prefix-account-1": {
+          "case": "overflow-prefix",
+          "metric": "account-1",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "overflow-prefix-account-2": {
+          "case": "overflow-prefix",
+          "metric": "account-2",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "overflow-prefix-committed": {
+          "case": "overflow-prefix",
+          "metric": "committed",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "status"
+        },
+        "rejected-prefix-account-0": {
+          "case": "rejected-prefix",
+          "metric": "account-0",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "rejected-prefix-account-1": {
+          "case": "rejected-prefix",
+          "metric": "account-1",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "rejected-prefix-account-2": {
+          "case": "rejected-prefix",
+          "metric": "account-2",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "rejected-prefix-committed": {
+          "case": "rejected-prefix",
+          "metric": "committed",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "status"
+        },
+        "reserve-payout-account-0": {
+          "case": "reserve-payout",
+          "metric": "account-0",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "reserve-payout-account-1": {
+          "case": "reserve-payout",
+          "metric": "account-1",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "reserve-payout-account-2": {
+          "case": "reserve-payout",
+          "metric": "account-2",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "reserve-payout-committed": {
+          "case": "reserve-payout",
+          "metric": "committed",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "status"
+        },
+        "success-boundary-account-0": {
+          "case": "success-boundary",
+          "metric": "account-0",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "success-boundary-account-1": {
+          "case": "success-boundary",
+          "metric": "account-1",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "success-boundary-account-2": {
+          "case": "success-boundary",
+          "metric": "account-2",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "reserve-unit"
+        },
+        "success-boundary-committed": {
+          "case": "success-boundary",
+          "metric": "committed",
+          "origin": "independent_reference",
+          "property": "P17-NATIVE-SCHEMA",
+          "unit": "status"
+        }
+      },
+      "project": "practical-native",
+      "route": "native-go"
+    }
+  },
+  "schema": 2
+}

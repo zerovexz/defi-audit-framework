@@ -1,0 +1,19 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/adv-stable-ent-clean.json",
+    "sha256": "27e5c03a1665c4eec369131ffd04590148bd578b8dc9f5779b3c9476d1e60004"
+  },
+  "description": "Stable exit entitlement and explicit allowance observations.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "9e3758195d83dc4b9dbd5c0bf646e8b8d89c6c826e22298ffbbc8e3e1737f3d2",
+      "mode": "execute",
+      "source": "assessments/adv-stable-ent-clean"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Existing independent reference reused; new allowance projection/recorder/grader authored locally.",
+    "No general asset behavior, production Curve equivalence or original gate closure."
+  ]
+}

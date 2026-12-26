@@ -1,0 +1,1818 @@
+{
+  "schema": 1,
+  "description": "Reviewed local measurements for settlement, token liabilities, credit, fee accounting, rounding and upgrade retention.",
+  "packages": {
+    "credit": {
+      "project": "p23-credit-recovery",
+      "manifest_sha256": "5eabeae504792e808e2912ccfd325c38c4b6c302e3f4855f77808ed96c9e8243",
+      "measurements": {
+        "f23-declined-cash": {
+          "property": "F23-DECLINED-CASH",
+          "unit": "quote-cash",
+          "origin": "independent_reference"
+        },
+        "f23-open-funding": {
+          "property": "F23-OPEN-FUNDING",
+          "unit": "quote-cash",
+          "origin": "independent_reference"
+        },
+        "f23-declined-debt": {
+          "property": "F23-DECLINED-DEBT",
+          "unit": "quote-cash",
+          "origin": "independent_reference"
+        },
+        "f23-declined-borrower": {
+          "property": "F23-DECLINED-BORROWER",
+          "unit": "quote-cash",
+          "origin": "independent_reference"
+        },
+        "f23-funding-declined": {
+          "property": "F23-FUNDING-DECLINED",
+          "unit": "status-code",
+          "origin": "independent_reference"
+        },
+        "f23-funded-cash": {
+          "property": "F23-FUNDED-CASH",
+          "unit": "quote-cash",
+          "origin": "independent_reference"
+        },
+        "f23-funded-borrower": {
+          "property": "F23-FUNDED-BORROWER",
+          "unit": "quote-cash",
+          "origin": "independent_reference"
+        },
+        "f23-funded-debt": {
+          "property": "F23-FUNDED-DEBT",
+          "unit": "quote-cash",
+          "origin": "independent_reference"
+        },
+        "f23-fallback-cap": {
+          "property": "F23-FALLBACK-CAP",
+          "unit": "quote-cash",
+          "origin": "independent_reference"
+        },
+        "f23-reserve-credit": {
+          "property": "F23-RESERVE-CREDIT",
+          "unit": "quote-cash",
+          "origin": "independent_reference"
+        },
+        "f23-open-residual": {
+          "property": "F23-OPEN-RESIDUAL",
+          "unit": "quote-cash",
+          "origin": "independent_reference"
+        },
+        "f23-final-residual": {
+          "property": "F23-FINAL-RESIDUAL",
+          "unit": "quote-cash",
+          "origin": "independent_reference"
+        },
+        "f23-recovery-credit": {
+          "property": "F23-RECOVERY-CREDIT",
+          "unit": "quote-cash",
+          "origin": "independent_reference"
+        },
+        "f23-no-excess-residual": {
+          "property": "F23-NO-EXCESS-RESIDUAL",
+          "unit": "quote-cash",
+          "origin": "independent_reference"
+        }
+      }
+    },
+    "accrual": {
+      "project": "p10-lending",
+      "manifest_sha256": "11c3480bb46dc90ff971219b6824aa429abafa515340688e534e210c91939b5e",
+      "measurements": {
+        "l10-accrual-round": {
+          "property": "L10-ACCRUAL-ROUND",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "l10-zero-rate": {
+          "property": "L10-ZERO-RATE",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "l10-truncate": {
+          "property": "L10-TRUNCATE",
+          "unit": "asset",
+          "origin": "benchmark_specification"
+        },
+        "l10-recorder-control": {
+          "property": "L10-RECORDER-CONTROL",
+          "unit": "asset",
+          "origin": "calibration_control"
+        }
+      }
+    },
+    "weighted": {
+      "project": "p19-weighted-transition",
+      "manifest_sha256": "9df36a0a5d2fcb5b381ff828b2cbf5286b1bcdebcdf2f04ccca3152ddfd2b238",
+      "measurements": {
+        "g19-first-lp": {
+          "property": "G19-FIRST-LP",
+          "unit": "pool-input",
+          "origin": "independent_reference"
+        },
+        "g19-second-lp": {
+          "property": "G19-SECOND-LP",
+          "unit": "pool-input",
+          "origin": "independent_reference"
+        },
+        "g19-fee": {
+          "property": "G19-FEE",
+          "unit": "pool-input",
+          "origin": "independent_reference"
+        },
+        "g19-in-reserve": {
+          "property": "G19-IN-RESERVE",
+          "unit": "pool-input",
+          "origin": "independent_reference"
+        },
+        "g19-custody": {
+          "property": "G19-CUSTODY",
+          "unit": "pool-input",
+          "origin": "independent_reference"
+        },
+        "g19-cumulative-lp-a": {
+          "property": "G19-CUMULATIVE-LP-A",
+          "unit": "pool-input",
+          "origin": "independent_reference"
+        },
+        "g19-cumulative-lp-b": {
+          "property": "G19-CUMULATIVE-LP-B",
+          "unit": "pool-input",
+          "origin": "independent_reference"
+        },
+        "g19-cumulative-fee": {
+          "property": "G19-CUMULATIVE-FEE",
+          "unit": "pool-input",
+          "origin": "independent_reference"
+        },
+        "g19-cumulative-in": {
+          "property": "G19-CUMULATIVE-IN",
+          "unit": "pool-input",
+          "origin": "independent_reference"
+        },
+        "g19-cumulative-custody": {
+          "property": "G19-CUMULATIVE-CUSTODY",
+          "unit": "pool-input",
+          "origin": "independent_reference"
+        },
+        "g19-reject-out": {
+          "property": "G19-REJECT-OUT",
+          "unit": "pool-output",
+          "origin": "independent_reference"
+        },
+        "g19-cumulative-out": {
+          "property": "G19-CUMULATIVE-OUT",
+          "unit": "pool-output",
+          "origin": "independent_reference"
+        },
+        "g19-reject-custody": {
+          "property": "G19-REJECT-CUSTODY",
+          "unit": "pool-input",
+          "origin": "independent_reference"
+        },
+        "g19-reject-fee": {
+          "property": "G19-REJECT-FEE",
+          "unit": "pool-input",
+          "origin": "independent_reference"
+        }
+      }
+    },
+    "payable": {
+      "project": "p22-payable-recovery",
+      "manifest_sha256": "0f89ff2630f5b3490526a76d57472160019079c92b576947ab3f9a6af3152f95",
+      "measurements": {
+        "b22-false-pending": {
+          "property": "B22-FALSE-PENDING",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "b22-open-pending": {
+          "property": "B22-OPEN-PENDING",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "b22-false-reserve": {
+          "property": "B22-FALSE-RESERVE",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "b22-open-reserve": {
+          "property": "B22-OPEN-RESERVE",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "b22-false-payee": {
+          "property": "B22-FALSE-PAYEE",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "b22-open-payee": {
+          "property": "B22-OPEN-PAYEE",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "b22-retry-pending": {
+          "property": "B22-RETRY-PENDING",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "b22-retry-reserve": {
+          "property": "B22-RETRY-RESERVE",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "b22-retry-payee": {
+          "property": "B22-RETRY-PAYEE",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "b22-replay-payee": {
+          "property": "B22-REPLAY-PAYEE",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "b22-replay-reserve": {
+          "property": "B22-REPLAY-RESERVE",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "b22-false-reject": {
+          "property": "B22-FALSE-REJECT",
+          "unit": "status-code",
+          "origin": "independent_reference"
+        }
+      }
+    },
+    "vault": {
+      "project": "p24-vault-comparison-reviewed",
+      "manifest_sha256": "9c29195b5058f218e544f2bd29e750410fd3272aa0d5200cdbf460bc63883e28",
+      "measurements": {
+        "oz24-deposit-preview": {
+          "property": "OZ24-DEPOSIT-PREVIEW",
+          "unit": "oz-share",
+          "origin": "benchmark_specification"
+        },
+        "oz24-deposit-minted": {
+          "property": "OZ24-DEPOSIT-MINTED",
+          "unit": "oz-share",
+          "origin": "benchmark_specification"
+        },
+        "oz24-withdraw-burned": {
+          "property": "OZ24-WITHDRAW-BURNED",
+          "unit": "oz-share",
+          "origin": "benchmark_specification"
+        },
+        "oz24-withdraw-preview": {
+          "property": "OZ24-WITHDRAW-PREVIEW",
+          "unit": "oz-share",
+          "origin": "benchmark_specification"
+        },
+        "oz24-redeem-preview": {
+          "property": "OZ24-REDEEM-PREVIEW",
+          "unit": "oz-asset",
+          "origin": "benchmark_specification"
+        },
+        "oz24-redeem-paid": {
+          "property": "OZ24-REDEEM-PAID",
+          "unit": "oz-asset",
+          "origin": "benchmark_specification"
+        },
+        "oz24-shares-after-deposit": {
+          "property": "OZ24-SHARES-AFTER-DEPOSIT",
+          "unit": "oz-share",
+          "origin": "benchmark_specification"
+        },
+        "oz24-shares-before-deposit": {
+          "property": "OZ24-SHARES-BEFORE-DEPOSIT",
+          "unit": "oz-share",
+          "origin": "benchmark_specification"
+        },
+        "oz24-assets-after-deposit": {
+          "property": "OZ24-ASSETS-AFTER-DEPOSIT",
+          "unit": "oz-asset",
+          "origin": "benchmark_specification"
+        },
+        "oz24-assets-before-deposit": {
+          "property": "OZ24-ASSETS-BEFORE-DEPOSIT",
+          "unit": "oz-asset",
+          "origin": "benchmark_specification"
+        },
+        "oz24-assets-before-withdraw": {
+          "property": "OZ24-ASSETS-BEFORE-WITHDRAW",
+          "unit": "oz-asset",
+          "origin": "benchmark_specification"
+        },
+        "oz24-assets-after-withdraw": {
+          "property": "OZ24-ASSETS-AFTER-WITHDRAW",
+          "unit": "oz-asset",
+          "origin": "benchmark_specification"
+        },
+        "oz24-shares-before-withdraw": {
+          "property": "OZ24-SHARES-BEFORE-WITHDRAW",
+          "unit": "oz-share",
+          "origin": "benchmark_specification"
+        },
+        "oz24-shares-after-withdraw": {
+          "property": "OZ24-SHARES-AFTER-WITHDRAW",
+          "unit": "oz-share",
+          "origin": "benchmark_specification"
+        },
+        "oz24-assets-before-redeem": {
+          "property": "OZ24-ASSETS-BEFORE-REDEEM",
+          "unit": "oz-asset",
+          "origin": "benchmark_specification"
+        },
+        "oz24-assets-after-redeem": {
+          "property": "OZ24-ASSETS-AFTER-REDEEM",
+          "unit": "oz-asset",
+          "origin": "benchmark_specification"
+        },
+        "oz24-shares-before-redeem": {
+          "property": "OZ24-SHARES-BEFORE-REDEEM",
+          "unit": "oz-share",
+          "origin": "benchmark_specification"
+        },
+        "oz24-shares-after-redeem": {
+          "property": "OZ24-SHARES-AFTER-REDEEM",
+          "unit": "oz-share",
+          "origin": "benchmark_specification"
+        },
+        "sm24-deposit-preview": {
+          "property": "SM24-DEPOSIT-PREVIEW",
+          "unit": "solmate-share",
+          "origin": "benchmark_specification"
+        },
+        "sm24-deposit-minted": {
+          "property": "SM24-DEPOSIT-MINTED",
+          "unit": "solmate-share",
+          "origin": "benchmark_specification"
+        },
+        "sm24-withdraw-burned": {
+          "property": "SM24-WITHDRAW-BURNED",
+          "unit": "solmate-share",
+          "origin": "benchmark_specification"
+        },
+        "sm24-withdraw-preview": {
+          "property": "SM24-WITHDRAW-PREVIEW",
+          "unit": "solmate-share",
+          "origin": "benchmark_specification"
+        },
+        "sm24-redeem-preview": {
+          "property": "SM24-REDEEM-PREVIEW",
+          "unit": "solmate-asset",
+          "origin": "benchmark_specification"
+        },
+        "sm24-redeem-paid": {
+          "property": "SM24-REDEEM-PAID",
+          "unit": "solmate-asset",
+          "origin": "benchmark_specification"
+        },
+        "sm24-shares-after-deposit": {
+          "property": "SM24-SHARES-AFTER-DEPOSIT",
+          "unit": "solmate-share",
+          "origin": "benchmark_specification"
+        },
+        "sm24-shares-before-deposit": {
+          "property": "SM24-SHARES-BEFORE-DEPOSIT",
+          "unit": "solmate-share",
+          "origin": "benchmark_specification"
+        },
+        "sm24-assets-after-deposit": {
+          "property": "SM24-ASSETS-AFTER-DEPOSIT",
+          "unit": "solmate-asset",
+          "origin": "benchmark_specification"
+        },
+        "sm24-assets-before-deposit": {
+          "property": "SM24-ASSETS-BEFORE-DEPOSIT",
+          "unit": "solmate-asset",
+          "origin": "benchmark_specification"
+        },
+        "sm24-assets-before-withdraw": {
+          "property": "SM24-ASSETS-BEFORE-WITHDRAW",
+          "unit": "solmate-asset",
+          "origin": "benchmark_specification"
+        },
+        "sm24-assets-after-withdraw": {
+          "property": "SM24-ASSETS-AFTER-WITHDRAW",
+          "unit": "solmate-asset",
+          "origin": "benchmark_specification"
+        },
+        "sm24-shares-before-withdraw": {
+          "property": "SM24-SHARES-BEFORE-WITHDRAW",
+          "unit": "solmate-share",
+          "origin": "benchmark_specification"
+        },
+        "sm24-shares-after-withdraw": {
+          "property": "SM24-SHARES-AFTER-WITHDRAW",
+          "unit": "solmate-share",
+          "origin": "benchmark_specification"
+        },
+        "sm24-assets-before-redeem": {
+          "property": "SM24-ASSETS-BEFORE-REDEEM",
+          "unit": "solmate-asset",
+          "origin": "benchmark_specification"
+        },
+        "sm24-assets-after-redeem": {
+          "property": "SM24-ASSETS-AFTER-REDEEM",
+          "unit": "solmate-asset",
+          "origin": "benchmark_specification"
+        },
+        "sm24-shares-before-redeem": {
+          "property": "SM24-SHARES-BEFORE-REDEEM",
+          "unit": "solmate-share",
+          "origin": "benchmark_specification"
+        },
+        "sm24-shares-after-redeem": {
+          "property": "SM24-SHARES-AFTER-REDEEM",
+          "unit": "solmate-share",
+          "origin": "benchmark_specification"
+        }
+      }
+    },
+    "storage": {
+      "project": "p22-namespace-upgrade",
+      "manifest_sha256": "8afdbb3a89bd329c9eaa573371af29cee7b2ff729c6bce1c6b2878a59fde1602",
+      "measurements": {
+        "b22-policy-after": {
+          "property": "B22-POLICY-AFTER",
+          "unit": "policy-count",
+          "origin": "independent_reference"
+        },
+        "b22-policy-before": {
+          "property": "B22-POLICY-BEFORE",
+          "unit": "policy-count",
+          "origin": "independent_reference"
+        },
+        "b22-limit-after": {
+          "property": "B22-LIMIT-AFTER",
+          "unit": "policy-count",
+          "origin": "independent_reference"
+        },
+        "b22-limit-before": {
+          "property": "B22-LIMIT-BEFORE",
+          "unit": "policy-count",
+          "origin": "independent_reference"
+        },
+        "b22-reserve-after": {
+          "property": "B22-RESERVE-AFTER",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "b22-reserve-before": {
+          "property": "B22-RESERVE-BEFORE",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "b22-payable-after": {
+          "property": "B22-PAYABLE-AFTER",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "b22-payable-before": {
+          "property": "B22-PAYABLE-BEFORE",
+          "unit": "asset",
+          "origin": "independent_reference"
+        },
+        "b22-distinct-roots": {
+          "property": "B22-DISTINCT-ROOTS",
+          "unit": "status-code",
+          "origin": "independent_reference"
+        },
+        "b22-unauthorized-upgrade": {
+          "property": "B22-UNAUTHORIZED-UPGRADE",
+          "unit": "status-code",
+          "origin": "independent_reference"
+        },
+        "b22-repeat-migration": {
+          "property": "B22-REPEAT-MIGRATION",
+          "unit": "status-code",
+          "origin": "independent_reference"
+        }
+      }
+    }
+  },
+  "checks": [
+    {
+      "id": "decline-preserves-lender-cash",
+      "package": "credit",
+      "requirement": "quote-backed-credit-atomicity",
+      "purpose": "assessment",
+      "assumptions": "Eligible local quotes use one quote denomination and fixed collateral. Disbursement and asset movements use integer cash.",
+      "limit": "Single authorized borrower. Full charge-off and zero liquidation proceeds.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "f23-declined-cash"
+        },
+        "right": {
+          "fact": "f23-open-funding"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "decline-posts-no-debt",
+      "package": "credit",
+      "requirement": "quote-backed-credit-atomicity",
+      "purpose": "assessment",
+      "assumptions": "Eligible local quotes use one quote denomination and fixed collateral. Disbursement and asset movements use integer cash.",
+      "limit": "Single authorized borrower. Full charge-off and zero liquidation proceeds.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "f23-declined-debt"
+        },
+        "right": {
+          "unit": "quote-cash",
+          "value": 0
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "decline-posts-no-receipt",
+      "package": "credit",
+      "requirement": "quote-backed-credit-atomicity",
+      "purpose": "assessment",
+      "assumptions": "Eligible local quotes use one quote denomination and fixed collateral. Disbursement and asset movements use integer cash.",
+      "limit": "Single authorized borrower. Full charge-off and zero liquidation proceeds.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "f23-declined-borrower"
+        },
+        "right": {
+          "unit": "quote-cash",
+          "value": 0
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "decline-is-reported",
+      "package": "credit",
+      "requirement": "quote-backed-credit-atomicity",
+      "purpose": "assessment",
+      "assumptions": "Eligible local quotes use one quote denomination and fixed collateral. Disbursement and asset movements use integer cash.",
+      "limit": "Single authorized borrower. Full charge-off and zero liquidation proceeds.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "f23-funding-declined"
+        },
+        "right": {
+          "unit": "status-code",
+          "value": 1
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "funded-cash-plus-receipt",
+      "package": "credit",
+      "requirement": "quote-backed-credit-atomicity",
+      "purpose": "assessment",
+      "assumptions": "Eligible local quotes use one quote denomination and fixed collateral. Disbursement and asset movements use integer cash.",
+      "limit": "Single authorized borrower. Full charge-off and zero liquidation proceeds.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "sum",
+          "left": {
+            "fact": "f23-funded-cash"
+          },
+          "right": {
+            "fact": "f23-funded-borrower"
+          }
+        },
+        "right": {
+          "fact": "f23-open-funding"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "funded-debt-equals-receipt",
+      "package": "credit",
+      "requirement": "quote-backed-credit-atomicity",
+      "purpose": "assessment",
+      "assumptions": "Eligible local quotes use one quote denomination and fixed collateral. Disbursement and asset movements use integer cash.",
+      "limit": "Single authorized borrower. Full charge-off and zero liquidation proceeds.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "f23-funded-debt"
+        },
+        "right": {
+          "fact": "f23-funded-borrower"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "funded-draw-fits-eligible-cap",
+      "package": "credit",
+      "requirement": "quote-backed-credit-atomicity",
+      "purpose": "assessment",
+      "assumptions": "Eligible local quotes use one quote denomination and fixed collateral. Disbursement and asset movements use integer cash.",
+      "limit": "Single authorized borrower. Full charge-off and zero liquidation proceeds.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "f23-funded-debt"
+        },
+        "right": {
+          "fact": "f23-fallback-cap"
+        },
+        "relation": "at_most"
+      }
+    },
+    {
+      "id": "loss-partitions-principal",
+      "package": "credit",
+      "requirement": "lending-loss-waterfall",
+      "purpose": "assessment",
+      "assumptions": "Eligible local quotes use one quote denomination and fixed collateral. Disbursement and asset movements use integer cash.",
+      "limit": "Single authorized borrower. Full charge-off and zero liquidation proceeds.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "sum",
+          "left": {
+            "op": "difference",
+            "left": {
+              "fact": "f23-reserve-credit"
+            },
+            "right": {
+              "fact": "f23-funded-cash"
+            }
+          },
+          "right": {
+            "fact": "f23-open-residual"
+          }
+        },
+        "right": {
+          "fact": "f23-funded-debt"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "recovery-reduces-only-uncovered-claim",
+      "package": "credit",
+      "requirement": "lending-loss-waterfall",
+      "purpose": "assessment",
+      "assumptions": "Eligible local quotes use one quote denomination and fixed collateral. Disbursement and asset movements use integer cash.",
+      "limit": "Single authorized borrower. Full charge-off and zero liquidation proceeds.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "difference",
+          "left": {
+            "fact": "f23-open-residual"
+          },
+          "right": {
+            "fact": "f23-final-residual"
+          }
+        },
+        "right": {
+          "op": "difference",
+          "left": {
+            "fact": "f23-recovery-credit"
+          },
+          "right": {
+            "fact": "f23-reserve-credit"
+          }
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "unfunded-recovery-preserves-loss",
+      "package": "credit",
+      "requirement": "lending-loss-waterfall",
+      "purpose": "assessment",
+      "assumptions": "Eligible local quotes use one quote denomination and fixed collateral. Disbursement and asset movements use integer cash.",
+      "limit": "Single authorized borrower. Full charge-off and zero liquidation proceeds.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "f23-no-excess-residual"
+        },
+        "right": {
+          "fact": "f23-open-residual"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "compound-accrual-rounds-down",
+      "package": "accrual",
+      "requirement": "debt-index-accrual",
+      "purpose": "assessment",
+      "assumptions": "The external educational fixed-point routine uses a positive fixed-point scale. The observer produces whole-asset amounts.",
+      "limit": "Selected rounding cases. The seeded recorder value is a measurement control.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "l10-accrual-round"
+        },
+        "right": {
+          "op": "floor",
+          "operand": {
+            "unit": "asset",
+            "value": 100003
+          },
+          "numerator": 125,
+          "denominator": 10000
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "compound-zero-rate-adds-nothing",
+      "package": "accrual",
+      "requirement": "debt-index-accrual",
+      "purpose": "assessment",
+      "assumptions": "The external educational fixed-point routine uses a positive fixed-point scale. The observer produces whole-asset amounts.",
+      "limit": "Selected rounding cases. The seeded recorder value is a measurement control.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "l10-zero-rate"
+        },
+        "right": {
+          "unit": "asset",
+          "value": 0
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "compound-truncates-fractional-unit",
+      "package": "accrual",
+      "requirement": "debt-index-accrual",
+      "purpose": "assessment",
+      "assumptions": "The external educational fixed-point routine uses a positive fixed-point scale. The observer produces whole-asset amounts.",
+      "limit": "Selected rounding cases. The seeded recorder value is a measurement control.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "l10-truncate"
+        },
+        "right": {
+          "op": "floor",
+          "operand": {
+            "unit": "asset",
+            "value": 51
+          },
+          "numerator": 1,
+          "denominator": 10
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "compound-opposed-recorder-value",
+      "package": "accrual",
+      "requirement": "debt-index-accrual",
+      "purpose": "recorder_control",
+      "assumptions": "The external educational fixed-point routine uses a positive fixed-point scale. The observer produces whole-asset amounts.",
+      "limit": "Selected rounding cases. The seeded recorder value is a measurement control.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "l10-recorder-control"
+        },
+        "right": {
+          "op": "floor",
+          "operand": {
+            "unit": "asset",
+            "value": 100003
+          },
+          "numerator": 125,
+          "denominator": 10000
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "weighted-first-fee-splits",
+      "package": "weighted",
+      "requirement": "weighted-lp-fee-conservation",
+      "purpose": "assessment",
+      "assumptions": "Two fixed trades use one input direction, specified two-LP accounting, and ordinary fee units.",
+      "limit": "One pinned 2:1 configuration and fixed trades. No liquidity-changing LP exits.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "sum",
+          "left": {
+            "fact": "g19-first-lp"
+          },
+          "right": {
+            "fact": "g19-second-lp"
+          }
+        },
+        "right": {
+          "fact": "g19-fee"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "weighted-first-cash-reconciles",
+      "package": "weighted",
+      "requirement": "weighted-lp-fee-conservation",
+      "purpose": "assessment",
+      "assumptions": "Two fixed trades use one input direction, specified two-LP accounting, and ordinary fee units.",
+      "limit": "One pinned 2:1 configuration and fixed trades. No liquidity-changing LP exits.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "sum",
+          "left": {
+            "fact": "g19-in-reserve"
+          },
+          "right": {
+            "fact": "g19-fee"
+          }
+        },
+        "right": {
+          "fact": "g19-custody"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "weighted-total-fee-splits",
+      "package": "weighted",
+      "requirement": "weighted-lp-fee-conservation",
+      "purpose": "assessment",
+      "assumptions": "Two fixed trades use one input direction, specified two-LP accounting, and ordinary fee units.",
+      "limit": "One pinned 2:1 configuration and fixed trades. No liquidity-changing LP exits.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "sum",
+          "left": {
+            "fact": "g19-cumulative-lp-a"
+          },
+          "right": {
+            "fact": "g19-cumulative-lp-b"
+          }
+        },
+        "right": {
+          "fact": "g19-cumulative-fee"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "weighted-total-cash-reconciles",
+      "package": "weighted",
+      "requirement": "weighted-lp-fee-conservation",
+      "purpose": "assessment",
+      "assumptions": "Two fixed trades use one input direction, specified two-LP accounting, and ordinary fee units.",
+      "limit": "One pinned 2:1 configuration and fixed trades. No liquidity-changing LP exits.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "sum",
+          "left": {
+            "fact": "g19-cumulative-in"
+          },
+          "right": {
+            "fact": "g19-cumulative-fee"
+          }
+        },
+        "right": {
+          "fact": "g19-cumulative-custody"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "weighted-rejection-keeps-out-reserve",
+      "package": "weighted",
+      "requirement": "weighted-trade-output-bound",
+      "purpose": "assessment",
+      "assumptions": "Two fixed trades use one input direction, specified two-LP accounting, and ordinary fee units.",
+      "limit": "One pinned 2:1 configuration and fixed trades. No liquidity-changing LP exits.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "g19-reject-out"
+        },
+        "right": {
+          "fact": "g19-cumulative-out"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "weighted-rejection-keeps-custody",
+      "package": "weighted",
+      "requirement": "weighted-lp-fee-conservation",
+      "purpose": "assessment",
+      "assumptions": "Two fixed trades use one input direction, specified two-LP accounting, and ordinary fee units.",
+      "limit": "One pinned 2:1 configuration and fixed trades. No liquidity-changing LP exits.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "g19-reject-custody"
+        },
+        "right": {
+          "fact": "g19-cumulative-custody"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "weighted-rejection-keeps-fee",
+      "package": "weighted",
+      "requirement": "weighted-lp-fee-conservation",
+      "purpose": "assessment",
+      "assumptions": "Two fixed trades use one input direction, specified two-LP accounting, and ordinary fee units.",
+      "limit": "One pinned 2:1 configuration and fixed trades. No liquidity-changing LP exits.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "g19-reject-fee"
+        },
+        "right": {
+          "fact": "g19-cumulative-fee"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "payable-decline-preserves-liability",
+      "package": "payable",
+      "requirement": "token-transfer-outcome",
+      "purpose": "assessment",
+      "assumptions": "One pending payable. The selected token explicitly declines, then permits an otherwise identical exact-amount settlement.",
+      "limit": "Single fixed synchronous payment and ordinary token balances in this fixture.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "b22-false-pending"
+        },
+        "right": {
+          "fact": "b22-open-pending"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "payable-decline-preserves-funding",
+      "package": "payable",
+      "requirement": "token-transfer-outcome",
+      "purpose": "assessment",
+      "assumptions": "One pending payable. The selected token explicitly declines, then permits an otherwise identical exact-amount settlement.",
+      "limit": "Single fixed synchronous payment and ordinary token balances in this fixture.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "b22-false-reserve"
+        },
+        "right": {
+          "fact": "b22-open-reserve"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "payable-decline-preserves-payee",
+      "package": "payable",
+      "requirement": "token-transfer-outcome",
+      "purpose": "assessment",
+      "assumptions": "One pending payable. The selected token explicitly declines, then permits an otherwise identical exact-amount settlement.",
+      "limit": "Single fixed synchronous payment and ordinary token balances in this fixture.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "b22-false-payee"
+        },
+        "right": {
+          "fact": "b22-open-payee"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "payable-retry-clears-liability",
+      "package": "payable",
+      "requirement": "token-transfer-outcome",
+      "purpose": "assessment",
+      "assumptions": "One pending payable. The selected token explicitly declines, then permits an otherwise identical exact-amount settlement.",
+      "limit": "Single fixed synchronous payment and ordinary token balances in this fixture.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "b22-retry-pending"
+        },
+        "right": {
+          "unit": "asset",
+          "value": 0
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "payable-retry-debits-exact-units",
+      "package": "payable",
+      "requirement": "token-transfer-outcome",
+      "purpose": "assessment",
+      "assumptions": "One pending payable. The selected token explicitly declines, then permits an otherwise identical exact-amount settlement.",
+      "limit": "Single fixed synchronous payment and ordinary token balances in this fixture.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "difference",
+          "left": {
+            "fact": "b22-open-reserve"
+          },
+          "right": {
+            "fact": "b22-retry-reserve"
+          }
+        },
+        "right": {
+          "fact": "b22-open-pending"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "payable-retry-credits-exact-units",
+      "package": "payable",
+      "requirement": "token-transfer-outcome",
+      "purpose": "assessment",
+      "assumptions": "One pending payable. The selected token explicitly declines, then permits an otherwise identical exact-amount settlement.",
+      "limit": "Single fixed synchronous payment and ordinary token balances in this fixture.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "difference",
+          "left": {
+            "fact": "b22-retry-payee"
+          },
+          "right": {
+            "fact": "b22-open-payee"
+          }
+        },
+        "right": {
+          "fact": "b22-open-pending"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "payable-replay-preserves-payee",
+      "package": "payable",
+      "requirement": "token-transfer-outcome",
+      "purpose": "assessment",
+      "assumptions": "One pending payable. The selected token explicitly declines, then permits an otherwise identical exact-amount settlement.",
+      "limit": "Single fixed synchronous payment and ordinary token balances in this fixture.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "b22-replay-payee"
+        },
+        "right": {
+          "fact": "b22-retry-payee"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "payable-replay-preserves-funding",
+      "package": "payable",
+      "requirement": "token-transfer-outcome",
+      "purpose": "assessment",
+      "assumptions": "One pending payable. The selected token explicitly declines, then permits an otherwise identical exact-amount settlement.",
+      "limit": "Single fixed synchronous payment and ordinary token balances in this fixture.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "b22-replay-reserve"
+        },
+        "right": {
+          "fact": "b22-retry-reserve"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "payable-decline-success-only-check",
+      "package": "payable",
+      "requirement": "token-transfer-outcome",
+      "purpose": "assessment",
+      "assumptions": "One pending payable. The selected token explicitly declines, then permits an otherwise identical exact-amount settlement.",
+      "limit": "Single fixed synchronous payment and ordinary token balances in this fixture.",
+      "when": {
+        "left": {
+          "fact": "b22-false-reject"
+        },
+        "right": {
+          "unit": "status-code",
+          "value": 1
+        },
+        "relation": "equal"
+      },
+      "assert": {
+        "left": {
+          "op": "difference",
+          "left": {
+            "fact": "b22-false-payee"
+          },
+          "right": {
+            "fact": "b22-open-payee"
+          }
+        },
+        "right": {
+          "fact": "b22-open-pending"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "migration-retains-cycle",
+      "package": "storage",
+      "requirement": "namespace-retention",
+      "purpose": "assessment",
+      "assumptions": "One UUPS migration with a fixed pair of ERC-7201 namespaces and an authorized operator.",
+      "limit": "One migration route and fixed namespace roots. Runtime state only.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "b22-policy-after"
+        },
+        "right": {
+          "fact": "b22-policy-before"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "migration-retains-limit",
+      "package": "storage",
+      "requirement": "namespace-retention",
+      "purpose": "assessment",
+      "assumptions": "One UUPS migration with a fixed pair of ERC-7201 namespaces and an authorized operator.",
+      "limit": "One migration route and fixed namespace roots. Runtime state only.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "b22-limit-after"
+        },
+        "right": {
+          "fact": "b22-limit-before"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "migration-retains-reserve",
+      "package": "storage",
+      "requirement": "namespace-retention",
+      "purpose": "assessment",
+      "assumptions": "One UUPS migration with a fixed pair of ERC-7201 namespaces and an authorized operator.",
+      "limit": "One migration route and fixed namespace roots. Runtime state only.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "b22-reserve-after"
+        },
+        "right": {
+          "fact": "b22-reserve-before"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "migration-retains-payable",
+      "package": "storage",
+      "requirement": "namespace-retention",
+      "purpose": "assessment",
+      "assumptions": "One UUPS migration with a fixed pair of ERC-7201 namespaces and an authorized operator.",
+      "limit": "One migration route and fixed namespace roots. Runtime state only.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "b22-payable-after"
+        },
+        "right": {
+          "fact": "b22-payable-before"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "migration-has-distinct-namespace-roots",
+      "package": "storage",
+      "requirement": "namespace-retention",
+      "purpose": "assessment",
+      "assumptions": "One UUPS migration with a fixed pair of ERC-7201 namespaces and an authorized operator.",
+      "limit": "One migration route and fixed namespace roots. Runtime state only.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "b22-distinct-roots"
+        },
+        "right": {
+          "unit": "status-code",
+          "value": 1
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "unauthorized-upgrade-preserves-boundary",
+      "package": "storage",
+      "requirement": "upgrade-authorized",
+      "purpose": "assessment",
+      "assumptions": "One UUPS migration with a fixed pair of ERC-7201 namespaces and an authorized operator.",
+      "limit": "One migration route and fixed namespace roots. Runtime state only.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "b22-unauthorized-upgrade"
+        },
+        "right": {
+          "unit": "status-code",
+          "value": 0
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "repeat-migration-rejected",
+      "package": "storage",
+      "requirement": "namespace-retention",
+      "purpose": "assessment",
+      "assumptions": "One UUPS migration with a fixed pair of ERC-7201 namespaces and an authorized operator.",
+      "limit": "One migration route and fixed namespace roots. Runtime state only.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "b22-repeat-migration"
+        },
+        "right": {
+          "unit": "status-code",
+          "value": 0
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "oz-deposit-preview-direction",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "oz24-deposit-preview"
+        },
+        "right": {
+          "fact": "oz24-deposit-minted"
+        },
+        "relation": "at_most"
+      }
+    },
+    {
+      "id": "oz-withdraw-preview-direction",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "oz24-withdraw-burned"
+        },
+        "right": {
+          "fact": "oz24-withdraw-preview"
+        },
+        "relation": "at_most"
+      }
+    },
+    {
+      "id": "oz-redeem-preview-direction",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "oz24-redeem-preview"
+        },
+        "right": {
+          "fact": "oz24-redeem-paid"
+        },
+        "relation": "at_most"
+      }
+    },
+    {
+      "id": "oz-deposit-mint-delta",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "difference",
+          "left": {
+            "fact": "oz24-shares-after-deposit"
+          },
+          "right": {
+            "fact": "oz24-shares-before-deposit"
+          }
+        },
+        "right": {
+          "fact": "oz24-deposit-minted"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "oz-deposit-asset-delta",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "difference",
+          "left": {
+            "fact": "oz24-assets-after-deposit"
+          },
+          "right": {
+            "fact": "oz24-assets-before-deposit"
+          }
+        },
+        "right": {
+          "unit": "oz-asset",
+          "value": 10
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "oz-withdraw-asset-delta",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "difference",
+          "left": {
+            "fact": "oz24-assets-before-withdraw"
+          },
+          "right": {
+            "fact": "oz24-assets-after-withdraw"
+          }
+        },
+        "right": {
+          "unit": "oz-asset",
+          "value": 10
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "oz-withdraw-share-delta",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "difference",
+          "left": {
+            "fact": "oz24-shares-before-withdraw"
+          },
+          "right": {
+            "fact": "oz24-shares-after-withdraw"
+          }
+        },
+        "right": {
+          "fact": "oz24-withdraw-burned"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "oz-redeem-asset-delta",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "difference",
+          "left": {
+            "fact": "oz24-assets-before-redeem"
+          },
+          "right": {
+            "fact": "oz24-assets-after-redeem"
+          }
+        },
+        "right": {
+          "fact": "oz24-redeem-paid"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "oz-redeem-share-delta",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "difference",
+          "left": {
+            "fact": "oz24-shares-before-redeem"
+          },
+          "right": {
+            "fact": "oz24-shares-after-redeem"
+          }
+        },
+        "right": {
+          "unit": "oz-share",
+          "value": 30
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "oz-deposit-rounding-reference",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "oz24-deposit-minted"
+        },
+        "right": {
+          "op": "floor",
+          "operand": {
+            "unit": "oz-share",
+            "value": 10100
+          },
+          "numerator": 1,
+          "denominator": 112
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "oz-withdraw-rounding-reference",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "oz24-withdraw-burned"
+        },
+        "right": {
+          "op": "ceil",
+          "operand": {
+            "unit": "oz-share",
+            "value": 11000
+          },
+          "numerator": 1,
+          "denominator": 122
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "oz-redeem-rounding-reference",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "oz24-redeem-paid"
+        },
+        "right": {
+          "op": "floor",
+          "operand": {
+            "unit": "oz-asset",
+            "value": 3360
+          },
+          "numerator": 1,
+          "denominator": 1009
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "solmate-deposit-preview-direction",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "sm24-deposit-preview"
+        },
+        "right": {
+          "fact": "sm24-deposit-minted"
+        },
+        "relation": "at_most"
+      }
+    },
+    {
+      "id": "solmate-withdraw-preview-direction",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "sm24-withdraw-burned"
+        },
+        "right": {
+          "fact": "sm24-withdraw-preview"
+        },
+        "relation": "at_most"
+      }
+    },
+    {
+      "id": "solmate-redeem-preview-direction",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "sm24-redeem-preview"
+        },
+        "right": {
+          "fact": "sm24-redeem-paid"
+        },
+        "relation": "at_most"
+      }
+    },
+    {
+      "id": "solmate-deposit-mint-delta",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "difference",
+          "left": {
+            "fact": "sm24-shares-after-deposit"
+          },
+          "right": {
+            "fact": "sm24-shares-before-deposit"
+          }
+        },
+        "right": {
+          "fact": "sm24-deposit-minted"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "solmate-deposit-asset-delta",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "difference",
+          "left": {
+            "fact": "sm24-assets-after-deposit"
+          },
+          "right": {
+            "fact": "sm24-assets-before-deposit"
+          }
+        },
+        "right": {
+          "unit": "solmate-asset",
+          "value": 10
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "solmate-withdraw-asset-delta",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "difference",
+          "left": {
+            "fact": "sm24-assets-before-withdraw"
+          },
+          "right": {
+            "fact": "sm24-assets-after-withdraw"
+          }
+        },
+        "right": {
+          "unit": "solmate-asset",
+          "value": 10
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "solmate-withdraw-share-delta",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "difference",
+          "left": {
+            "fact": "sm24-shares-before-withdraw"
+          },
+          "right": {
+            "fact": "sm24-shares-after-withdraw"
+          }
+        },
+        "right": {
+          "fact": "sm24-withdraw-burned"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "solmate-redeem-asset-delta",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "difference",
+          "left": {
+            "fact": "sm24-assets-before-redeem"
+          },
+          "right": {
+            "fact": "sm24-assets-after-redeem"
+          }
+        },
+        "right": {
+          "fact": "sm24-redeem-paid"
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "solmate-redeem-share-delta",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "op": "difference",
+          "left": {
+            "fact": "sm24-shares-before-redeem"
+          },
+          "right": {
+            "fact": "sm24-shares-after-redeem"
+          }
+        },
+        "right": {
+          "unit": "solmate-share",
+          "value": 3
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "solmate-deposit-rounding-reference",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "sm24-deposit-minted"
+        },
+        "right": {
+          "op": "floor",
+          "operand": {
+            "unit": "solmate-share",
+            "value": 1000
+          },
+          "numerator": 1,
+          "denominator": 111
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "solmate-withdraw-rounding-reference",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "sm24-withdraw-burned"
+        },
+        "right": {
+          "op": "ceil",
+          "operand": {
+            "unit": "solmate-share",
+            "value": 1090
+          },
+          "numerator": 1,
+          "denominator": 121
+        },
+        "relation": "equal"
+      }
+    },
+    {
+      "id": "solmate-redeem-rounding-reference",
+      "package": "vault",
+      "requirement": "vault-share-pricing",
+      "purpose": "assessment",
+      "assumptions": "An ordinary local token and the same transaction ordering between preview and execution. Each vault has its own share units and offset.",
+      "limit": "Two selected implementations, one donation and no fee-bearing transfers or external strategy debt.",
+      "when": null,
+      "assert": {
+        "left": {
+          "fact": "sm24-redeem-paid"
+        },
+        "right": {
+          "op": "floor",
+          "operand": {
+            "unit": "solmate-asset",
+            "value": 333
+          },
+          "numerator": 1,
+          "denominator": 99
+        },
+        "relation": "equal"
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema": 6,
+  "checks": [
+    {
+      "property": "F17-PRIMARY-CAP",
+      "symbol": "cap",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "A price of 3 for 100 accepted base units values collateral at 300, and 60 percent admits 180 quote units.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F17-INITIAL-DEBT",
+      "symbol": "borrow",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "The first approved draw posts exactly 120 quote units.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F17-OVER-CAP-REJECTED",
+      "symbol": "borrow",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "A draw of 61 cannot be added to debt of 120 when the cap is 180.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F17-REJECTED-DEBT-PRESERVED",
+      "symbol": "debt",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "Rejected issuance preserves the previously recorded debt.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F17-NO-ELIGIBLE-QUOTE",
+      "symbol": "borrow",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "A stale primary and wrong-denomination backup cannot authorize a draw.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F17-UNAVAILABLE-DEBT-PRESERVED",
+      "symbol": "debt",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "No additional debt is posted when both quotes are ineligible.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F17-FALLBACK-CAP",
+      "symbol": "cap",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "Fresh fallback valuation of 280 at the same denomination gives an exact cap of 168.",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F17-FALLBACK-DRAW",
+      "symbol": "borrow",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "The eligible fallback permits a draw at the remaining cap of 48.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "F17-FALLBACK-DEBT",
+      "symbol": "debt",
+      "requirement": "quote-backed-credit-atomicity",
+      "assumptions": "The admitted fallback draw reconciles exactly to 168.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Fixed single-user synthetic quote and issuance fixture. Quote, credit and rejection bounds are documented in the admitted README."
+  ]
+}

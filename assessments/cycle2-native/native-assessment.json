@@ -1,0 +1,118 @@
+{
+  "cases": [
+    {
+      "commit": true,
+      "id": "reserve-payout",
+      "opening": [
+        90,
+        10,
+        0
+      ],
+      "postings": [
+        [
+          0,
+          1,
+          25
+        ],
+        [
+          1,
+          2,
+          7
+        ]
+      ]
+    },
+    {
+      "commit": true,
+      "id": "rejected-prefix",
+      "opening": [
+        12,
+        4,
+        1
+      ],
+      "postings": [
+        [
+          0,
+          1,
+          6
+        ],
+        [
+          2,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "commit": false,
+      "id": "cancelled-batch",
+      "opening": [
+        32,
+        7,
+        2
+      ],
+      "postings": [
+        [
+          0,
+          2,
+          11
+        ]
+      ]
+    },
+    {
+      "commit": true,
+      "id": "overflow-prefix",
+      "opening": [
+        3,
+        18446744073709551614,
+        0
+      ],
+      "postings": [
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "commit": true,
+      "id": "bad-account",
+      "opening": [
+        8,
+        5,
+        3
+      ],
+      "postings": [
+        [
+          0,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "commit": true,
+      "id": "success-boundary",
+      "opening": [
+        2,
+        18446744073709551614,
+        0
+      ],
+      "postings": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ]
+    }
+  ],
+  "schema": 1,
+  "unit": "reserve-unit",
+  "wire_format": "three-account-u64"
+}

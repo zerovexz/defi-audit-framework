@@ -1,0 +1,88 @@
+{
+  "schema": 4,
+  "checks": [
+    {
+      "property": "D16-INITIAL-ACCEPT",
+      "symbol": "update",
+      "requirement": "domain-epoch-rotation",
+      "assumptions": "The current epoch and first nonce from the active fixture signer authorize a configuration change.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "D16-CONSUMED-NONCE",
+      "symbol": "update",
+      "requirement": "domain-epoch-rotation",
+      "assumptions": "A consumed nonce cannot authorize another change.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "D16-ROTATION-ROLE",
+      "symbol": "rotate",
+      "requirement": "domain-epoch-rotation",
+      "assumptions": "A separate unprivileged participant cannot rotate the signer.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "D16-INCREMENT-EPOCH",
+      "symbol": "epoch",
+      "requirement": "domain-epoch-rotation",
+      "assumptions": "Authorized key rotation advances the signed epoch from one to two.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "D16-STALE-EPOCH",
+      "symbol": "update",
+      "requirement": "domain-epoch-rotation",
+      "assumptions": "The new signer must use the current epoch.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "D16-INACTIVE-SIGNER",
+      "symbol": "update",
+      "requirement": "domain-epoch-rotation",
+      "assumptions": "The previous signer cannot authorize an update for the new epoch.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "D16-NONCE-PRESERVED",
+      "symbol": "nextNonce",
+      "requirement": "domain-epoch-rotation",
+      "assumptions": "Rejected messages leave the next nonce unchanged.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "D16-CONFIG-PRESERVED",
+      "symbol": "setting",
+      "requirement": "domain-epoch-rotation",
+      "assumptions": "Rejected messages leave the previously authorized setting in place.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "D16-CURRENT-ACCEPT",
+      "symbol": "update",
+      "requirement": "domain-epoch-rotation",
+      "assumptions": "The new signer can authorize the first change in the current epoch.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "D16-APPLIED-CONFIG",
+      "symbol": "setting",
+      "requirement": "domain-epoch-rotation",
+      "assumptions": "The approved second-epoch setting is stored.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Scope is limited to declared project-owned local inputs and policies. See the approved README for assumptions and limits."
+  ]
+}

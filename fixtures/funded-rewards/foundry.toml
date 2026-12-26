@@ -1,0 +1,5 @@
+[profile.default]
+src = "contracts"
+test = "checks"
+solc = "0.8.30"
+libs = []

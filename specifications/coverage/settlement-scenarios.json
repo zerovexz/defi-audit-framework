@@ -1,0 +1,68 @@
+{
+  "assertion_plan": {
+    "path": "specifications/assurance/offline-settlement.json",
+    "sha256": "d41b9d8b63dfb9be2c26c3dc3646b29657f3dd15c87a76d674632d66bb07ae03"
+  },
+  "description": "Reviewed scenario roles for offline-settlement.",
+  "obligations": {
+    "debt-waterfall": {
+      "requirement": "composition-accounting",
+      "roles": {
+        "balanced": [
+          "balanced-covered",
+          "balanced-unpaid",
+          "balanced-surplus"
+        ],
+        "collateral-surplus": [
+          "regular-covered",
+          "regular-unpaid",
+          "regular-surplus"
+        ],
+        "debt-shortfall": [
+          "shortfall-covered",
+          "shortfall-unpaid",
+          "shortfall-surplus"
+        ]
+      },
+      "scope": "Measured both sides of the covered-debt boundary and exact coverage."
+    },
+    "individual-entitlements": {
+      "requirement": "composition-accounting",
+      "roles": {
+        "exact-partition": [
+          "balanced-residual",
+          "balanced-pool-reconciles"
+        ],
+        "regular": [
+          "regular-share-a",
+          "regular-share-b",
+          "regular-share-c",
+          "regular-residual"
+        ],
+        "zero-weight": [
+          "shortfall-share-a",
+          "shortfall-share-b",
+          "shortfall-share-c"
+        ]
+      },
+      "scope": "Measured participant slots and residual under the supplied weights."
+    },
+    "repayment-rounding": {
+      "requirement": "composition-accounting",
+      "roles": {
+        "round-up": [
+          "regular-minimum-due",
+          "shortfall-minimum-due"
+        ],
+        "whole": [
+          "balanced-minimum-due"
+        ],
+        "zero": [
+          "zero-minimum-due"
+        ]
+      },
+      "scope": "Measured minimum due at fractional, whole and zero fee inputs."
+    }
+  },
+  "schema": 1
+}

@@ -1,0 +1,400 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "property": "ASTRA-U1-OUT",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The fixture checks the declared local withdrawal status."
+    },
+    {
+      "property": "ASTRA-U1-BUFFER",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "liquid",
+      "assumptions": "Custody equals the outstanding share supply less term custody."
+    },
+    {
+      "property": "ASTRA-U1-TERM",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "term",
+      "assumptions": "Term custody equals the outstanding share supply less liquid custody."
+    },
+    {
+      "property": "ASTRA-U1-A-CASH",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The first depositor starts with 60 units and receives only their own withdrawals."
+    },
+    {
+      "property": "ASTRA-U1-B-CASH",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The second depositor starts with 40 units and receives only their own withdrawals."
+    },
+    {
+      "property": "ASTRA-U1-A-SHARES",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "shares",
+      "assumptions": "Paid cash reduces the first depositor's one-to-one claim."
+    },
+    {
+      "property": "ASTRA-U1-B-SHARES",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "shares",
+      "assumptions": "Paid cash reduces the second depositor's one-to-one claim."
+    },
+    {
+      "property": "ASTRA-U1-SUPPLY",
+      "operator": "sum",
+      "origin": "benchmark_specification",
+      "symbol": "totalShares",
+      "assumptions": "Only the two fixture depositors own shares."
+    },
+    {
+      "property": "ASTRA-U2-OUT",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The fixture checks the declared local withdrawal status."
+    },
+    {
+      "property": "ASTRA-U2-BUFFER",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "liquid",
+      "assumptions": "Custody equals the outstanding share supply less term custody."
+    },
+    {
+      "property": "ASTRA-U2-TERM",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "term",
+      "assumptions": "Term custody equals the outstanding share supply less liquid custody."
+    },
+    {
+      "property": "ASTRA-U2-A-CASH",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The first depositor starts with 60 units and receives only their own withdrawals."
+    },
+    {
+      "property": "ASTRA-U2-B-CASH",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The second depositor starts with 40 units and receives only their own withdrawals."
+    },
+    {
+      "property": "ASTRA-U2-A-SHARES",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "shares",
+      "assumptions": "Paid cash reduces the first depositor's one-to-one claim."
+    },
+    {
+      "property": "ASTRA-U2-B-SHARES",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "shares",
+      "assumptions": "Paid cash reduces the second depositor's one-to-one claim."
+    },
+    {
+      "property": "ASTRA-U2-SUPPLY",
+      "operator": "sum",
+      "origin": "benchmark_specification",
+      "symbol": "totalShares",
+      "assumptions": "Only the two fixture depositors own shares."
+    },
+    {
+      "property": "ASTRA-U3-OUT",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The fixture checks the declared local withdrawal status."
+    },
+    {
+      "property": "ASTRA-U3-BUFFER",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "liquid",
+      "assumptions": "Custody equals the outstanding share supply less term custody."
+    },
+    {
+      "property": "ASTRA-U3-TERM",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "term",
+      "assumptions": "Term custody equals the outstanding share supply less liquid custody."
+    },
+    {
+      "property": "ASTRA-U3-A-CASH",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The first depositor starts with 60 units and receives only their own withdrawals."
+    },
+    {
+      "property": "ASTRA-U3-B-CASH",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The second depositor starts with 40 units and receives only their own withdrawals."
+    },
+    {
+      "property": "ASTRA-U3-A-SHARES",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "shares",
+      "assumptions": "Paid cash reduces the first depositor's one-to-one claim."
+    },
+    {
+      "property": "ASTRA-U3-B-SHARES",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "shares",
+      "assumptions": "Paid cash reduces the second depositor's one-to-one claim."
+    },
+    {
+      "property": "ASTRA-U3-SUPPLY",
+      "operator": "sum",
+      "origin": "benchmark_specification",
+      "symbol": "totalShares",
+      "assumptions": "Only the two fixture depositors own shares."
+    },
+    {
+      "property": "ASTRA-U4-OUT",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The fixture checks the declared local withdrawal status."
+    },
+    {
+      "property": "ASTRA-U4-BUFFER",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "liquid",
+      "assumptions": "Custody equals the outstanding share supply less term custody."
+    },
+    {
+      "property": "ASTRA-U4-TERM",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "term",
+      "assumptions": "Term custody equals the outstanding share supply less liquid custody."
+    },
+    {
+      "property": "ASTRA-U4-A-CASH",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The first depositor starts with 60 units and receives only their own withdrawals."
+    },
+    {
+      "property": "ASTRA-U4-B-CASH",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The second depositor starts with 40 units and receives only their own withdrawals."
+    },
+    {
+      "property": "ASTRA-U4-A-SHARES",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "shares",
+      "assumptions": "Paid cash reduces the first depositor's one-to-one claim."
+    },
+    {
+      "property": "ASTRA-U4-B-SHARES",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "shares",
+      "assumptions": "Paid cash reduces the second depositor's one-to-one claim."
+    },
+    {
+      "property": "ASTRA-U4-SUPPLY",
+      "operator": "sum",
+      "origin": "benchmark_specification",
+      "symbol": "totalShares",
+      "assumptions": "Only the two fixture depositors own shares."
+    },
+    {
+      "property": "ASTRA-U5-OUT",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The fixture checks the declared local withdrawal status."
+    },
+    {
+      "property": "ASTRA-U5-BUFFER",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "liquid",
+      "assumptions": "Custody equals the outstanding share supply less term custody."
+    },
+    {
+      "property": "ASTRA-U5-TERM",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "term",
+      "assumptions": "Term custody equals the outstanding share supply less liquid custody."
+    },
+    {
+      "property": "ASTRA-U5-A-CASH",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The first depositor starts with 60 units and receives only their own withdrawals."
+    },
+    {
+      "property": "ASTRA-U5-B-CASH",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The second depositor starts with 40 units and receives only their own withdrawals."
+    },
+    {
+      "property": "ASTRA-U5-A-SHARES",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "shares",
+      "assumptions": "Paid cash reduces the first depositor's one-to-one claim."
+    },
+    {
+      "property": "ASTRA-U5-B-SHARES",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "shares",
+      "assumptions": "Paid cash reduces the second depositor's one-to-one claim."
+    },
+    {
+      "property": "ASTRA-U5-SUPPLY",
+      "operator": "sum",
+      "origin": "benchmark_specification",
+      "symbol": "totalShares",
+      "assumptions": "Only the two fixture depositors own shares."
+    },
+    {
+      "property": "ASTRA-U6-OUT",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The fixture checks the declared local withdrawal status."
+    },
+    {
+      "property": "ASTRA-U6-BUFFER",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "liquid",
+      "assumptions": "Custody equals the outstanding share supply less term custody."
+    },
+    {
+      "property": "ASTRA-U6-TERM",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "term",
+      "assumptions": "Term custody equals the outstanding share supply less liquid custody."
+    },
+    {
+      "property": "ASTRA-U6-A-CASH",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The first depositor starts with 60 units and receives only their own withdrawals."
+    },
+    {
+      "property": "ASTRA-U6-B-CASH",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The second depositor starts with 40 units and receives only their own withdrawals."
+    },
+    {
+      "property": "ASTRA-U6-A-SHARES",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "shares",
+      "assumptions": "Paid cash reduces the first depositor's one-to-one claim."
+    },
+    {
+      "property": "ASTRA-U6-B-SHARES",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "shares",
+      "assumptions": "Paid cash reduces the second depositor's one-to-one claim."
+    },
+    {
+      "property": "ASTRA-U6-SUPPLY",
+      "operator": "sum",
+      "origin": "benchmark_specification",
+      "symbol": "totalShares",
+      "assumptions": "Only the two fixture depositors own shares."
+    },
+    {
+      "property": "ASTRA-U7-OUT",
+      "operator": "equal",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The fixture checks the declared local withdrawal status."
+    },
+    {
+      "property": "ASTRA-U7-BUFFER",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "liquid",
+      "assumptions": "Custody equals the outstanding share supply less term custody."
+    },
+    {
+      "property": "ASTRA-U7-TERM",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "term",
+      "assumptions": "Term custody equals the outstanding share supply less liquid custody."
+    },
+    {
+      "property": "ASTRA-U7-A-CASH",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The first depositor starts with 60 units and receives only their own withdrawals."
+    },
+    {
+      "property": "ASTRA-U7-B-CASH",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "redeem",
+      "assumptions": "The second depositor starts with 40 units and receives only their own withdrawals."
+    },
+    {
+      "property": "ASTRA-U7-A-SHARES",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "shares",
+      "assumptions": "Paid cash reduces the first depositor's one-to-one claim."
+    },
+    {
+      "property": "ASTRA-U7-B-SHARES",
+      "operator": "difference",
+      "origin": "benchmark_specification",
+      "symbol": "shares",
+      "assumptions": "Paid cash reduces the second depositor's one-to-one claim."
+    },
+    {
+      "property": "ASTRA-U7-SUPPLY",
+      "operator": "sum",
+      "origin": "benchmark_specification",
+      "symbol": "totalShares",
+      "assumptions": "Only the two fixture depositors own shares."
+    }
+  ],
+  "limitations": [
+    "Uses fixed project-owned actors, test ERC20 and clock. No losses, rebasing, fees, yield, dynamic valuation or arbitrary public chain execution."
+  ]
+}

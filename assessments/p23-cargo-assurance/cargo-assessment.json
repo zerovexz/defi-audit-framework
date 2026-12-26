@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "toolchain": "1.92.0",
+  "files": {
+    "Cargo.toml": "12d74d68511410f75d6f757f33231ac2bd82ec44c57f6985e953f4422fa1f21e",
+    "Cargo.lock": "321828d6a3df10b4b61e64091cf9a93db816e0d71121c31e2c72734205b5e23d",
+    "amounts/Cargo.toml": "52aa71dd3029cbdf70f47c380a6f6ea3da77c581121b539bc2178da05fdcb0af",
+    "amounts/src/lib.rs": "535b43ca84ab4aebfce105e813422bea946e82282c7164bd3eef30ecce594f3d",
+    "credit-assurance/Cargo.toml": "54c8fbe48145a285a6fdab38fb9aaf58e61dcdf8a065744d54f1095e7a991069",
+    "credit-assurance/src/lib.rs": "69768372fd9723c1f3d367c52036e7b8800b291afd7e6001e59b3a505ec530e5",
+    "README.md": "0a6a8a94ce8fa37342cfa39e2ff0b1ed83cf4f0b8d5b80a4afc035b78464fb2c"
+  }
+}

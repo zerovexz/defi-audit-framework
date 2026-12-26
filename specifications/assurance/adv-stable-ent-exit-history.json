@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "committed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Ordinary token allowance fails on the second pull.",
+      "id": "rollback-rejected",
+      "limit": "Finite owned token fixture.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    }
+  ],
+  "description": "Independent failed-pull policy projection.",
+  "packages": {
+    "pool": {
+      "input_sha256": "e99742f08d5ac035650d3c0e8669764a4f49284bd6b6b8a7cedc4f71071f89de",
+      "manifest_sha256": "1668d99bd7c4d7f02815f59214e11973013a9c3779afa357d9e4e31c24930225",
+      "measurements": {
+        "committed": {
+          "origin": "independent_reference",
+          "property": "ENT-ROLLBACK",
+          "unit": "status"
+        }
+      },
+      "project": "adv-stable-ent-exit-history",
+      "route": "solidity"
+    }
+  },
+  "schema": 2
+}

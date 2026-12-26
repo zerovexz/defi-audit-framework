@@ -1,0 +1,689 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "registered-mark"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 9
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "registered-mark",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "oracle-source-validation",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "registered-round"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "count",
+          "value": 1
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "registered-round",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "oracle-source-validation",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "record-ok"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "record-ok",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "oracle-source-validation",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recorded-mark"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 9
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "recorded-mark",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "oracle-source-validation",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "recorded-round"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "count",
+          "value": 1
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "recorded-round",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "oracle-source-validation",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "other-rejected"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "other-rejected",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "oracle-source-validation",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "other-mark"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 9
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "other-mark",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "oracle-source-validation",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "other-round"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "count",
+          "value": 1
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "other-round",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "oracle-source-validation",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "fund-ok"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "fund-ok",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "fund-margin"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 17
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "fund-margin",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "fund-reserve"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 103
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "fund-reserve",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "round-rejected"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "round-rejected",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "oracle-source-validation",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "kept-margin"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 17
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "kept-margin",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "kept-reserve"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 103
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "kept-reserve",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "kept-credit"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "kept-credit",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "close-ok"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "close-ok",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-reserve"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 107
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "closed-reserve",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closed-margin"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "closed-margin",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "paid-trader"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 11
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "paid-trader",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "paid-keeper"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 2
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "paid-keeper",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "other-keeper"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "other-keeper",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "keeper-total"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 2
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "keeper-total",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "position-closed"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "position-closed",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "registered-mark"
+        },
+        "relation": "equal",
+        "right": {
+          "fact": "recorded-mark"
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "mark-matches-registry",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "oracle-source-validation",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "registered-round"
+        },
+        "relation": "equal",
+        "right": {
+          "fact": "recorded-round"
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "round-matches-registry",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "oracle-source-validation",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "fund-reserve"
+        },
+        "relation": "equal",
+        "right": {
+          "fact": "kept-reserve"
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "bad-round-cash-rollback",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "keeper-total"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "fact": "paid-keeper"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "other-keeper"
+          }
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "keeper-attribution",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "fact": "closed-margin"
+            },
+            "op": "sum",
+            "right": {
+              "fact": "closed-reserve"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "left": {
+              "fact": "paid-trader"
+            },
+            "op": "sum",
+            "right": {
+              "left": {
+                "fact": "paid-keeper"
+              },
+              "op": "sum",
+              "right": {
+                "fact": "other-keeper"
+              }
+            }
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 120
+        }
+      },
+      "assumptions": "One fixed losing long position with local registered quote contract and fixed keeper slots.",
+      "id": "close-conserved",
+      "limit": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "signed-accounting",
+      "when": null
+    }
+  ],
+  "description": "Synthetic reference provenance, funding, loss realization and per-recipient keeper credit.",
+  "packages": {
+    "package": {
+      "input_sha256": "66db1c999370461e88a73d177093268552d382470ac7a79ef4a163efd73a0cd5",
+      "manifest_sha256": "b2ba8b3744507a36480cedcca348e80ff93ace6d632bdeb77f8fbfdb2c11d4b3",
+      "measurements": {
+        "close-ok": {
+          "origin": "independent_reference",
+          "property": "OBS-16",
+          "unit": "status"
+        },
+        "closed-margin": {
+          "origin": "independent_reference",
+          "property": "OBS-18",
+          "unit": "cash-unit"
+        },
+        "closed-reserve": {
+          "origin": "independent_reference",
+          "property": "OBS-17",
+          "unit": "cash-unit"
+        },
+        "fund-margin": {
+          "origin": "independent_reference",
+          "property": "OBS-10",
+          "unit": "cash-unit"
+        },
+        "fund-ok": {
+          "origin": "independent_reference",
+          "property": "OBS-09",
+          "unit": "status"
+        },
+        "fund-reserve": {
+          "origin": "independent_reference",
+          "property": "OBS-11",
+          "unit": "cash-unit"
+        },
+        "keeper-total": {
+          "origin": "independent_reference",
+          "property": "OBS-22",
+          "unit": "cash-unit"
+        },
+        "kept-credit": {
+          "origin": "independent_reference",
+          "property": "OBS-15",
+          "unit": "cash-unit"
+        },
+        "kept-margin": {
+          "origin": "independent_reference",
+          "property": "OBS-13",
+          "unit": "cash-unit"
+        },
+        "kept-reserve": {
+          "origin": "independent_reference",
+          "property": "OBS-14",
+          "unit": "cash-unit"
+        },
+        "other-keeper": {
+          "origin": "independent_reference",
+          "property": "OBS-21",
+          "unit": "cash-unit"
+        },
+        "other-mark": {
+          "origin": "independent_reference",
+          "property": "OBS-07",
+          "unit": "quote-unit"
+        },
+        "other-rejected": {
+          "origin": "independent_reference",
+          "property": "OBS-06",
+          "unit": "status"
+        },
+        "other-round": {
+          "origin": "independent_reference",
+          "property": "OBS-08",
+          "unit": "count"
+        },
+        "paid-keeper": {
+          "origin": "independent_reference",
+          "property": "OBS-20",
+          "unit": "cash-unit"
+        },
+        "paid-trader": {
+          "origin": "independent_reference",
+          "property": "OBS-19",
+          "unit": "cash-unit"
+        },
+        "position-closed": {
+          "origin": "independent_reference",
+          "property": "OBS-23",
+          "unit": "status"
+        },
+        "record-ok": {
+          "origin": "independent_reference",
+          "property": "OBS-03",
+          "unit": "status"
+        },
+        "recorded-mark": {
+          "origin": "independent_reference",
+          "property": "OBS-04",
+          "unit": "quote-unit"
+        },
+        "recorded-round": {
+          "origin": "independent_reference",
+          "property": "OBS-05",
+          "unit": "count"
+        },
+        "registered-mark": {
+          "origin": "independent_reference",
+          "property": "OBS-01",
+          "unit": "quote-unit"
+        },
+        "registered-round": {
+          "origin": "independent_reference",
+          "property": "OBS-02",
+          "unit": "count"
+        },
+        "round-rejected": {
+          "origin": "independent_reference",
+          "property": "OBS-12",
+          "unit": "status"
+        }
+      },
+      "project": "fresh-perpetual",
+      "route": "solidity"
+    }
+  },
+  "schema": 2
+}

@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/adv-bridge-finality-clean.json",
+    "sha256": "dbed11865850dbf39c55dd61d8d27f8b755c78a3d4016ebee10cd764ba318646"
+  },
+  "description": "Approved isolated two-book educational bridge.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "5f7cc211cbbc542301484c26b07b3c9c8cd76ae612446adbcb8e9a98b1a7c388",
+      "mode": "execute",
+      "source": "assessments/adv-bridge-finality-clean"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Real chains, proof authentication, external assets, network liveness, durable process state and postfinal reorganization."
+  ]
+}

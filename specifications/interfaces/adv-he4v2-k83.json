@@ -1,0 +1,1452 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "m01"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m01",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m02"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 100
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m02",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m03"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m03",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m04"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m04",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m05"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m05",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m06"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m06",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m07"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m07",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m08"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 60
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m08",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m09"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 110
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m09",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m10"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m10",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m11"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 40
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m11",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m12"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m12",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m13"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m13",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m14"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 60
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m14",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m15"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 110
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m15",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m16"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 45
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m16",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m17"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 65
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m17",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m18"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m18",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m19"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m19",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m20"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 120
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m20",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m21"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 50
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m21",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m22"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 45
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m22",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m23"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m23",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m24"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m24",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m25"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m25",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m26"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 120
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m26",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m27"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 50
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m27",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m28"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 45
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m28",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m29"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m29",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m30"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m30",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m31"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 50
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m31",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m32"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 120
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m32",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m33"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m33",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m34"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 25
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m34",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m35"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m35",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m36"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m36",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m37"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 50
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m37",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m38"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 120
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m38",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m39"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m39",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m40"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m40",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m41"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m41",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m42"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m42",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m43"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 80
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m43",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m44"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 120
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m44",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m45"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m45",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m46"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m46",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m47"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m47",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m48"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m48",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m49"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 80
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m49",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m50"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 120
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m50",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m51"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m51",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m52"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m52",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m53"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m53",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m54"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m54",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m55"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 80
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m55",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m56"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 120
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m56",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m57"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m57",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m58"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m58",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m59"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "model-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m59",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "m60"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit two-participant escrow policy; finite internal units.",
+      "id": "m60",
+      "limit": "Ten independently selected operations; not universal verification.",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    }
+  ],
+  "description": "Full per-user states and actual acceptance against independent policy.",
+  "measurements": {
+    "m01": {
+      "origin": "independent_reference",
+      "property": "HE4-01",
+      "unit": "model-unit"
+    },
+    "m02": {
+      "origin": "independent_reference",
+      "property": "HE4-02",
+      "unit": "model-unit"
+    },
+    "m03": {
+      "origin": "independent_reference",
+      "property": "HE4-03",
+      "unit": "model-unit"
+    },
+    "m04": {
+      "origin": "independent_reference",
+      "property": "HE4-04",
+      "unit": "model-unit"
+    },
+    "m05": {
+      "origin": "independent_reference",
+      "property": "HE4-05",
+      "unit": "model-unit"
+    },
+    "m06": {
+      "origin": "independent_reference",
+      "property": "HE4-06",
+      "unit": "status"
+    },
+    "m07": {
+      "origin": "independent_reference",
+      "property": "HE4-07",
+      "unit": "model-unit"
+    },
+    "m08": {
+      "origin": "independent_reference",
+      "property": "HE4-08",
+      "unit": "model-unit"
+    },
+    "m09": {
+      "origin": "independent_reference",
+      "property": "HE4-09",
+      "unit": "model-unit"
+    },
+    "m10": {
+      "origin": "independent_reference",
+      "property": "HE4-10",
+      "unit": "model-unit"
+    },
+    "m11": {
+      "origin": "independent_reference",
+      "property": "HE4-11",
+      "unit": "model-unit"
+    },
+    "m12": {
+      "origin": "independent_reference",
+      "property": "HE4-12",
+      "unit": "status"
+    },
+    "m13": {
+      "origin": "independent_reference",
+      "property": "HE4-13",
+      "unit": "model-unit"
+    },
+    "m14": {
+      "origin": "independent_reference",
+      "property": "HE4-14",
+      "unit": "model-unit"
+    },
+    "m15": {
+      "origin": "independent_reference",
+      "property": "HE4-15",
+      "unit": "model-unit"
+    },
+    "m16": {
+      "origin": "independent_reference",
+      "property": "HE4-16",
+      "unit": "model-unit"
+    },
+    "m17": {
+      "origin": "independent_reference",
+      "property": "HE4-17",
+      "unit": "model-unit"
+    },
+    "m18": {
+      "origin": "independent_reference",
+      "property": "HE4-18",
+      "unit": "status"
+    },
+    "m19": {
+      "origin": "independent_reference",
+      "property": "HE4-19",
+      "unit": "model-unit"
+    },
+    "m20": {
+      "origin": "independent_reference",
+      "property": "HE4-20",
+      "unit": "model-unit"
+    },
+    "m21": {
+      "origin": "independent_reference",
+      "property": "HE4-21",
+      "unit": "model-unit"
+    },
+    "m22": {
+      "origin": "independent_reference",
+      "property": "HE4-22",
+      "unit": "model-unit"
+    },
+    "m23": {
+      "origin": "independent_reference",
+      "property": "HE4-23",
+      "unit": "model-unit"
+    },
+    "m24": {
+      "origin": "independent_reference",
+      "property": "HE4-24",
+      "unit": "status"
+    },
+    "m25": {
+      "origin": "independent_reference",
+      "property": "HE4-25",
+      "unit": "model-unit"
+    },
+    "m26": {
+      "origin": "independent_reference",
+      "property": "HE4-26",
+      "unit": "model-unit"
+    },
+    "m27": {
+      "origin": "independent_reference",
+      "property": "HE4-27",
+      "unit": "model-unit"
+    },
+    "m28": {
+      "origin": "independent_reference",
+      "property": "HE4-28",
+      "unit": "model-unit"
+    },
+    "m29": {
+      "origin": "independent_reference",
+      "property": "HE4-29",
+      "unit": "model-unit"
+    },
+    "m30": {
+      "origin": "independent_reference",
+      "property": "HE4-30",
+      "unit": "status"
+    },
+    "m31": {
+      "origin": "independent_reference",
+      "property": "HE4-31",
+      "unit": "model-unit"
+    },
+    "m32": {
+      "origin": "independent_reference",
+      "property": "HE4-32",
+      "unit": "model-unit"
+    },
+    "m33": {
+      "origin": "independent_reference",
+      "property": "HE4-33",
+      "unit": "model-unit"
+    },
+    "m34": {
+      "origin": "independent_reference",
+      "property": "HE4-34",
+      "unit": "model-unit"
+    },
+    "m35": {
+      "origin": "independent_reference",
+      "property": "HE4-35",
+      "unit": "model-unit"
+    },
+    "m36": {
+      "origin": "independent_reference",
+      "property": "HE4-36",
+      "unit": "status"
+    },
+    "m37": {
+      "origin": "independent_reference",
+      "property": "HE4-37",
+      "unit": "model-unit"
+    },
+    "m38": {
+      "origin": "independent_reference",
+      "property": "HE4-38",
+      "unit": "model-unit"
+    },
+    "m39": {
+      "origin": "independent_reference",
+      "property": "HE4-39",
+      "unit": "model-unit"
+    },
+    "m40": {
+      "origin": "independent_reference",
+      "property": "HE4-40",
+      "unit": "model-unit"
+    },
+    "m41": {
+      "origin": "independent_reference",
+      "property": "HE4-41",
+      "unit": "model-unit"
+    },
+    "m42": {
+      "origin": "independent_reference",
+      "property": "HE4-42",
+      "unit": "status"
+    },
+    "m43": {
+      "origin": "independent_reference",
+      "property": "HE4-43",
+      "unit": "model-unit"
+    },
+    "m44": {
+      "origin": "independent_reference",
+      "property": "HE4-44",
+      "unit": "model-unit"
+    },
+    "m45": {
+      "origin": "independent_reference",
+      "property": "HE4-45",
+      "unit": "model-unit"
+    },
+    "m46": {
+      "origin": "independent_reference",
+      "property": "HE4-46",
+      "unit": "model-unit"
+    },
+    "m47": {
+      "origin": "independent_reference",
+      "property": "HE4-47",
+      "unit": "model-unit"
+    },
+    "m48": {
+      "origin": "independent_reference",
+      "property": "HE4-48",
+      "unit": "status"
+    },
+    "m49": {
+      "origin": "independent_reference",
+      "property": "HE4-49",
+      "unit": "model-unit"
+    },
+    "m50": {
+      "origin": "independent_reference",
+      "property": "HE4-50",
+      "unit": "model-unit"
+    },
+    "m51": {
+      "origin": "independent_reference",
+      "property": "HE4-51",
+      "unit": "model-unit"
+    },
+    "m52": {
+      "origin": "independent_reference",
+      "property": "HE4-52",
+      "unit": "model-unit"
+    },
+    "m53": {
+      "origin": "independent_reference",
+      "property": "HE4-53",
+      "unit": "model-unit"
+    },
+    "m54": {
+      "origin": "independent_reference",
+      "property": "HE4-54",
+      "unit": "status"
+    },
+    "m55": {
+      "origin": "independent_reference",
+      "property": "HE4-55",
+      "unit": "model-unit"
+    },
+    "m56": {
+      "origin": "independent_reference",
+      "property": "HE4-56",
+      "unit": "model-unit"
+    },
+    "m57": {
+      "origin": "independent_reference",
+      "property": "HE4-57",
+      "unit": "model-unit"
+    },
+    "m58": {
+      "origin": "independent_reference",
+      "property": "HE4-58",
+      "unit": "model-unit"
+    },
+    "m59": {
+      "origin": "independent_reference",
+      "property": "HE4-59",
+      "unit": "model-unit"
+    },
+    "m60": {
+      "origin": "independent_reference",
+      "property": "HE4-60",
+      "unit": "status"
+    }
+  },
+  "provenance": "Policy reference frozen before implementation execution.",
+  "recording_order": [
+    "m01",
+    "m02",
+    "m03",
+    "m04",
+    "m05",
+    "m06",
+    "m07",
+    "m08",
+    "m09",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23",
+    "m24",
+    "m25",
+    "m26",
+    "m27",
+    "m28",
+    "m29",
+    "m30",
+    "m31",
+    "m32",
+    "m33",
+    "m34",
+    "m35",
+    "m36",
+    "m37",
+    "m38",
+    "m39",
+    "m40",
+    "m41",
+    "m42",
+    "m43",
+    "m44",
+    "m45",
+    "m46",
+    "m47",
+    "m48",
+    "m49",
+    "m50",
+    "m51",
+    "m52",
+    "m53",
+    "m54",
+    "m55",
+    "m56",
+    "m57",
+    "m58",
+    "m59",
+    "m60"
+  ],
+  "route": "solidity",
+  "schema": 1
+}

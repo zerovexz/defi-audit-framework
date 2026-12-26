@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "fixture_manifest_sha256": "8afdbb3a89bd329c9eaa573371af29cee7b2ff729c6bce1c6b2878a59fde1602",
+  "facts": {
+    "POLICY-BEFORE": "7",
+    "LIMIT-BEFORE": "40",
+    "RESERVE-BEFORE": "200",
+    "PAYABLE-BEFORE": "55",
+    "UNAUTHORIZED-UPGRADE": "0",
+    "POLICY-AFTER": "7",
+    "LIMIT-AFTER": "40",
+    "FLOOR-AFTER": "3",
+    "RESERVE-AFTER": "200",
+    "PAYABLE-AFTER": "55",
+    "REPEAT-MIGRATION": "0",
+    "PAYABLE-AFTER-WRITE": "43",
+    "POLICY-AFTER-WRITE": "1020847100762815391127993585243686699015",
+    "BALANCE-WORD": "14632141777600353928925108119566033092808",
+    "DISTINCT-ROOTS": "1"
+  },
+  "layout": {
+    "candidate": true,
+    "negative_control": false
+  },
+  "source": "Two namespaces, independently fixed openings and unsigned shift-and-add packing of the reviewed storage words."
+}

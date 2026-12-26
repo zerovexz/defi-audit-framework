@@ -1,0 +1,58 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/phase25-multisource.json",
+    "sha256": "c173b11eef258288e4a5fd01d968bd46ec9bf1d93bf2361d8fd2b29e74a5fa34"
+  },
+  "description": "Existing approved multi-environment evidence through the product workflow.",
+  "packages": {
+    "credit": {
+      "evidence_sha256": "741f39620fb303736f2db4715e1a74fddb2aa698c23277df644ac807135c8451",
+      "job": "c6866dd761804aca9b2abb88d88a8be9",
+      "mode": "evidence"
+    },
+    "formal": {
+      "evidence_sha256": "2d6b6f9c3850075d13f3d91fb15cda911d1dc952809cd79f7ee2fb8d61b3c8ca",
+      "job": "b9ab2f350a394b329e83fad925c5b7b9",
+      "mode": "evidence"
+    },
+    "go": {
+      "evidence_sha256": "06702e4550b435424d30058ead00dc855395c86401fb55ad8126360193aee287",
+      "job": "94d5979773ba4692916e62fd70ebf81a",
+      "mode": "evidence"
+    },
+    "proof": {
+      "evidence_sha256": "3af9f5ef4e9c80249bffe166f5a009804a355bc883b63745cc27b66b6b46db4b",
+      "job": "230bae28920a4231a19133df37921eb5",
+      "mode": "evidence"
+    },
+    "reference": {
+      "evidence_sha256": "06702e4550b435424d30058ead00dc855395c86401fb55ad8126360193aee287",
+      "job": "94d5979773ba4692916e62fd70ebf81a",
+      "mode": "evidence"
+    },
+    "role": {
+      "evidence_sha256": "f760041914362c74f0bf627718c2fda7efea2de2f89f86aa61bef4d1d44658fd",
+      "job": "9dbbea3abc974b26b2c1137c31ae767e",
+      "mode": "evidence"
+    },
+    "rust": {
+      "evidence_sha256": "06702e4550b435424d30058ead00dc855395c86401fb55ad8126360193aee287",
+      "job": "94d5979773ba4692916e62fd70ebf81a",
+      "mode": "evidence"
+    },
+    "state": {
+      "evidence_sha256": "254a4d8a7e401536e401fbd039c8d1fdb115866cad7476b00ea6011c118d663e",
+      "job": "12f1b9a6864a4a93a55fcef27e46a982",
+      "mode": "evidence"
+    },
+    "vyper": {
+      "evidence_sha256": "026b381848d218be5e79d746d6ab3f8a13ed6f2ea0fde8d5ceed7f68f602cdec",
+      "job": "cd0ad986166645a49018376019bf2af0",
+      "mode": "evidence"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Arbitrary native source compilation, custom Solana programs, Move and Cairo remain unsupported."
+  ]
+}

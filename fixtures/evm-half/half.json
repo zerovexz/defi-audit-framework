@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "assumption": "Pure EVM arithmetic over the first calldata word, with a symbolic buffer of at most 32 bytes and no storage writes.",
+  "division": "60026000350460005260206000f3",
+  "shift": "60003560011c60005260206000f3",
+  "quarter": "60003560021c60005260206000f3"
+}

@@ -1,0 +1,4 @@
+# pragma version 0.4.3
+# SPDX-License-Identifier: MIT
+@external
+def release(receiver: address, amount: uint256) -> bool: ...

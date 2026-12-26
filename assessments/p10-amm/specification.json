@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "property": "A10-INITIAL-SHARES",
+      "operator": "sqrt",
+      "origin": "benchmark_specification",
+      "symbol": "addLiquidity",
+      "assumptions": "Initial liquidity uses the floor square root of the reserve product."
+    },
+    {
+      "property": "A10-SWAP-QUOTE",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference",
+      "symbol": "swap",
+      "assumptions": "Constant product quote with the documented 0.3% fee pre-rounding."
+    },
+    {
+      "property": "A10-CREDIT-RESERVE",
+      "operator": "sum",
+      "origin": "independent_reference",
+      "symbol": "swap",
+      "assumptions": "The input reserve receives the full transferred input including retained fees."
+    },
+    {
+      "property": "A10-DEBIT-RESERVE",
+      "operator": "difference",
+      "origin": "independent_reference",
+      "symbol": "swap",
+      "assumptions": "The outgoing reserve decreases by the measured returned amount."
+    }
+  ],
+  "limitations": [
+    "One pool, one swap and two ordinary mock tokens.",
+    "No oracle consumers, liquidity removal, slippage optimization or market behavior evaluated."
+  ]
+}

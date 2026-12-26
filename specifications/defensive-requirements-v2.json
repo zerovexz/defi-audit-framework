@@ -1,0 +1,1028 @@
+{
+  "schema": 2,
+  "version": "2.0.0",
+  "parent": "1.0.0",
+  "prior": [
+    {
+      "id": "authorization-handoff",
+      "module": "A",
+      "support": "implementation"
+    },
+    {
+      "id": "callback-coherence",
+      "module": "A",
+      "support": "implementation"
+    },
+    {
+      "id": "settlement-atomicity",
+      "module": "R",
+      "support": "implementation"
+    },
+    {
+      "id": "uptime-recovery",
+      "module": "H",
+      "support": "implementation"
+    },
+    {
+      "id": "token-delivery",
+      "module": "B",
+      "support": "implementation"
+    },
+    {
+      "id": "stableswap-invariant",
+      "module": "G",
+      "support": "implementation"
+    },
+    {
+      "id": "stableswap-domain",
+      "module": "G",
+      "support": "implementation"
+    },
+    {
+      "id": "upgrade-layout",
+      "module": "C",
+      "support": "compiler"
+    },
+    {
+      "id": "bridge-backing",
+      "module": "O",
+      "support": "implementation"
+    },
+    {
+      "id": "native-batch-atomicity",
+      "module": "P",
+      "support": "documented"
+    },
+    {
+      "id": "circuit-public-binding",
+      "module": "Q",
+      "support": "proof"
+    }
+  ],
+  "new_requirements": [
+    {
+      "module": "A",
+      "id": "role-policy",
+      "title": "Role and operation authorization",
+      "categories": [
+        "proxy-authorization",
+        "withdrawal-lifecycle",
+        "governance-roles"
+      ],
+      "taxonomy": [
+        "DF-001"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Privileged operation, owner and callers are declared.",
+      "interfaces": "Administrative entry point and role getter.",
+      "expected": "Reject callers without the relevant current role and preserve configuration.",
+      "engines": [
+        "forge"
+      ],
+      "provenance": "https://docs.openzeppelin.com/contracts/5.x/access-control",
+      "limitations": "Role hierarchies and emergency delegation require separate checks.",
+      "support": "implementation"
+    },
+    {
+      "module": "A",
+      "id": "callback-guard",
+      "title": "Guard visibility during an external callback",
+      "categories": [
+        "withdrawal-lifecycle",
+        "token-integration"
+      ],
+      "taxonomy": [
+        "DF-002"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Approved receiver can inspect the settlement state while its callback runs.",
+      "interfaces": "Withdrawal, callback and guard status.",
+      "expected": "Record coherent state and an active scoped guard throughout the callback.",
+      "engines": [
+        "forge"
+      ],
+      "provenance": "https://docs.soliditylang.org/en/latest/security-considerations.html",
+      "limitations": "Single synchronous hook. General reentrancy freedom and composed guards are separate.",
+      "support": "implementation"
+    },
+    {
+      "module": "A",
+      "id": "initialization-once",
+      "title": "Deployment initialization policy",
+      "categories": [
+        "proxy-authorization"
+      ],
+      "taxonomy": [
+        "DF-001",
+        "DF-009"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Reviewed initializer, owner and proxy deployment order.",
+      "interfaces": "Initializer, proxy and initialized configuration.",
+      "expected": "Set authorized initial state exactly once and keep direct implementation initialization disabled under the policy.",
+      "engines": [
+        "forge"
+      ],
+      "provenance": "https://docs.openzeppelin.com/upgrades-plugins/writing-upgradeable",
+      "limitations": "Assumes a reviewed deployment recipe. Factory initialization is separate.",
+      "support": "implementation"
+    },
+    {
+      "module": "B",
+      "id": "token-transfer-outcome",
+      "title": "Token call outcome",
+      "categories": [
+        "token-integration",
+        "withdrawal-lifecycle"
+      ],
+      "taxonomy": [
+        "DF-004"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Admissible token return behavior is explicit.",
+      "interfaces": "ERC-20 adapter and transfer outcomes.",
+      "expected": "Handle a promised optional return policy and reject indicated failure without consuming liability.",
+      "engines": [
+        "forge"
+      ],
+      "provenance": "https://docs.openzeppelin.com/contracts/5.x/api/token/erc20#SafeERC20",
+      "limitations": "Success of a token call does not determine delivered amount.",
+      "support": "implementation"
+    },
+    {
+      "module": "B",
+      "id": "token-fee-delivery",
+      "title": "Fee-on-transfer credit and receipts",
+      "categories": [
+        "token-integration"
+      ],
+      "taxonomy": [
+        "DF-004",
+        "DF-005"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Approved token fee and units are known. Recorded shares depend on net delivery.",
+      "interfaces": "Transfer, balance snapshots, deposit and redeem.",
+      "expected": "Book delivered units and enforce the recipient's minimum on withdrawal with atomic rollback.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://eips.ethereum.org/EIPS/eip-20",
+      "limitations": "Single fee policy; arbitrary token hooks and fee rebates are unverified.",
+      "support": "implementation"
+    },
+    {
+      "module": "B",
+      "id": "token-rebase-shares",
+      "title": "Rebasing token share reconciliation",
+      "categories": [
+        "token-integration"
+      ],
+      "taxonomy": [
+        "DF-004",
+        "DF-005"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "The admitted token changes scale only between reviewed operations.",
+      "interfaces": "Balance snapshots, shares, deposit and redeem.",
+      "expected": "Maintain shares across rebases and use current assets and floor rounding for subsequent conversions.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://eips.ethereum.org/EIPS/eip-4626",
+      "limitations": "Derived accounting policy uses explicit ERC-4626-style rounding. This does not claim token or vault standard compliance.",
+      "support": "implementation"
+    },
+    {
+      "module": "C",
+      "id": "upgrade-authorized",
+      "title": "Upgrade and migration authority",
+      "categories": [
+        "proxy-authorization"
+      ],
+      "taxonomy": [
+        "DF-001",
+        "DF-009"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "The selected UUPS operator and migration lifecycle are reviewed.",
+      "interfaces": "Proxy upgrade call, migration and operator getter.",
+      "expected": "Only the approved role upgrades. Migration marks a new initialization version and cannot reapply.",
+      "engines": [
+        "forge"
+      ],
+      "provenance": "https://docs.openzeppelin.com/upgrades-plugins/writing-upgradeable",
+      "limitations": "One migration version and a fixed proxy family.",
+      "support": "implementation"
+    },
+    {
+      "module": "C",
+      "id": "namespace-retention",
+      "title": "Namespaced configuration retention",
+      "categories": [
+        "proxy-authorization"
+      ],
+      "taxonomy": [
+        "DF-009",
+        "DF-015"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Reviewed ERC-7201 namespace ID, layout and slot derivation.",
+      "interfaces": "Namespaced configuration access before and after upgrade.",
+      "expected": "Retain configured values across the reviewed upgrade and avoid conflating namespace with ordinary layout evidence.",
+      "engines": [
+        "forge",
+        "solc"
+      ],
+      "provenance": "https://eips.ethereum.org/EIPS/eip-7201",
+      "limitations": "Runtime retained values do not establish completeness of static namespace analysis.",
+      "support": "implementation"
+    },
+    {
+      "module": "C",
+      "id": "migration-balance",
+      "title": "Nested migration reconciles ledger state",
+      "categories": [
+        "proxy-authorization"
+      ],
+      "taxonomy": [
+        "DF-009",
+        "DF-011"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Reviewed keys, fields, liabilities and initialization stage.",
+      "interfaces": "Nested position getters and aggregate migration output.",
+      "expected": "Preserve prior nested state and reconcile migrated aggregate to prior balances once.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://docs.openzeppelin.com/upgrades-plugins/writing-upgradeable",
+      "limitations": "Scope is reviewed balances and two markets, not arbitrary business changes.",
+      "support": "implementation"
+    },
+    {
+      "module": "D",
+      "id": "domain-nonce-time",
+      "title": "Typed authorization scope and expiry",
+      "categories": [
+        "proxy-authorization",
+        "message-authorization"
+      ],
+      "taxonomy": [
+        "DF-013"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "The type hash, verifier domain, nonce unit and clock are specified.",
+      "interfaces": "EIP-712 hash and authorized receipt function.",
+      "expected": "Bind fields and domain, reject stale or repeated authorizations and advance the nonce only on valid acceptance.",
+      "engines": [
+        "forge"
+      ],
+      "provenance": "https://eips.ethereum.org/EIPS/eip-712",
+      "limitations": "Signature authorization depends on the application's freshness and replay policy.",
+      "support": "implementation"
+    },
+    {
+      "module": "D",
+      "id": "contract-signature",
+      "title": "Contract signature result",
+      "categories": [
+        "proxy-authorization",
+        "message-authorization"
+      ],
+      "taxonomy": [
+        "DF-013"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Approved validating contract and payload hash.",
+      "interfaces": "IERC1271 signer and accepting interface.",
+      "expected": "Only the expected validity selector should consume the authorization.",
+      "engines": [
+        "forge"
+      ],
+      "provenance": "https://eips.ethereum.org/EIPS/eip-1271",
+      "limitations": "Signer rotation, gas and alternate signature systems require separate checks.",
+      "support": "implementation"
+    },
+    {
+      "module": "E",
+      "id": "division-rounding",
+      "title": "Financial division rounding",
+      "categories": [
+        "vault-accounting",
+        "credit-waterfall",
+        "concentrated-amm"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-005"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "State integer width, scale, divisor policy and rounding direction.",
+      "interfaces": "Quotes and settled amount observations.",
+      "expected": "Follow the stated rounding rule at exact and residual boundaries.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://eips.ethereum.org/EIPS/eip-4626",
+      "limitations": "A local rounding convention is not a universal direction for every operation.",
+      "support": "implementation"
+    },
+    {
+      "module": "E",
+      "id": "signed-accounting",
+      "title": "Signed bounded accounting consistency",
+      "categories": [
+        "market-accounting",
+        "derivatives-margin"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-007"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Declare units, sign conventions, amount bounds and overflow policy.",
+      "interfaces": "Margin or accounting function and independent reference.",
+      "expected": "Place fees, funding and profit on the proper side of the ledger within the declared integer domain.",
+      "engines": [
+        "forge",
+        "z3"
+      ],
+      "provenance": "https://docs.soliditylang.org/en/v0.8.30/types.html",
+      "limitations": "Representative signed examples do not cover all permutations.",
+      "support": "implementation"
+    },
+    {
+      "module": "E",
+      "id": "precision-assertion",
+      "title": "Bounded arithmetic assertion",
+      "categories": [
+        "numeric-model",
+        "market-accounting"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-015"
+      ],
+      "languages": [
+        "Solidity",
+        "Python"
+      ],
+      "assumptions": "Compiler options and arithmetic preconditions are fixed.",
+      "interfaces": "Source-certified assertion and solver result.",
+      "expected": "Report proven, contradicted or incomplete within the endorsed solver scope.",
+      "engines": [
+        "smtchecker",
+        "z3"
+      ],
+      "provenance": "https://docs.soliditylang.org/en/v0.8.30/smtchecker.html",
+      "limitations": "Fixed abstraction and time budget; shared compiler and solver lineage.",
+      "support": "model"
+    },
+    {
+      "module": "F",
+      "id": "vault-share-pricing",
+      "title": "Vault share-to-asset settlement",
+      "categories": [
+        "vault-accounting",
+        "token-integration"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-005"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Specify asset decimals, initial share supply and preview convention.",
+      "interfaces": "Deposit, redeem, previews and supply accounting.",
+      "expected": "Convert and reconcile share/asset deltas with the required rounding and transfer outcome.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://eips.ethereum.org/EIPS/eip-4626",
+      "limitations": "Preview bounds depend on preconditions and actual token interaction.",
+      "support": "implementation"
+    },
+    {
+      "module": "F",
+      "id": "collateral-borrow-cap",
+      "title": "Collateral valuation and credit limit",
+      "categories": [
+        "market-accounting",
+        "credit-waterfall"
+      ],
+      "taxonomy": [
+        "DF-006",
+        "DF-008"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Approved quote units and collateral eligibility are stated.",
+      "interfaces": "Collateral valuation and firm borrowing cap.",
+      "expected": "Record credit at or below approved collateral value multiplied by the declared bounded factor.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://aave.com/docs/aave-v3/smart-contracts/pool",
+      "limitations": "Single collateral and a fixed policy do not establish portfolio solvency.",
+      "support": "implementation"
+    },
+    {
+      "module": "F",
+      "id": "lending-loss-waterfall",
+      "title": "Liquidation accounting loss waterfall",
+      "categories": [
+        "credit-waterfall"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-006"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Specify collateral settlement units, reserve priority, borrower surplus and residual bad debt.",
+      "interfaces": "Approved closeout followed by reserve, borrower credit and ledger observations.",
+      "expected": "Reconcile debt once as proceeds and reserves plus uncovered liability. Credit any surplus separately.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://docs.compound.finance/liquidation/",
+      "limitations": "A reviewed synthetic closeout policy. No auction, oracle feed or live liquidation behavior.",
+      "support": "implementation"
+    },
+    {
+      "module": "F",
+      "id": "debt-index-accrual",
+      "title": "Debt index and reserve factor",
+      "categories": [
+        "lending-accounting",
+        "credit-waterfall"
+      ],
+      "taxonomy": [
+        "DF-006"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Specify time units, compounding, utilization rate and reserve share.",
+      "interfaces": "Borrow index, borrower liability and reserve position.",
+      "expected": "Reconcile indexed debt and reserve accrual both for no-elapsed-time and bounded positive intervals.",
+      "engines": [
+        "forge",
+        "sympy"
+      ],
+      "provenance": "https://aave.com/docs/aave-v3/smart-contracts/pool",
+      "limitations": "Actual variable-rate implementation and timing oracle need review.",
+      "support": "documented"
+    },
+    {
+      "module": "G",
+      "id": "range-position-amounts",
+      "title": "Concentrated-range position asset amounts",
+      "categories": [
+        "concentrated-amm"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-007"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Square-root price, liquidity and token integer units have distinct scales.",
+      "interfaces": "Position liquidity and lower/current/upper square-root prices.",
+      "expected": "Use the proper price band regime, exact endpoint convention and floor-rounded quantities.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://app.uniswap.org/whitepaper-v3.pdf",
+      "limitations": "Single position. Tick math, fees, crossing and swaps remain separate.",
+      "support": "implementation"
+    },
+    {
+      "module": "G",
+      "id": "weighted-invariant",
+      "title": "Weighted reserve invariant",
+      "categories": [
+        "weighted-amm"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-007"
+      ],
+      "languages": [
+        "Solidity",
+        "Python"
+      ],
+      "assumptions": "Positive reserves, normalized weights and explicit fee treatment.",
+      "interfaces": "Reserve snapshots and weighted invariant quotation.",
+      "expected": "Verify invariant relationships under the reviewed transition and numerical tolerance.",
+      "engines": [
+        "fraction",
+        "forge"
+      ],
+      "provenance": "https://docs-v2.balancer.fi/reference/math/weighted-math.html",
+      "limitations": "Current abstract cases use finite rational weights. Floating error bands need separate evidence.",
+      "support": "model"
+    },
+    {
+      "module": "G",
+      "id": "stableswap-convergence",
+      "title": "StableSwap domain and convergence behavior",
+      "categories": [
+        "stableswap-accounting"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-007"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Document positive reserves, normalized amplification and failure return.",
+      "interfaces": "Invariant quote and solver convergence evidence.",
+      "expected": "Return a value inside the independently bracketed tolerance or report unsupported convergence.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://docs.curve.finance/developer/amm/stableswap-ng/utility-contracts/math/",
+      "limitations": "Finite observations do not establish convergence for every admitted pool.",
+      "support": "implementation"
+    },
+    {
+      "module": "H",
+      "id": "oracle-source-validation",
+      "title": "Oracle freshness, confidence and fallback",
+      "categories": [
+        "market-accounting",
+        "withdrawal-lifecycle"
+      ],
+      "taxonomy": [
+        "DF-008"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Clock, answer scale, source order and confidence are specified.",
+      "interfaces": "Oracle source read and gated consumer quote.",
+      "expected": "Fail closed on stale or invalid values and accept a fallback only inside the reviewed policy.",
+      "engines": [
+        "forge"
+      ],
+      "provenance": "https://docs.chain.link/data-feeds/api-reference",
+      "limitations": "An authorized synthetic feed does not establish accuracy of a deployed network feed.",
+      "support": "implementation"
+    },
+    {
+      "module": "I",
+      "id": "stress-liquidity-solvency",
+      "title": "Independent stress liquidity and solvency",
+      "categories": [
+        "market-accounting",
+        "liquidity-risk"
+      ],
+      "taxonomy": [
+        "DF-016"
+      ],
+      "languages": [
+        "Solidity",
+        "Python"
+      ],
+      "assumptions": "Declare scenario grid, price units, shared shocks and liquidation delay.",
+      "interfaces": "Reserve snapshots and scenario output.",
+      "expected": "Evaluate liquid withdrawal funding separately from mark-based liabilities and document scenario uncertainty.",
+      "engines": [
+        "mpmath",
+        "simpy"
+      ],
+      "provenance": "https://aave.com/docs/aave-v3/smart-contracts/pool",
+      "limitations": "Current model uses a fixed synthetic grid and assumes given shocks.",
+      "support": "model"
+    },
+    {
+      "module": "J",
+      "id": "backing-supply",
+      "title": "Stable or synthetic asset backing",
+      "categories": [
+        "market-accounting",
+        "stable-backing"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-016"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Specify reserve eligibility, denomination, outstanding supply and redemption terms.",
+      "interfaces": "Issuance/redeem operations and reserve/supply ledger.",
+      "expected": "Check backed issuance and simultaneous redemption deltas with the declared reserve policy.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://github.com/makerdao/dss",
+      "limitations": "Earlier tests cover a simple synthetic asset. Peg and reserve eligibility need separate evidence.",
+      "support": "implementation"
+    },
+    {
+      "module": "J",
+      "id": "redemption-eligibility",
+      "title": "Reserve eligibility and redemption queue",
+      "categories": [
+        "stable-backing"
+      ],
+      "taxonomy": [
+        "DF-005",
+        "DF-016"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Specify eligible assets, cash buffers, queues and senior liabilities.",
+      "interfaces": "Reserve class, redemption request and settled delivery.",
+      "expected": "Respect eligibility and reconcile completed redemptions without promising unavailable liquid units.",
+      "engines": [
+        "forge",
+        "simpy"
+      ],
+      "provenance": "https://github.com/makerdao/dss",
+      "limitations": "Reviewed policy required per asset and tranche.",
+      "support": "documented"
+    },
+    {
+      "module": "K",
+      "id": "derivative-netting",
+      "title": "Derivatives netting and insurance",
+      "categories": [
+        "derivatives-margin"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-007",
+        "DF-016"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "State signed positions, funding, maintenance thresholds and insurance priority.",
+      "interfaces": "Netting ledger, settlement and insurance balances.",
+      "expected": "Settle signed exposures in the declared order and reconcile losses across margin and insurance.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://docs.synthetix.io/",
+      "limitations": "No reviewed multi-position netting execution currently supports this claim.",
+      "support": "documented"
+    },
+    {
+      "module": "L",
+      "id": "reward-funded-liability",
+      "title": "Funded reward liability",
+      "categories": [
+        "staking-rewards"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-010"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Fix epoch, funding, allocation units and remainder policy.",
+      "interfaces": "Reward accrual and payout from a funded balance.",
+      "expected": "Preserve funded assets as paid rewards, remaining liabilities and explicitly handled residual.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://github.com/Synthetixio/synthetix/blob/develop/contracts/StakingRewards.sol",
+      "limitations": "Recorded finite epochs only. Delayed token delivery requires its own observations.",
+      "support": "implementation"
+    },
+    {
+      "module": "L",
+      "id": "reward-cooldown",
+      "title": "Reward cooldown and vested claims",
+      "categories": [
+        "staking-rewards"
+      ],
+      "taxonomy": [
+        "DF-010",
+        "DF-014"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Specify actual unlock clock and forfeiture policy.",
+      "interfaces": "Claim schedule and reward withdrawal interface.",
+      "expected": "Reject early claims, retain permitted obligations and avoid duplicate delivery.",
+      "engines": [
+        "forge"
+      ],
+      "provenance": "https://github.com/Synthetixio/synthetix/blob/develop/contracts/StakingRewards.sol",
+      "limitations": "Cooldown semantics vary. This requirement needs an explicit specification.",
+      "support": "documented"
+    },
+    {
+      "module": "M",
+      "id": "governance-lifecycle",
+      "title": "Governance proposal and execution lifecycle",
+      "categories": [
+        "governance-roles"
+      ],
+      "taxonomy": [
+        "DF-001",
+        "DF-009"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Define proposer, executor, quorum snapshot, delay and cancellation authority.",
+      "interfaces": "Proposal, voting and timelock transition interfaces.",
+      "expected": "Execute an approved unexpired action once under the declared lifecycle and cancellation policy.",
+      "engines": [
+        "forge",
+        "tlc"
+      ],
+      "provenance": "https://docs.openzeppelin.com/contracts/5.x/governance",
+      "limitations": "Prior checks cover roles and abstract timelock policy only.",
+      "support": "documented"
+    },
+    {
+      "module": "N",
+      "id": "temporary-liquidity-close",
+      "title": "Temporary liquidity repayment accounting",
+      "categories": [
+        "temporary-liquidity",
+        "market-accounting"
+      ],
+      "taxonomy": [
+        "DF-011",
+        "DF-016"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Principal, authorized callback and fee terms are reviewed.",
+      "interfaces": "Funding, callback and final available balance.",
+      "expected": "Verify full repayment and charge or unwind the financial leg atomically.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://eips.ethereum.org/EIPS/eip-3156",
+      "limitations": "Requires an explicit approved local implementation and independent snapshot.",
+      "support": "documented"
+    },
+    {
+      "module": "N",
+      "id": "composition-accounting",
+      "title": "Cross-contract balance and liability agreement",
+      "categories": [
+        "local-settlement",
+        "market-accounting",
+        "proxy-authorization"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-011"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Declare shared denomination, linked transitions and trust boundaries.",
+      "interfaces": "Observed components' balances, booked debt and receipt records.",
+      "expected": "Reconcile approved transitions and verify rollback across all linked ledgers on failure.",
+      "engines": [
+        "forge",
+        "z3",
+        "cvc5"
+      ],
+      "provenance": "https://eips.ethereum.org/EIPS/eip-4626",
+      "limitations": "Selected local component pairs only. Models do not prove source equivalence.",
+      "support": "implementation"
+    },
+    {
+      "module": "O",
+      "id": "message-domain-order",
+      "title": "Receipt identity, domain and ordering",
+      "categories": [
+        "local-settlement"
+      ],
+      "taxonomy": [
+        "DF-012",
+        "DF-013"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Declared domain, sender authority, fixed receipt ordering and asset identity.",
+      "interfaces": "Commitment registration and settlement consumers.",
+      "expected": "Accept only the authorized ordered receipt and consume its identity exactly once.",
+      "engines": [
+        "forge",
+        "tlc"
+      ],
+      "provenance": "https://github.com/cosmos/ibc/tree/main/spec/core/ics-004-channel-and-packet-semantics",
+      "limitations": "Local finality flag is reviewed separately from real consensus authenticity.",
+      "support": "implementation"
+    },
+    {
+      "module": "O",
+      "id": "async-delivery-fairness",
+      "title": "Bounded settlement liveness",
+      "categories": [
+        "local-settlement"
+      ],
+      "taxonomy": [
+        "DF-012",
+        "DF-014"
+      ],
+      "languages": [
+        "TLA+",
+        "Python"
+      ],
+      "assumptions": "Review receipt commitments, recovery transition and fairness conditions.",
+      "interfaces": "Finite asynchronous settlement state machine.",
+      "expected": "Committed receipts eventually settle while preserving escrow conservation under the stated fairness assumptions.",
+      "engines": [
+        "tlc",
+        "finite-state"
+      ],
+      "provenance": "https://github.com/cosmos/ibc/tree/main/spec/core/ics-004-channel-and-packet-semantics",
+      "limitations": "Two fixed commits and ideal finality do not establish production delivery.",
+      "support": "model"
+    },
+    {
+      "module": "P",
+      "id": "native-width-rollback",
+      "title": "Native checked transfers and rollback",
+      "categories": [
+        "native-accounting"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-015"
+      ],
+      "languages": [
+        "Go",
+        "Rust"
+      ],
+      "assumptions": "Unsigned finite amounts and an explicit cancellation outcome.",
+      "interfaces": "Versioned transfer input/readback across native runtimes.",
+      "expected": "Either conserve both balances under the accepted transfer or preserve them under a rejected transfer.",
+      "engines": [
+        "go",
+        "rust",
+        "fraction"
+      ],
+      "provenance": "https://doc.rust-lang.org/std/primitive.u64.html#method.checked_add",
+      "limitations": "Current evidence is single-transfer execution, with no arbitrary package admission.",
+      "support": "implementation"
+    },
+    {
+      "module": "Q",
+      "id": "proof-public-input-verification",
+      "title": "Proof verification with an independent public input",
+      "categories": [
+        "proof-circuit"
+      ],
+      "taxonomy": [
+        "DF-013",
+        "DF-015"
+      ],
+      "languages": [
+        "Circom",
+        "Go"
+      ],
+      "assumptions": "Pin circuit, field, proving system, setup context and external expected inputs.",
+      "interfaces": "Serialized proof, verifier key and public assignment.",
+      "expected": "Verify the committed public statement and reject mismatch or unsupported witness range.",
+      "engines": [
+        "gnark",
+        "circom"
+      ],
+      "provenance": "https://docs.gnark.consensys.com/how-to/prove",
+      "limitations": "The project-owned Groth16 setup and Circom witness exercise are separate.",
+      "support": "proof"
+    },
+    {
+      "module": "Q",
+      "id": "proof-serialization-format",
+      "title": "Proof serialization and parser boundary",
+      "categories": [
+        "proof-circuit"
+      ],
+      "taxonomy": [
+        "DF-013",
+        "DF-015"
+      ],
+      "languages": [
+        "Circom",
+        "Go"
+      ],
+      "assumptions": "Declare encoding, limits and off-chain/in-contract verifier boundary.",
+      "interfaces": "Proof bytes, public value encoding and key selection.",
+      "expected": "Accept only the reviewed proof framing and reject malformed, trailing or incompatible inputs.",
+      "engines": [
+        "gnark"
+      ],
+      "provenance": "https://docs.gnark.consensys.com/how-to/serialize",
+      "limitations": "A valid round trip does not demonstrate malformed input handling.",
+      "support": "documented"
+    },
+    {
+      "module": "R",
+      "id": "withdrawal-availability",
+      "title": "Bounded withdrawal availability",
+      "categories": [
+        "withdrawal-lifecycle",
+        "local-settlement",
+        "vault-accounting"
+      ],
+      "taxonomy": [
+        "DF-005",
+        "DF-014"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Approved queued liability, dependency status and one local recovery schedule.",
+      "interfaces": "Withdrawal requests, pending balance, available reserve and retry.",
+      "expected": "Preserve failed requests and settle eligible withdrawals after the reviewed readiness transition.",
+      "engines": [
+        "forge",
+        "simpy"
+      ],
+      "provenance": "https://docs.chain.link/data-feeds/l2-sequencer-feeds",
+      "limitations": "A fixed case and finite schedule do not establish general liveness.",
+      "support": "implementation"
+    },
+    {
+      "module": "R",
+      "id": "emergency-authority",
+      "title": "Emergency configuration and recovery authority",
+      "categories": [
+        "withdrawal-lifecycle",
+        "governance-roles"
+      ],
+      "taxonomy": [
+        "DF-001",
+        "DF-014"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "Define scoped emergency actors, exit policies and recovery clock.",
+      "interfaces": "Pause and unpause, withdrawal controls, policy and admin functions.",
+      "expected": "Only authorized transitions may pause or recover the system and maintain declared exit guarantees.",
+      "engines": [
+        "forge",
+        "tlc"
+      ],
+      "provenance": "https://docs.openzeppelin.com/contracts/5.x/access-control",
+      "limitations": "No approved emergency governance lifecycle is executed in this phase.",
+      "support": "documented"
+    }
+  ]
+}

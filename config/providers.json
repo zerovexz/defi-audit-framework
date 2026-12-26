@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "providers": [
+    {
+      "id": "openai-primary",
+      "role": "primary",
+      "enabled": false,
+      "endpoint": "https://api.openai.com/v1/responses",
+      "credential_origin": "https://api.openai.com",
+      "model": "",
+      "credential_names": ["OPENAI_API_KEY"],
+      "budget_micros": 0,
+      "max_requests": 0,
+      "concurrency": 1
+    },
+    {
+      "id": "deepseek-worker",
+      "role": "worker",
+      "enabled": false,
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "credential_origin": "https://api.deepseek.com",
+      "model": "",
+      "credential_names": ["DEEPSEEK_API_KEY"],
+      "budget_micros": 0,
+      "max_requests": 0,
+      "concurrency": 1
+    }
+  ]
+}

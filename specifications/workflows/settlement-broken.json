@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/product-settlement-broken.json",
+    "sha256": "50ccc88e159fc8e5e774ba59358b4643b44ee67f42ba048b3967b18513da43d1"
+  },
+  "description": "Approved local settlement broken workflow.",
+  "packages": {
+    "book": {
+      "manifest_sha256": "2235a2ab55994520aaadaab231536333e6f3568e3002e2c5004adb324891336c",
+      "mode": "execute",
+      "source": "assessments/settlement-broken"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Production setup provenance and live deployment behavior are outside these reviewed checks."
+  ]
+}

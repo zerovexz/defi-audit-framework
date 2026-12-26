@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "property": "C12-DIRECT-INITIALIZER",
+      "operator": "equal",
+      "symbol": "initialize",
+      "assumptions": "Implementation initializer is disabled.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "A12-INITIALIZER-ONCE",
+      "operator": "equal",
+      "symbol": "initialize",
+      "assumptions": "A second initializer call on an initialized proxy is rejected.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "A12-MUTATION-ROLE",
+      "operator": "equal",
+      "symbol": "book",
+      "assumptions": "An ordinary caller may not book an operator-only amount.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C12-UPGRADE-ROLE",
+      "operator": "equal",
+      "symbol": "_authorizeUpgrade",
+      "assumptions": "An ordinary caller may not authorize a UUPS upgrade.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C12-OPENING-STORAGE",
+      "operator": "equal",
+      "symbol": "migrate",
+      "assumptions": "Opening value remains in place after upgrade.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C12-BOOKED-STORAGE",
+      "operator": "equal",
+      "symbol": "migrate",
+      "assumptions": "Accumulated value remains in place after upgrade.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C12-MIGRATION-RECONCILE",
+      "operator": "sum",
+      "symbol": "migrate",
+      "assumptions": "Migration total matches separately specified opening value plus booking.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "C12-MIGRATION-ONCE",
+      "operator": "equal",
+      "symbol": "migrate",
+      "assumptions": "Migration version is consumed once.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "D12-DOMAIN",
+      "operator": "equal",
+      "symbol": "typedDigest",
+      "assumptions": "A signature scoped to one verifying contract cannot authorize another.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "D12-CONTRACT-SIGNATURE",
+      "operator": "equal",
+      "symbol": "accept",
+      "assumptions": "The local ERC-1271 signer accepts a correctly scoped signed input at the inclusive expiry boundary.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "D12-NONCE",
+      "operator": "equal",
+      "symbol": "accept",
+      "assumptions": "The accepted nonce cannot be reused.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "D12-EXPIRY",
+      "operator": "equal",
+      "symbol": "accept",
+      "assumptions": "An otherwise valid authorization expires after its cutoff.",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "D12-NONCE-ATOMIC",
+      "operator": "equal",
+      "symbol": "accept",
+      "assumptions": "Failed verification does not consume a nonce.",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Project-owned UUPS ledger using an unchanged reviewed OpenZeppelin dependency closure. No live proxy upgrades.",
+    "One fixture signer and contract signature verifier validate local messages. This is not a general wallet or cryptographic protocol review."
+  ]
+}

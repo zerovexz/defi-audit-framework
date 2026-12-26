@@ -1,0 +1,50 @@
+{
+  "schema": 4,
+  "anchors": [
+    {
+      "requirement": "native-admitted-schema-compatibility",
+      "job": "c7e39e7c02034cc0aa884afe434bdc80",
+      "sha256": "daa1efcc0a888ec8cadf51f07dc0aa393c22e5bca280bd751b8af092f54dd980",
+      "property": "P17-NATIVE-SCHEMA",
+      "tool": "native-admitted",
+      "checks": 10,
+      "support": "implementation"
+    },
+    {
+      "requirement": "separate-proof-parameter-provenance",
+      "job": "230bae28920a4231a19133df37921eb5",
+      "sha256": "3af9f5ef4e9c80249bffe166f5a009804a355bc883b63745cc27b66b6b46db4b",
+      "property": "Q17-EXTERNAL-PROOF",
+      "tool": "reference-proof",
+      "checks": 6,
+      "support": "proof"
+    },
+    {
+      "requirement": "ring-fenced-liquidity-feasibility",
+      "job": "6c2b7af6df454cfc9bf17e7f1efc5157",
+      "sha256": "c6eff460e31d02d2fd8d39d36759a71fcf317b626aa51f6bd54b9b4c9d2e4821",
+      "property": "I17-RING-FENCED-LIQUIDITY",
+      "tool": "scipy",
+      "checks": 6,
+      "support": "model"
+    },
+    {
+      "requirement": "vyper-package-input-binding",
+      "job": "e5a17cbcd0384001b42249739b18da77",
+      "sha256": "ab48644db196a68ac827bc2216648fd52ddf635a6896d715cb427f6deab7c9b4",
+      "property": "E16-VYPER-SHARE-PREVIEW",
+      "tool": "vyper-admitted",
+      "checks": 6,
+      "support": "implementation"
+    },
+    {
+      "requirement": "quote-backed-credit-atomicity",
+      "job": "147ba15d5d674080837ce42f85eb863f",
+      "sha256": "282201b78d8bae77cfaac9a7b489aff50eb97820021a20225e5ef6a33d5d8239",
+      "property": "F17-UNAVAILABLE-DEBT-PRESERVED",
+      "tool": "implementation_observation",
+      "checks": 1,
+      "support": "implementation"
+    }
+  ]
+}

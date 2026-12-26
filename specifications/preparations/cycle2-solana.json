@@ -1,0 +1,27 @@
+{
+  "alias": "package",
+  "description": "Prepared educational cycle2-solana execution.",
+  "files": {
+    "documentation": [],
+    "sources": [],
+    "tests": []
+  },
+  "interface": {
+    "path": "specifications/interfaces/cycle2-solana.json",
+    "sha256": "dcd09c3834e8aea871cea2b5b87b7e8573c7a22a8f161d80cf41f4e14be98f0a"
+  },
+  "name": "cycle2-solana",
+  "profile": "solana-system-transfer",
+  "project": "cycle2-solana",
+  "route": "solana-system",
+  "schema": 1,
+  "settings": {
+    "runtime": "0.15.2",
+    "system_program": "4.1.2"
+  },
+  "source": null,
+  "source_root": null,
+  "unassessed": [
+    "External specification review, production behavior and unobserved lifecycle paths remain incomplete."
+  ]
+}

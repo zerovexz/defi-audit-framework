@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/adv-cohort-fund-keeper.json",
+    "sha256": "47a84529c18463e0128f4cb5396ed21c95d6c62fd41b1619ad2e0d4814bb7ea5"
+  },
+  "description": "Approved educational signed portfolio accounting observation.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "c7931cc7be1fad7e49a710c41675c25a5fb2ada989addaa0e68b4792d2e461a1",
+      "mode": "execute",
+      "source": "assessments/advanced-cohort-funding-withdrawal--keeper-floor"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Real collateral, authorization, oracle truth, liquidation liquidity and production deployment."
+  ]
+}

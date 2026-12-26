@@ -1,0 +1,47 @@
+{
+  "schema": 3,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/interfaces/draft-IERC1822.sol": "73653312bc2eda0ec231553a5295242eaef2d4f46a023532d45fe76cbd0f565f",
+    "contracts/interfaces/IERC1967.sol": "c4e901318ab6d4963582c62c62ce988a34c68dbae71846b67decacde79e9a317",
+    "contracts/NestedLedger.sol": "1b5dc46aca10b112fcf126bebe947fca73640ac4e4b76af8164174db42ae0712",
+    "contracts/proxy/beacon/IBeacon.sol": "c1c9726bbb0ec4c540c7c98059dcded69a8586b46c168036672381033ee76239",
+    "contracts/proxy/ERC1967/ERC1967Proxy.sol": "a06fe97082355529c1da9076ea6c4518875ca9fdb1a4fa1e194c35cff21b29a1",
+    "contracts/proxy/ERC1967/ERC1967Utils.sol": "58c5b19893bf3d7f9e1aa0edc5b908b915eb7af4381800deb425a6e5331f4432",
+    "contracts/proxy/Proxy.sol": "5f5081378d4bc82b814b0d64990b7f7b9c69697593b73a3341f4a269940ba540",
+    "contracts/proxy/utils/Initializable.sol": "f527a063813c2bf60c153fb08e38539578935402894fcc36fac42324ca325d3b",
+    "contracts/proxy/utils/UUPSUpgradeable.sol": "dc5dbb1675e3ca321b482eb6665b00a3b876f2119da1f0add8ef172a63eba2e1",
+    "contracts/utils/Address.sol": "f1a9255dbc40cf9ae7c786abed3b022691a9d24bca0c7f05dc60e63421d405ab",
+    "contracts/utils/Errors.sol": "0704b9d6c032cca8512a3bc3f30f49f86f1f03102d2896a3d23e794b82efea66",
+    "contracts/utils/StorageSlot.sol": "75704538dcb223239280c6726d9a31cf769a7816718517c997fc7d63bdb70778"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "faccf23cc750ae576aa0df6a6345b8fa4c8f4cf5a53425b91091dc04757a6fda"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "89ec4eb31e2ad1c6066c6d70f3284017d3a2c01d88e01be39d2af472eab43899",
+    "specification.json": "89b48abbc57a4eeec372d71710fccba970b8bb263de046d18218f77133305481",
+    "LICENSE": "13cd784a6c31361f0e0c6aa3b410a1cb9a079868b7314c13e3eb8a75351746b9"
+  },
+  "category": "proxy-authorization",
+  "specification": "specification.json",
+  "scan": null,
+  "layout": {
+    "baseline": {
+      "source": "contracts/NestedLedger.sol",
+      "contract": "NestedLedgerV1"
+    },
+    "candidate": {
+      "source": "contracts/NestedLedger.sol",
+      "contract": "NestedLedgerV2"
+    },
+    "negative_control": {
+      "source": "contracts/NestedLedger.sol",
+      "contract": "RejectedWidthControl"
+    },
+    "upgrades_core": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/Council.sol": "b6788bad8fb0dcb5a3d388578691f3a44303c7e39ed572e37c434a78304a1059"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "dab49670a02f3d561031de0b9078c9112d626e6d248943dbc154e9624a767443"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "be6885f1b4aee4ccff32edc6739b6a659a75a53f8d82889d935701b9cb1251dc",
+    "specification.json": "c98c03e1dd5f033c5f8e57ba079af82a5e43564eb316df059ccf9b53d9a96f1d"
+  },
+  "category": "governance-roles",
+  "specification": "specification.json",
+  "scan": null
+}

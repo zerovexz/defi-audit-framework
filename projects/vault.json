@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "synthetic-vault",
+  "source": "fixtures/vault",
+  "authorization": "project-owned synthetic Solidity fixture",
+  "environment": "isolated-local-wsl",
+  "network": false,
+  "actions": ["compile", "evm-test", "static-review", "exact-arithmetic"]
+}

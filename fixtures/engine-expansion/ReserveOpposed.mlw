@@ -1,0 +1,8 @@
+module ReserveOpposed
+  use int.Int
+
+  let unused_reserve (cash demand: int) : (int, int)
+    requires { cash >= demand /\ demand > 0 }
+    ensures  { let (paid, reserve) = result in paid + reserve = cash }
+  = (demand, cash)
+end

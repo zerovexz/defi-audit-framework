@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/adv-bridge-guards-source-open.json",
+    "sha256": "ca5db4d6c5f8ff59f985a26006dc90f0d4605ff094c4e916f11388232800c1d6"
+  },
+  "description": "Approved isolated direct-book authorization measurements.",
+  "packages": {
+    "books": {
+      "manifest_sha256": "39667fdf85da2af6306ee7c5c88b6bc628197ddd6bdc4992c58a18d9990b34b8",
+      "mode": "execute",
+      "source": "assessments/adv-bridge-guards-source-open"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Process durability, arbitrary storage/actors/receipts, real-chain finality and deployed bridges."
+  ]
+}

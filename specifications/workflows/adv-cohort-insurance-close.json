@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/adv-cohort-insurance-close.json",
+    "sha256": "754495cdc4bd2870e9715b96f708cc19fb27bda30e0dd71de7a71b78a2a3316c"
+  },
+  "description": "Approved educational signed portfolio accounting observation.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "5cef12a978a710dea59ad94d7eb8ccf0db10ab0da4479091af80997d126770da",
+      "mode": "execute",
+      "source": "assessments/advanced-cohort-partial-insurance--close-all"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Real collateral, authorization, oracle truth, liquidation liquidity and production deployment."
+  ]
+}

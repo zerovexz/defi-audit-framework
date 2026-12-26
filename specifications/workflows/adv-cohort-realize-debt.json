@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/adv-cohort-realize-debt.json",
+    "sha256": "d045935bbfa79da1f5ffae393c074e3e8bd1c25facf46130eb537d80b4b96166"
+  },
+  "description": "Approved educational signed portfolio accounting observation.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "c73c67dd9a8a356fa22d4ef9986708fe44d9c8ab62a432b9cec900e0f7c3cc75",
+      "mode": "execute",
+      "source": "assessments/advanced-cohort-positive-realization--debt-reset"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Real collateral, authorization, oracle truth, liquidation liquidity and production deployment."
+  ]
+}

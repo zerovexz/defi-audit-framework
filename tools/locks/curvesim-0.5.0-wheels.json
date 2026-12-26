@@ -1,0 +1,16 @@
+[
+  {
+    "project": "curvesim",
+    "version": "0.5.0",
+    "filename": "curvesim-0.5.0-py3-none-any.whl",
+    "sha256": "ee6449cb8f5b2fedcef863aa30a0bda1625c8ab317b92ee3daf63840106a2ff8",
+    "url": "https://files.pythonhosted.org/packages/0a/6e/b992322328be6ed761ca40ed531bfb20ea9d1c1a37597f1cd29c180e3c8c/curvesim-0.5.0-py3-none-any.whl"
+  },
+  {
+    "project": "gmpy2",
+    "version": "2.2.1",
+    "filename": "gmpy2-2.2.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "sha256": "30fba6f7cf43fb7f8474216701b5aaddfa5e6a06d560e88a67f814062934e863",
+    "url": "https://files.pythonhosted.org/packages/96/8d/d017599d6db8e9b96d6e84ea5102c33525cb71c82876b1813a2ece5d94ec/gmpy2-2.2.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+  }
+]

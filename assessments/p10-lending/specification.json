@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "property": "L10-ACCRUAL-ROUND",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference",
+      "symbol": "mul_ScalarTruncate",
+      "assumptions": "Nonnegative fixed-point rate and scalar without uint256 overflow."
+    },
+    {
+      "property": "L10-ZERO-RATE",
+      "operator": "floor_mul_div",
+      "origin": "independent_reference",
+      "symbol": "mul_ScalarTruncate",
+      "assumptions": "Zero rate yields zero accrued units."
+    },
+    {
+      "property": "L10-TRUNCATE",
+      "operator": "floor_mul_div",
+      "origin": "benchmark_specification",
+      "symbol": "truncate",
+      "assumptions": "Discard eighteen fractional decimals."
+    },
+    {
+      "property": "L10-RECORDER-CONTROL",
+      "operator": "floor_mul_div",
+      "origin": "calibration_control",
+      "symbol": "mul_ScalarTruncate",
+      "assumptions": "Same rate and scalar in a locally varied observation."
+    }
+  ],
+  "limitations": [
+    "Compound fixed-point arithmetic only. Lending positions, interest updates, liquidations and collateral are out of scope."
+  ]
+}

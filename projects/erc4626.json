@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "id": "synthetic-erc4626",
+  "source": "fixtures/erc4626",
+  "authorization": "project-owned synthetic no-fee vault and read-only controls",
+  "engine_actions": ["forge-interface-properties", "hypothesis-arithmetic-model"],
+  "network": false
+}

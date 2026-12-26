@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "checks": [
+    {"property":"B11-OPTIONAL-RETURN","operator":"equal","origin":"benchmark_specification","symbol":"safeTransfer","assumptions":"A successful call with empty return data is supported by this SafeERC20 version. The local token records ordinary balances."},
+    {"property":"B11-BALANCE","operator":"difference","origin":"independent_reference","symbol":"safeTransfer","assumptions":"The empty-return token debits exactly the funded amount sent in the controlled case."},
+    {"property":"B11-FALSE-RETURN","operator":"equal","origin":"benchmark_specification","symbol":"safeTransfer","assumptions":"The local token explicitly returns false and does not change any balance."}
+  ],
+  "limitations": ["Three local observations of SafeERC20 return handling. No rebasing, callbacks, fee-token EVM behavior or mainnet interaction."]
+}

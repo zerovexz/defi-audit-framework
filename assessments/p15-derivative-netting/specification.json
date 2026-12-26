@@ -1,0 +1,97 @@
+{
+  "schema": 4,
+  "checks": [
+    {
+      "property": "K15-NET-FUNDING",
+      "symbol": "settle",
+      "requirement": "derivative-netting",
+      "assumptions": "Positive equity is margin plus both signed marks less funding.",
+      "operator": "difference_of_sum",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "K15-NO-INSURANCE",
+      "symbol": "settle",
+      "requirement": "derivative-netting",
+      "assumptions": "A surplus does not draw from insurance.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "K15-INSOLVENT-NO-RECEIPT",
+      "symbol": "settle",
+      "requirement": "derivative-netting",
+      "assumptions": "A deficit pays no positive equity to the trader.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "K15-INSURANCE-EXHAUSTED",
+      "symbol": "settle",
+      "requirement": "derivative-netting",
+      "assumptions": "A shortfall can draw the entire available insurance balance.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "K15-EXPLICIT-LOSS",
+      "symbol": "settle",
+      "requirement": "derivative-netting",
+      "assumptions": "Residual risk is the gross mark and funding loss less margin and available insurance.",
+      "operator": "difference_of_sum",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "K15-LOSS-RECONCILIATION",
+      "symbol": "settle",
+      "requirement": "derivative-netting",
+      "assumptions": "Margin, insurance and uncovered loss sum to the independently stated position loss.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "K15-FULLY-COVERED",
+      "symbol": "settle",
+      "requirement": "derivative-netting",
+      "assumptions": "A sufficiently funded reserve leaves no uncovered liability.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "K15-RESERVE-REMAINDER",
+      "symbol": "settle",
+      "requirement": "derivative-netting",
+      "assumptions": "The reserve falls by 19 approved shortfall units.",
+      "operator": "difference",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "K15-NEGATIVE-FUNDING",
+      "symbol": "settle",
+      "requirement": "derivative-netting",
+      "assumptions": "A funding credit of three places net equity exactly at the zero boundary.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "K15-NO-DRAW-AT-ZERO",
+      "symbol": "settle",
+      "requirement": "derivative-netting",
+      "assumptions": "Zero ending equity does not withdraw any insurance.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    },
+    {
+      "property": "K15-NO-REPEAT",
+      "symbol": "settle",
+      "requirement": "derivative-netting",
+      "assumptions": "A second settlement of the same ledger is rejected.",
+      "operator": "equal",
+      "origin": "independent_reference"
+    }
+  ],
+  "limitations": [
+    "Two signed hypothetical marks, signed funding and one preapproved insurance reserve. No price or venue discovery.",
+    "One fixed settlement operation, no realized on-chain position or asset delivery."
+  ]
+}

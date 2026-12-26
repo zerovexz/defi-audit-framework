@@ -1,0 +1,128 @@
+{
+  "inputs": {
+    "specifications/intake/fresh-custody.json": "fe4e1d158c172e08f76b1cef788dd02c2e72fbf96e344362ed4c32975253f777",
+    "specifications/intake/fresh-native.native.json": "8de0fc9fe8717c3da7658681634091920bcffccd1a0d50b5e466904d3882d4f5",
+    "specifications/intake/fresh-perpetual.json": "872461c718ff0ae2a5ab613e624e82c6ba4dbf16afb6741b3056b9bfa7f093c5"
+  },
+  "limits": "Independent arithmetic journal reviewed before execution. Same development agent authored package source and review. Opposed claims are reporting controls, not source defects.",
+  "native_expected": {
+    "exact-settlement": "verified",
+    "insufficient-liability": "verified",
+    "insufficient-reserve": "verified",
+    "invalid-frame": "verified",
+    "partial-settlement": "verified",
+    "short-receipt": "verified"
+  },
+  "opposed_claims": [
+    {
+      "case": "perpetual",
+      "expected": "discrepancy",
+      "id": "paid-keeper",
+      "value": 0
+    },
+    {
+      "case": "custody",
+      "expected": "discrepancy",
+      "id": "settled-returned",
+      "value": 47
+    }
+  ],
+  "policy": {
+    "path": "specifications/financial/fresh-source-transfer.md",
+    "sha256": "0d707b9d5220c9875bb9c0a5ca66c687d454ac9edeca92675abcfd9a6a4cbcea"
+  },
+  "roles": {
+    "custody": {
+      "external-custody": [
+        "token-delivery",
+        "unsupported",
+        []
+      ],
+      "repayment-settled": [
+        "temporary-liquidity-close",
+        "verified",
+        [
+          "settled-commit",
+          "settled-receipt-returned",
+          "repayment-accounted",
+          "advance-accounted"
+        ]
+      ],
+      "rolls-back": [
+        "temporary-liquidity-close",
+        "verified",
+        [
+          "underpaid-commit",
+          "pool-rollback",
+          "borrower-rollback",
+          "underpaid-returned",
+          "underpaid-sent"
+        ]
+      ]
+    },
+    "perpetual": {
+      "funding-effect": [
+        "signed-accounting",
+        "verified",
+        [
+          "fund-ok",
+          "fund-margin",
+          "fund-reserve"
+        ]
+      ],
+      "keeper-actual-token": [
+        "token-delivery",
+        "incomplete",
+        [
+          "keeper-token-receipt"
+        ]
+      ],
+      "keeper-attributed": [
+        "signed-accounting",
+        "verified",
+        [
+          "paid-keeper",
+          "other-keeper",
+          "keeper-attribution",
+          "keeper-total"
+        ]
+      ],
+      "live-market-truth": [
+        "oracle-source-validation",
+        "unsupported",
+        []
+      ],
+      "mark-provenance": [
+        "oracle-source-validation",
+        "verified",
+        [
+          "record-ok",
+          "other-rejected",
+          "other-mark",
+          "other-round",
+          "mark-matches-registry",
+          "round-matches-registry"
+        ]
+      ],
+      "position-settles": [
+        "signed-accounting",
+        "verified",
+        [
+          "position-closed",
+          "paid-trader",
+          "closed-margin",
+          "closed-reserve",
+          "close-conserved"
+        ]
+      ],
+      "round-rejects": [
+        "oracle-source-validation",
+        "verified",
+        [
+          "round-rejected"
+        ]
+      ]
+    }
+  },
+  "schema": 1
+}

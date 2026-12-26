@@ -1,0 +1,15 @@
+fixtures/ledger.json text eol=lf
+
+fixtures/vault/* text eol=lf
+projects/vault.json text eol=lf
+tools/vault_runner.sh text eol=lf
+
+fixtures/sequence/** text eol=lf
+projects/sequence.json text eol=lf
+
+fixtures/erc4626/** text eol=lf
+projects/erc4626.json text eol=lf
+
+fixtures/lending/** text eol=lf
+projects/lending.json text eol=lf
+tools/vendor/pashov/entry_points.py text eol=lf

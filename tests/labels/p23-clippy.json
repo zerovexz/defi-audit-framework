@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "findings": [
+    {
+      "rule": "clippy::unwrap_used",
+      "source": "credit-assurance/src/lib.rs",
+      "line": 8
+    }
+  ],
+  "clean_control": {
+    "source": "credit-assurance/src/lib.rs",
+    "first": 3,
+    "last": 5
+  }
+}

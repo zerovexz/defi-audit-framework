@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/settle-residual-repair.json",
+    "sha256": "47c1b673cba7f4059ee236385d6ed3ce84fa6b6c070b3b024a762532f8310610"
+  },
+  "description": "Approved local educational reserve settlement.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "a231158f131f9b653193ff6e467ba38529b97c6c2d40e14504fe5afa5d2f7369",
+      "mode": "execute",
+      "source": "assessments/settle-residual-repair"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Market accuracy, external token behavior and real custody are unassessed."
+  ]
+}

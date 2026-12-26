@@ -1,0 +1,668 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "opening-pool"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 100
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "opening-pool",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "opening-borrower"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "opening-borrower",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "paid-commit"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "paid-commit",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "paid-pool"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 101
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "paid-pool",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "paid-borrower"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 19
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "paid-borrower",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "paid-sent"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "paid-sent",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "paid-returned"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 31
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "paid-returned",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "paid-receipt-sent"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "paid-receipt-sent",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "paid-receipt-returned"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 31
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "paid-receipt-returned",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "underpaid-commit"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "underpaid-commit",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "underpaid-pool"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 101
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "underpaid-pool",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "underpaid-borrower"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 19
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "underpaid-borrower",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "underpaid-sent"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "underpaid-sent",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "underpaid-returned"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 31
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "underpaid-returned",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "underpaid-receipt-sent"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 30
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "underpaid-receipt-sent",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "underpaid-receipt-returned"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 31
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "underpaid-receipt-returned",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "settled-commit"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "settled-commit",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "settled-pool"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 103
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "settled-pool",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "settled-borrower"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 17
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "settled-borrower",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "settled-sent"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 47
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "settled-sent",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "settled-returned"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 50
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "settled-returned",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "settled-receipt-sent"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 17
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "settled-receipt-sent",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "settled-receipt-returned"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 19
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "settled-receipt-returned",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "paid-pool"
+        },
+        "relation": "equal",
+        "right": {
+          "fact": "underpaid-pool"
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "pool-rollback",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "paid-borrower"
+        },
+        "relation": "equal",
+        "right": {
+          "fact": "underpaid-borrower"
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "borrower-rollback",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "settled-returned"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "fact": "paid-returned"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "settled-receipt-returned"
+          }
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "repayment-accounted",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "settled-sent"
+        },
+        "relation": "equal",
+        "right": {
+          "left": {
+            "fact": "paid-sent"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "settled-receipt-sent"
+          }
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "advance-accounted",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "settled-pool"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "settled-borrower"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 120
+        }
+      },
+      "assumptions": "Project-owned local custody ledger, one funded borrower and one facility.",
+      "id": "cash-conserved",
+      "limit": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+      "purpose": "assessment",
+      "requirement": "temporary-liquidity-close",
+      "when": null
+    }
+  ],
+  "description": "Actual local custody transfers, receipt reconciliation and rollback within one transaction.",
+  "measurements": {
+    "opening-borrower": {
+      "origin": "independent_reference",
+      "property": "OBS-02",
+      "unit": "cash-unit"
+    },
+    "opening-pool": {
+      "origin": "independent_reference",
+      "property": "OBS-01",
+      "unit": "cash-unit"
+    },
+    "paid-borrower": {
+      "origin": "independent_reference",
+      "property": "OBS-05",
+      "unit": "cash-unit"
+    },
+    "paid-commit": {
+      "origin": "independent_reference",
+      "property": "OBS-03",
+      "unit": "status"
+    },
+    "paid-pool": {
+      "origin": "independent_reference",
+      "property": "OBS-04",
+      "unit": "cash-unit"
+    },
+    "paid-receipt-returned": {
+      "origin": "independent_reference",
+      "property": "OBS-09",
+      "unit": "cash-unit"
+    },
+    "paid-receipt-sent": {
+      "origin": "independent_reference",
+      "property": "OBS-08",
+      "unit": "cash-unit"
+    },
+    "paid-returned": {
+      "origin": "independent_reference",
+      "property": "OBS-07",
+      "unit": "cash-unit"
+    },
+    "paid-sent": {
+      "origin": "independent_reference",
+      "property": "OBS-06",
+      "unit": "cash-unit"
+    },
+    "settled-borrower": {
+      "origin": "independent_reference",
+      "property": "OBS-19",
+      "unit": "cash-unit"
+    },
+    "settled-commit": {
+      "origin": "independent_reference",
+      "property": "OBS-17",
+      "unit": "status"
+    },
+    "settled-pool": {
+      "origin": "independent_reference",
+      "property": "OBS-18",
+      "unit": "cash-unit"
+    },
+    "settled-receipt-returned": {
+      "origin": "independent_reference",
+      "property": "OBS-23",
+      "unit": "cash-unit"
+    },
+    "settled-receipt-sent": {
+      "origin": "independent_reference",
+      "property": "OBS-22",
+      "unit": "cash-unit"
+    },
+    "settled-returned": {
+      "origin": "independent_reference",
+      "property": "OBS-21",
+      "unit": "cash-unit"
+    },
+    "settled-sent": {
+      "origin": "independent_reference",
+      "property": "OBS-20",
+      "unit": "cash-unit"
+    },
+    "underpaid-borrower": {
+      "origin": "independent_reference",
+      "property": "OBS-12",
+      "unit": "cash-unit"
+    },
+    "underpaid-commit": {
+      "origin": "independent_reference",
+      "property": "OBS-10",
+      "unit": "status"
+    },
+    "underpaid-pool": {
+      "origin": "independent_reference",
+      "property": "OBS-11",
+      "unit": "cash-unit"
+    },
+    "underpaid-receipt-returned": {
+      "origin": "independent_reference",
+      "property": "OBS-16",
+      "unit": "cash-unit"
+    },
+    "underpaid-receipt-sent": {
+      "origin": "independent_reference",
+      "property": "OBS-15",
+      "unit": "cash-unit"
+    },
+    "underpaid-returned": {
+      "origin": "independent_reference",
+      "property": "OBS-14",
+      "unit": "cash-unit"
+    },
+    "underpaid-sent": {
+      "origin": "independent_reference",
+      "property": "OBS-13",
+      "unit": "cash-unit"
+    }
+  },
+  "provenance": "Explicit reviewed candidate observations and expectations fe4e1d158c172e08f76b1cef788dd02c2e72fbf96e344362ed4c32975253f777.",
+  "recording_order": [
+    "opening-pool",
+    "opening-borrower",
+    "paid-commit",
+    "paid-pool",
+    "paid-borrower",
+    "paid-sent",
+    "paid-returned",
+    "paid-receipt-sent",
+    "paid-receipt-returned",
+    "underpaid-commit",
+    "underpaid-pool",
+    "underpaid-borrower",
+    "underpaid-sent",
+    "underpaid-returned",
+    "underpaid-receipt-sent",
+    "underpaid-receipt-returned",
+    "settled-commit",
+    "settled-pool",
+    "settled-borrower",
+    "settled-sent",
+    "settled-returned",
+    "settled-receipt-sent",
+    "settled-receipt-returned"
+  ],
+  "route": "solidity",
+  "schema": 1
+}

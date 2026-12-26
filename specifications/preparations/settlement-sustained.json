@@ -1,0 +1,33 @@
+{
+  "alias": "book",
+  "description": "Supplemental original-source sustained queue measurement.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/SettlementBook.sol"
+    ],
+    "tests": [
+      "checks/Observe.t.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/settlement-sustained.json",
+    "sha256": "e3a64996a9ba469ad71533b324587202dce95c237457d9be62cc28496b304544"
+  },
+  "name": "settlement-sustained",
+  "profile": "recorded-relations",
+  "project": "settlement-sustained",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/settlement-sustained",
+  "source_root": "contracts",
+  "unassessed": [
+    "General callback gas, unbounded persistent retry storage and production deployment behavior remain outside this trace."
+  ]
+}

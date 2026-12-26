@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "manifest_sha256": "80aae8602c0cb9e41d90b368dda8a6496662a839344ec9949683f74f5d6803c0",
+  "labels": {
+    "R10-PRINCIPAL": "matched_control",
+    "R10-DURATION-ROLE": "matched_control",
+    "R10-FIRST-RATE": "matched_control",
+    "R10-FIRST-MID": "matched_control",
+    "R10-FIRST-END": "matched_control",
+    "R10-CLOCK-CAP": "matched_control",
+    "R10-FIRST-CLAIMS": "matched_control",
+    "R10-SECOND-MID": "matched_control",
+    "R10-TOTAL-CLAIMS": "matched_control",
+    "R10-CASH-RECONCILE": "matched_control",
+    "R10-FUNDING-GATE": "matched_control",
+    "R10-TOKEN-BOUNDARY": "matched_control",
+    "R10-RECORDER-CONTROL": "seeded_measurement_discrepancy"
+  }
+}

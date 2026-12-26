@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/advanced-concentrated-boundary.json",
+    "sha256": "abc277aae04c5fea76caa6e59b6e27f69c9ea040b311fa57cee1410354cc25b5"
+  },
+  "description": "Approved educational concentrated liquidity implementation and full-state observer.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "50c6e56e65ed411a41344f7c64e64ebb0cf56031e1d6bdeebfd6d312c84bc5fd",
+      "mode": "execute",
+      "source": "assessments/advanced-concentrated-boundary"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "General concentrated-liquidity AMMs, unusual assets, live pricing and production deployment."
+  ]
+}

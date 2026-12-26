@@ -1,0 +1,20 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/QueuedClaims.sol": "e206ee9ee0696dde795cd29ba1fb9f09da48fcec6875fcf7a8db45448124fd3d"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "bdb01a822892ada0f31283bce77564456aa9511739264c6266ad785df5d6cfac"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "3f583326689e4b530dfeb46c3ffcd236a57f9a9611d006feb9f1eca2eafa7d08",
+    "specification.json": "75a88eace64a798308b2dc7564a8407502a291a16dff91e06707753d3a745c95"
+  },
+  "category": "reserve-and-rewards",
+  "specification": "specification.json",
+  "scan": null
+}

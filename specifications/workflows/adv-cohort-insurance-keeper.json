@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/adv-cohort-insurance-keeper.json",
+    "sha256": "3320190bc29d56847e73d2ab989f530f7a4d881fcfecb4e69cede81d27a6dd1a"
+  },
+  "description": "Approved educational signed portfolio accounting observation.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "4b5841d8fb0f8b7e6f719a1cac75bb311318aedd9dddaa4a110f47610c9d8784",
+      "mode": "execute",
+      "source": "assessments/advanced-cohort-partial-insurance--keeper-floor"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Real collateral, authorization, oracle truth, liquidation liquidity and production deployment."
+  ]
+}

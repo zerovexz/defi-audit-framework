@@ -1,0 +1,33 @@
+{
+  "alias": "pool",
+  "description": "Approved educational signed portfolio accounting observation.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/Cohort.sol"
+    ],
+    "tests": [
+      "contracts/Recorder.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/adv-cohort-fund-cap.json",
+    "sha256": "682beab39bb5ace11fe9b3f663f4c1dff30efef3ee2f337b8e02794566d17672"
+  },
+  "name": "adv-cohort-fund-cap",
+  "profile": "recorded-relations",
+  "project": "adv-cohort-fund-cap",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/advanced-cohort-funding-withdrawal--insurance",
+  "source_root": "contracts",
+  "unassessed": [
+    "Real collateral, authorization, oracle truth, liquidation liquidity and production deployment."
+  ]
+}

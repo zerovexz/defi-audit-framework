@@ -1,0 +1,34 @@
+{
+  "alias": "pool",
+  "description": "Approved educational stable-pool liquidity transitions.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/StablePool.sol",
+      "contracts/Asset.sol"
+    ],
+    "tests": [
+      "contracts/Recorder.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/adv-stable-mint-up.json",
+    "sha256": "8c7e61fcb47879f1bb8eb258b446d953dbff4e6c61ea09ec757e0a12202a6def"
+  },
+  "name": "adv-stable-mint-up",
+  "profile": "recorded-relations",
+  "project": "adv-stable-mint-up",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/adv-stable-mint-up",
+  "source_root": "contracts",
+  "unassessed": [
+    "Production Curve, arbitrary amplification/rates/assets, full closure, live prices and economic robustness."
+  ]
+}

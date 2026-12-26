@@ -1,0 +1,591 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "row-01"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 110
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-01",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-02"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-02",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-03"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 65
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-03",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-04"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-04",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-05"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 40
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-05",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-06"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-06",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-07"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-07",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-08"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-08",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-09"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 40
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-09",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-10"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-10",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-11"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 65
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-11",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-12"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 70
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-12",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-13"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 1
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-13",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-14"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-14",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-15"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 65
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-15",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-16"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-16",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-17"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "status",
+          "value": 0
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-17",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-18"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 5
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-18",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "row-19"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 140
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "row-19",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "row-05"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "row-06"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 110
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "first-conservation",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "fact": "row-12"
+          },
+          "op": "sum",
+          "right": {
+            "fact": "row-06"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 140
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "funded-conservation",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "left": {
+            "left": {
+              "fact": "row-14"
+            },
+            "op": "sum",
+            "right": {
+              "fact": "row-06"
+            }
+          },
+          "op": "sum",
+          "right": {
+            "fact": "row-15"
+          }
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "settlement-unit",
+          "value": 140
+        }
+      },
+      "assumptions": "Explicit internal accounting units, fixed local inputs and supplied recovery funding.",
+      "id": "closed-conservation",
+      "limit": "Only the declared educational scenario; no production, general source equivalence or permanent-failure liveness.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "vyper-component-settlement",
+      "when": null
+    }
+  ],
+  "description": "Independent educational accounting and lifecycle assertions.",
+  "packages": {
+    "package": {
+      "input_sha256": "ab7f6a0fe7ad86e0908c5ff75e0d337c4392146a9f5486eb2361e456e38a9bfe",
+      "manifest_sha256": "166fc68dde35d0b58a3365367be1b1de4d457f9c3dea6dd0d95979001689dd1a",
+      "measurements": {
+        "row-01": {
+          "case": 1,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "settlement-unit"
+        },
+        "row-02": {
+          "case": 2,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "settlement-unit"
+        },
+        "row-03": {
+          "case": 3,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "settlement-unit"
+        },
+        "row-04": {
+          "case": 4,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "status"
+        },
+        "row-05": {
+          "case": 5,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "settlement-unit"
+        },
+        "row-06": {
+          "case": 6,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "settlement-unit"
+        },
+        "row-07": {
+          "case": 7,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "settlement-unit"
+        },
+        "row-08": {
+          "case": 8,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "status"
+        },
+        "row-09": {
+          "case": 9,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "settlement-unit"
+        },
+        "row-10": {
+          "case": 10,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "settlement-unit"
+        },
+        "row-11": {
+          "case": 11,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "settlement-unit"
+        },
+        "row-12": {
+          "case": 12,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "settlement-unit"
+        },
+        "row-13": {
+          "case": 13,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "status"
+        },
+        "row-14": {
+          "case": 14,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "settlement-unit"
+        },
+        "row-15": {
+          "case": 15,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "settlement-unit"
+        },
+        "row-16": {
+          "case": 16,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "settlement-unit"
+        },
+        "row-17": {
+          "case": 17,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "status"
+        },
+        "row-18": {
+          "case": 18,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "settlement-unit"
+        },
+        "row-19": {
+          "case": 19,
+          "metric": "value",
+          "origin": "independent_reference",
+          "property": "P25-VYPER-SETTLEMENT",
+          "unit": "settlement-unit"
+        }
+      },
+      "project": "cycle2-vyper-opposed",
+      "route": "vyper"
+    }
+  },
+  "schema": 2
+}

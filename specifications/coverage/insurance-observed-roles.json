@@ -1,0 +1,43 @@
+{
+  "assertion_plan": {
+    "path": "specifications/assurance/insurance-sequence.json",
+    "sha256": "fc1c4b6f645c73afd91d90dba3a042d8b603d1ee7cecd0154c3a7515f415c497"
+  },
+  "description": "Explicit measurements of the scoped shared-insurance run.",
+  "obligations": {
+    "observed-insurance": {
+      "requirement": "composition-accounting",
+      "roles": {
+        "cash": [
+          "epoch-6-cash"
+        ],
+        "debt-carry": [
+          "epoch-2-amber-debt",
+          "epoch-2-cedar-debt",
+          "epoch-2-indigo-debt"
+        ],
+        "end-debt-budget": [
+          "epoch-2-budget-five"
+        ],
+        "internal-state": [
+          "epoch-6-indigo-debt"
+        ],
+        "replenishment": [
+          "epoch-4-total-debt",
+          "epoch-4-cash",
+          "epoch-4-funding-reconciled"
+        ],
+        "required-zero-claim-role": [
+          "epoch-6-nonzero-claim-payout"
+        ],
+        "tie-priority": [
+          "epoch-1-amber-paid",
+          "epoch-1-cedar-paid",
+          "epoch-1-indigo-paid"
+        ]
+      },
+      "scope": "Scenario measurements anchored to the approved typed assertion plan."
+    }
+  },
+  "schema": 1
+}

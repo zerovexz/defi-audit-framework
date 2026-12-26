@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/adv-cohort-insurance-debt.json",
+    "sha256": "820aade152f30981fbd9a564a9af6bb3883904a8cc209a8cd1e8fdb3454a5e16"
+  },
+  "description": "Approved educational signed portfolio accounting observation.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "57858d1e12c8a34c13822d1f9effc3c4f6c48e7d60a3ff3a41b99fa0b10c2b0c",
+      "mode": "execute",
+      "source": "assessments/advanced-cohort-partial-insurance--debt-reset"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Real collateral, authorization, oracle truth, liquidation liquidity and production deployment."
+  ]
+}

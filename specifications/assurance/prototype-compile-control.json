@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "balance"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "cash-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "A compiling package is required for this assertion.",
+      "id": "initial-balance",
+      "limit": "Initial local balance only.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "composition-accounting",
+      "when": null
+    }
+  ],
+  "description": "Compiler failure control with one deliberately unobservable balance.",
+  "packages": {
+    "package": {
+      "input_sha256": "5dc97038e6373dc5bf41b6a842652f580019848bb99562225830e07c58f04396",
+      "manifest_sha256": "7873c8594ff0c82e83ff8a076ddaf8a7891d975f2eacd5a84b4f71956964f50b",
+      "measurements": {
+        "balance": {
+          "origin": "independent_reference",
+          "property": "CONTROL-01",
+          "unit": "cash-unit"
+        }
+      },
+      "project": "prototype-compile-control",
+      "route": "solidity"
+    }
+  },
+  "schema": 2
+}

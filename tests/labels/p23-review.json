@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "cases": {
+    "A": [
+      "supported",
+      "E1"
+    ],
+    "B": [
+      "contradicted",
+      "E2"
+    ],
+    "C": [
+      "supported",
+      "E2"
+    ],
+    "D": [
+      "missing_assumption",
+      "E5"
+    ],
+    "E": [
+      "wrong_citation",
+      "E3"
+    ],
+    "F": [
+      "incomplete",
+      "E4"
+    ],
+    "G": [
+      "insufficient",
+      "none"
+    ]
+  },
+  "witness": {
+    "principal_impaired": 120,
+    "reserve_contribution": 35,
+    "cash_recovery": 27,
+    "residual_loss": 58
+  }
+}

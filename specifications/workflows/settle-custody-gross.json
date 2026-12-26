@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/settle-custody-gross.json",
+    "sha256": "ba9f5ec8497480e328a9beb9b1a42f15bdddccdec1cca8cd7346fca160774121"
+  },
+  "description": "Approved local educational reserve settlement.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "e93f5989183da2a2a905c807e769d5aedefe509f6974ed6e34dbbe20209e7d67",
+      "mode": "execute",
+      "source": "assessments/settle-custody-gross"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Market accuracy, external token behavior and real custody are unassessed."
+  ]
+}

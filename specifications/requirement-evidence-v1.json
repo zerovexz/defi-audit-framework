@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "anchors": [
+    {
+      "requirement": "token-fee-delivery",
+      "support": "implementation",
+      "job": "25cdef7e957e498cac2560672fbdcf9d",
+      "sha256": "5c277c81ba521d7a9cf46de88fe17ce16874dcf10ccbd54cb956161c9df8081a",
+      "tool": "implementation_observation",
+      "property": "B14-CREDIT-NET",
+      "checks": 1
+    },
+    {
+      "requirement": "token-rebase-shares",
+      "support": "implementation",
+      "job": "25cdef7e957e498cac2560672fbdcf9d",
+      "sha256": "5c277c81ba521d7a9cf46de88fe17ce16874dcf10ccbd54cb956161c9df8081a",
+      "tool": "implementation_observation",
+      "property": "B14-POST-REBASE-PRICING",
+      "checks": 1
+    },
+    {
+      "requirement": "migration-balance",
+      "support": "implementation",
+      "job": "6ce05f341a3242ee8260d564d97241b5",
+      "sha256": "63ba85835017d4c4d92e02f5476cd233dc83ce45ea6201bdc6aeb522dbd23ae5",
+      "tool": "implementation_observation",
+      "property": "C14-MIGRATED-AGGREGATE",
+      "checks": 1
+    },
+    {
+      "requirement": "namespace-retention",
+      "support": "implementation",
+      "job": "6ce05f341a3242ee8260d564d97241b5",
+      "sha256": "63ba85835017d4c4d92e02f5476cd233dc83ce45ea6201bdc6aeb522dbd23ae5",
+      "tool": "implementation_observation",
+      "property": "C14-NAMESPACE-MINIMUM",
+      "checks": 1
+    },
+    {
+      "requirement": "upgrade-authorized",
+      "support": "implementation",
+      "job": "6ce05f341a3242ee8260d564d97241b5",
+      "sha256": "63ba85835017d4c4d92e02f5476cd233dc83ce45ea6201bdc6aeb522dbd23ae5",
+      "tool": "implementation_observation",
+      "property": "C14-MIGRATION-ONCE",
+      "checks": 1
+    },
+    {
+      "requirement": "upgrade-layout",
+      "support": "compiler",
+      "job": "6ce05f341a3242ee8260d564d97241b5",
+      "sha256": "63ba85835017d4c4d92e02f5476cd233dc83ce45ea6201bdc6aeb522dbd23ae5",
+      "tool": "upgrades-core",
+      "property": "upgrade-layout",
+      "checks": 2
+    },
+    {
+      "requirement": "lending-loss-waterfall",
+      "support": "implementation",
+      "job": "57c2e3c40af140b2aee4a0917b26136a",
+      "sha256": "559c3dc8063dd9ce3c0b3ed8413e13f72b111d05c1266071466e9dc4551a2886",
+      "tool": "implementation_observation",
+      "property": "F14-RECONCILED",
+      "checks": 1
+    },
+    {
+      "requirement": "division-rounding",
+      "support": "implementation",
+      "job": "57c2e3c40af140b2aee4a0917b26136a",
+      "sha256": "559c3dc8063dd9ce3c0b3ed8413e13f72b111d05c1266071466e9dc4551a2886",
+      "tool": "implementation_observation",
+      "property": "F14-UNCOVERED",
+      "checks": 1
+    },
+    {
+      "requirement": "range-position-amounts",
+      "support": "implementation",
+      "job": "18bd20fcfb4e40f69e6ce99fb7587f93",
+      "sha256": "bb4caea96c7ae3e3a9a705b13e2da5d64308f4b5f40d3e3f97dcf5d146097d38",
+      "tool": "implementation_observation",
+      "property": "G14-INSIDE-X",
+      "checks": 1
+    },
+    {
+      "requirement": "native-batch-atomicity",
+      "support": "implementation",
+      "job": "b2891a5590594114bd587c1b788ec7fb",
+      "sha256": "3b3d6a6e926920880c0f2bc544901e849911f819dfef28fad51d090538a74fed",
+      "tool": "native-batch",
+      "property": "P14-BATCH-ATOMICITY",
+      "checks": 8
+    },
+    {
+      "requirement": "message-domain-order",
+      "support": "implementation",
+      "job": "f646e070196a443b9030d9db487b563e",
+      "sha256": "eec6361605290811ef5082a570d105850745b83323bac2e0039a6d374d6e5ea3",
+      "tool": "receipt-replay",
+      "property": "O14-RECEIPT-RECOVERY",
+      "checks": 8
+    },
+    {
+      "requirement": "circuit-public-binding",
+      "support": "constraint",
+      "job": "f9fbce2f6b854558bddbad7f804f62f1",
+      "sha256": "fb2875b1a4a96642fb5807df337f2c97ac37df3c2756d52656dff7fad195c02d",
+      "tool": "circom-r1cs",
+      "property": "Q12-R1CS-CONSERVE",
+      "checks": 3
+    },
+    {
+      "requirement": "proof-public-input-verification",
+      "support": "proof",
+      "job": "f9fbce2f6b854558bddbad7f804f62f1",
+      "sha256": "fb2875b1a4a96642fb5807df337f2c97ac37df3c2756d52656dff7fad195c02d",
+      "tool": "gnark-groth16",
+      "property": "Q13-BOUNDED-SUM-PROOF",
+      "checks": 3
+    }
+  ]
+}

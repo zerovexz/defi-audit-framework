@@ -1,0 +1,10 @@
+{
+  "files": {
+    "cases.json": "7713608fe1595c596096657a6219920d7bcd6b39b754b548fc3c6895916cc7f3",
+    "processor.rs": "d971f86e4386ba11b6005c67573534b66d15370c069ec4bb6a273cf1598bfe60"
+  },
+  "profile": "native-ledger-v1",
+  "profile_sha256": "d5c9091774df90a5114fc0b144ace9944eae52ae6f9df4928a91b7b14eab3305",
+  "schema": 1,
+  "toolchain": "1.92.0"
+}

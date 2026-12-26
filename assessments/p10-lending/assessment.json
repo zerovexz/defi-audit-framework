@@ -1,0 +1,21 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/ExponentialNoError.sol": "dd272760b2d9082db9c94f6198896402fe3681bf41fc3f9d8bba31ada290c3c5"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "b78146dcb569c6d5c352e24da00d7ec0a0fa8cefb32eecb0145cfaa3d70da5cd"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "LICENSE": "a5313ddb37e6343a90656fd17d8bc1421a7291ece9f67f4d10bfd89350f0c4dc",
+    "README.md": "15f6bed8019113465814b5f5486719708fbee4ca7e5a0c5b7ed379475286ef7d",
+    "specification.json": "175b05574d0a58b855c992ad24c0fae9db806949b6a022d82ec6cd7f0026b670"
+  },
+  "category": "lending-arithmetic",
+  "specification": "specification.json",
+  "scan": null
+}

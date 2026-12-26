@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/adv-cohort-fund-margin.json",
+    "sha256": "ef529b20774269bf8944b9d2f6f3cd1447dc87b95c3e90225d6d6291253da022"
+  },
+  "description": "Approved educational signed portfolio accounting observation.",
+  "packages": {
+    "pool": {
+      "manifest_sha256": "358077ed7ce7e69d13cda4aacd61cf6f0aa5955cc85a3d17db8e21454aa6d982",
+      "mode": "execute",
+      "source": "assessments/advanced-cohort-funding-withdrawal--net-maintenance"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Real collateral, authorization, oracle truth, liquidation liquidity and production deployment."
+  ]
+}

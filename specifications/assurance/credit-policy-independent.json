@@ -1,0 +1,633 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "first-loan"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 60
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "first-loan",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-limit"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 60
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "first-limit",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-receipt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "count",
+          "value": 1
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "first-receipt",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "opening-ledger-reconciles"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 250
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "opening-ledger-reconciles",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "above-limit-second-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "above-limit-second-debt",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-loan"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "second-loan",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "second-receipt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "count",
+          "value": 1
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "second-receipt",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "combined-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 80
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "combined-debt",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "last-fresh-tick"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "tick",
+          "value": 3
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "last-fresh-tick",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "stale-first-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 60
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "stale-first-debt",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "stale-second-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "stale-second-debt",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "stale-reserve"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 170
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "stale-reserve",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "stale-repayment-first-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 40
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "stale-repayment-first-debt",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "stale-repayment-reserve"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 190
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "stale-repayment-reserve",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "revised-quote"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 4
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "revised-quote",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "revised-quote-time"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "tick",
+          "value": 4
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "revised-quote-time",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "under-limit-withdrawal-preserves-collateral"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 20
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "under-limit-withdrawal-preserves-collateral",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "debt-free-withdrawal"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 1
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "debt-free-withdrawal",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "debt-free-scope-witness"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "debt-free-scope-witness",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "restored-reserve"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 250
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "restored-reserve",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "repaid-total-debt"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "repaid-total-debt",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "closing-ledger-reconciles"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 250
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "closing-ledger-reconciles",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "unapproved-price-unchanged"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "quote-unit",
+          "value": 6
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "unapproved-price-unchanged",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-loan"
+        },
+        "relation": "at_most",
+        "right": {
+          "fact": "first-limit"
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "pledged-loan-bound",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "first-loan"
+        },
+        "relation": "at_most",
+        "right": {
+          "unit": "credit-unit",
+          "value": 50
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "observed-budget-fifty",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "debt-free-withdrawal"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "credit-unit",
+          "value": 0
+        }
+      },
+      "assumptions": "Synthetic local reserves and authorized quote role. Fixed integer units.",
+      "id": "debt-conditioned-withdrawal",
+      "limit": "Applies to the named transition and registered policy in this trace.",
+      "package": "package",
+      "purpose": "assessment",
+      "requirement": "collateral-transition-health",
+      "when": {
+        "left": {
+          "unit": "credit-unit",
+          "value": 1
+        },
+        "relation": "at_most",
+        "right": {
+          "fact": "debt-free-scope-witness"
+        }
+      }
+    }
+  ],
+  "description": "Independently authored bounded lending and quote-clock policy.",
+  "packages": {
+    "package": {
+      "input_sha256": "f41f57886f6acd047d6bdbe2bb3349ddfdc89ca135a3c35b6e8445a3ac239e67",
+      "manifest_sha256": "20f6a910c0f7164d331615c3215a9cda3a1ea537a35c5aef98a5d3553eeb4f51",
+      "measurements": {
+        "above-limit-second-debt": {
+          "origin": "independent_reference",
+          "property": "CREDIT-5",
+          "unit": "credit-unit"
+        },
+        "closing-ledger-reconciles": {
+          "origin": "independent_reference",
+          "property": "CREDIT-22",
+          "unit": "credit-unit"
+        },
+        "combined-debt": {
+          "origin": "independent_reference",
+          "property": "CREDIT-8",
+          "unit": "credit-unit"
+        },
+        "debt-free-scope-witness": {
+          "origin": "independent_reference",
+          "property": "CREDIT-19",
+          "unit": "credit-unit"
+        },
+        "debt-free-withdrawal": {
+          "origin": "independent_reference",
+          "property": "CREDIT-18",
+          "unit": "credit-unit"
+        },
+        "first-limit": {
+          "origin": "independent_reference",
+          "property": "CREDIT-2",
+          "unit": "credit-unit"
+        },
+        "first-loan": {
+          "origin": "independent_reference",
+          "property": "CREDIT-1",
+          "unit": "credit-unit"
+        },
+        "first-receipt": {
+          "origin": "independent_reference",
+          "property": "CREDIT-3",
+          "unit": "count"
+        },
+        "last-fresh-tick": {
+          "origin": "independent_reference",
+          "property": "CREDIT-9",
+          "unit": "tick"
+        },
+        "opening-ledger-reconciles": {
+          "origin": "independent_reference",
+          "property": "CREDIT-4",
+          "unit": "credit-unit"
+        },
+        "repaid-total-debt": {
+          "origin": "independent_reference",
+          "property": "CREDIT-21",
+          "unit": "credit-unit"
+        },
+        "restored-reserve": {
+          "origin": "independent_reference",
+          "property": "CREDIT-20",
+          "unit": "credit-unit"
+        },
+        "revised-quote": {
+          "origin": "independent_reference",
+          "property": "CREDIT-15",
+          "unit": "quote-unit"
+        },
+        "revised-quote-time": {
+          "origin": "independent_reference",
+          "property": "CREDIT-16",
+          "unit": "tick"
+        },
+        "second-loan": {
+          "origin": "independent_reference",
+          "property": "CREDIT-6",
+          "unit": "credit-unit"
+        },
+        "second-receipt": {
+          "origin": "independent_reference",
+          "property": "CREDIT-7",
+          "unit": "count"
+        },
+        "stale-first-debt": {
+          "origin": "independent_reference",
+          "property": "CREDIT-10",
+          "unit": "credit-unit"
+        },
+        "stale-repayment-first-debt": {
+          "origin": "independent_reference",
+          "property": "CREDIT-13",
+          "unit": "credit-unit"
+        },
+        "stale-repayment-reserve": {
+          "origin": "independent_reference",
+          "property": "CREDIT-14",
+          "unit": "credit-unit"
+        },
+        "stale-reserve": {
+          "origin": "independent_reference",
+          "property": "CREDIT-12",
+          "unit": "credit-unit"
+        },
+        "stale-second-debt": {
+          "origin": "independent_reference",
+          "property": "CREDIT-11",
+          "unit": "credit-unit"
+        },
+        "unapproved-price-unchanged": {
+          "origin": "independent_reference",
+          "property": "CREDIT-23",
+          "unit": "quote-unit"
+        },
+        "under-limit-withdrawal-preserves-collateral": {
+          "origin": "independent_reference",
+          "property": "CREDIT-17",
+          "unit": "credit-unit"
+        }
+      },
+      "project": "credit-policy-independent",
+      "route": "solidity"
+    }
+  },
+  "schema": 2
+}

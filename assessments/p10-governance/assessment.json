@@ -1,0 +1,23 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/access/Ownable.sol": "38578bd71c0a909840e67202db527cc6b4e6b437e0f39f0c909da32c1e30cb81",
+    "contracts/access/Ownable2Step.sol": "c75345d7b9feef17ae29f2a800ca2f65f8021cf80436a41d6ec00f57f5180f36",
+    "contracts/utils/Context.sol": "847fda5460fee70f56f4200f59b82ae622bb03c79c77e67af010e31b7e2cc5b6"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "6b3fb6aec6379b65a4f5476ac12001af077949fca7789060cf9e13d776cd692f"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "LICENSE": "13cd784a6c31361f0e0c6aa3b410a1cb9a079868b7314c13e3eb8a75351746b9",
+    "README.md": "643900af5539d994d4a61b75a55b920b6a448f9cde01d18becb7a5a498bf35a0",
+    "specification.json": "9633dac1cc85927b893d4953eb199d6e8c6cdef995c2664e97acab3e0d926fe7"
+  },
+  "category": "governance-roles",
+  "specification": "specification.json",
+  "scan": null
+}

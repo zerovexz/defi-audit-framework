@@ -1,0 +1,26 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/oz/interfaces/draft-IERC6093.sol": "df936240c9a5d342582cbda70dd773b1c1d0e0dda3042b1c17b902ef0c36827b",
+    "contracts/oz/token/ERC20/ERC20.sol": "9f906af4cba6e7e091dc12d45e6687e1239cf82d17678198424250fd64ab96bd",
+    "contracts/oz/token/ERC20/extensions/IERC20Metadata.sol": "0b7132f17d14d1d84b41b0bb429be62dafdff00fd3470f68724d8018eb07f57a",
+    "contracts/oz/token/ERC20/IERC20.sol": "01b6f5c4fa45fd38822b286ecef6daf983d27306dd6362496fa71b3e4600b72c",
+    "contracts/oz/utils/Context.sol": "847fda5460fee70f56f4200f59b82ae622bb03c79c77e67af010e31b7e2cc5b6",
+    "contracts/WithdrawalVault.sol": "deb1281eb8ddf563871a5ad48a8e3a65bfcb1ecbf51641d6e693a7edfeee3bb9"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "33847bb5b50872f035005fa51f397d298497b1f4e905a8d873613ec31ce0cea0"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "7700ce673ee2e5a839a861ada2b0889a69807d129966dfae461cc451e2740d42",
+    "OZ-LICENSE": "13cd784a6c31361f0e0c6aa3b410a1cb9a079868b7314c13e3eb8a75351746b9",
+    "specification.json": "0860bd733dc2d5a04b15bbbc05ef5c2b4801148374b6fb47155baf2471acac26"
+  },
+  "category": "vault-strategy-unwind",
+  "specification": "specification.json",
+  "scan": null
+}

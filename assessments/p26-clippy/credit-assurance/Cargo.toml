@@ -1,0 +1,9 @@
+[package]
+name = "credit-assurance"
+version = "0.1.0"
+edition = "2021"
+publish = false
+build = false
+
+[dependencies]
+amounts = { path = "../amounts", version = "=0.1.0" }

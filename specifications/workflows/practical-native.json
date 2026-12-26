@@ -1,0 +1,19 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/practical-native.json",
+    "sha256": "f55e535a3f340131b3907e489430524b9dae34bcf12e8320242565720bd6438e"
+  },
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "6bbd2a06d8ca42a171241ee724e50ad6e9ad911a1b8d5011873251e816e01e63",
+      "mode": "execute",
+      "profile": "three-account-u64",
+      "source": "assessments/cycle2-native"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

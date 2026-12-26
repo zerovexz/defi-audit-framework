@@ -1,0 +1,10 @@
+{
+  "schema": 2,
+  "compiler": "0.4.3",
+  "profile": "share-preview-v1",
+  "entry": "contracts/VaultShares.vy",
+  "files": {
+    "contracts/VaultShares.vy": "c1fced534435ab165da8185f3bdc553f0f6ecb9b5cf09ac763254858e3f92c49",
+    "components/ShareMath.vy": "508f4766ce8410d9ad93123bc62bf0dd21948ddb87440202423222d7a0a0edea"
+  }
+}

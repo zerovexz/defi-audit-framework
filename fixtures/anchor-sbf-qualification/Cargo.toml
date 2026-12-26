@@ -1,0 +1,21 @@
+[package]
+name = "educational-anchor-sbf"
+version = "0.1.0"
+edition = "2021"
+build = false
+[lib]
+crate-type = ["cdylib"]
+[features]
+default = []
+no-entrypoint = []
+cpi = ["no-entrypoint"]
+no-idl = []
+no-log-ix-name = []
+anchor-debug = []
+[dependencies.anchor-lang]
+path = "../anchor-lang-0.32.1"
+default-features = false
+[profile.release]
+overflow-checks = true
+panic = "abort"
+codegen-units = 1

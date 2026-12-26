@@ -1,0 +1,29 @@
+{
+  "schema": 4,
+  "compiler": "0.8.30",
+  "build": "Hardhat",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/vault/ReleaseWindow.sol": "f888ee20ca3726b37a4ef41751a78789a14d4e506138f4198ec328de2ea73fdf",
+    "contracts/shared/TickRange.sol": "8423683d4a1e3cdfdcbd394ce1dc945b6cd4434b2b199cec38814d4e2e6b9f80"
+  },
+  "tests": {
+    "verification/Observe.t.sol": "fda375c70a50bd8f129648e5c53a76aebbfc9315b4a7770c7016ac2690edb9a4"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "hardhat.config.cjs": "ef4f0753d6c1a39222dbbc1b251d9e7f57bf1be4a342ff9d9f691be7a827be02",
+    "README.md": "367c249c4387437d7c67c8b9b8b1c10727abd70419580fdd4fc291dfae833eec",
+    "specification.json": "c0754dcfc29bd22260b50acea43a7309de0ce07f2880212cb302465c77f76194"
+  },
+  "category": "withdrawal-lifecycle",
+  "specification": "specification.json",
+  "scan": null,
+  "source_policy": {
+    "rule": "explicit-clock-v1",
+    "sources": [
+      "contracts/vault/ReleaseWindow.sol",
+      "contracts/shared/TickRange.sol"
+    ]
+  }
+}

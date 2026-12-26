@@ -1,0 +1,31 @@
+{
+  "alias": "package",
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "Custody.vy",
+      "Settlement.vy",
+      "CustodyABI.vyi"
+    ],
+    "tests": []
+  },
+  "interface": {
+    "path": "specifications/interfaces/cycle2-vyper.json",
+    "sha256": "bd691ff314ee890cb378ade84a97388e0bd43aaebef9c1c06687796434c83d08"
+  },
+  "name": "handover-vyper",
+  "profile": "settlement-v1",
+  "project": "handover-vyper",
+  "route": "vyper",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.4.3",
+    "evm_revision": "cancun"
+  },
+  "source": "assessments/cycle2-vyper",
+  "source_root": null,
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

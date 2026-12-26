@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/product-settlement-accepted.json",
+    "sha256": "4957b06cf0924e70831c19d36ac0541413f9a9a69a5adf0bdb903abd4441cd71"
+  },
+  "description": "Approved local settlement accepted workflow.",
+  "packages": {
+    "book": {
+      "manifest_sha256": "e3e9b329c2fa1cebb1597338eedcad428f5b8dbc80493f8b76fb834e1939f2dd",
+      "mode": "execute",
+      "source": "assessments/settlement-workflow"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Production setup provenance and live deployment behavior are outside these reviewed checks."
+  ]
+}

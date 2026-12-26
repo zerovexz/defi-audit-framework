@@ -1,0 +1,25 @@
+module ReserveLoop
+  use int.Int
+  use ref.Ref
+
+  let settle (cash demand: int) : (int, int, int)
+    requires { cash >= 0 /\ demand >= 0 }
+    ensures  { let (paid, waiting, reserve) = result in
+               paid + waiting = demand /\ paid + reserve = cash }
+    ensures  { let (paid, waiting, reserve) = result in
+               paid >= 0 /\ waiting >= 0 /\ reserve >= 0 }
+    ensures  { let (_, waiting, reserve) = result in waiting = 0 \/ reserve = 0 }
+  =
+    let paid = ref 0 in
+    let waiting = ref demand in
+    let reserve = ref cash in
+    while !waiting > 0 && !reserve > 0 do
+      invariant { !paid >= 0 /\ !waiting >= 0 /\ !reserve >= 0 }
+      invariant { !paid + !waiting = demand /\ !paid + !reserve = cash }
+      variant   { !waiting }
+      paid := !paid + 1;
+      waiting := !waiting - 1;
+      reserve := !reserve - 1
+    done;
+    (!paid, !waiting, !reserve)
+end

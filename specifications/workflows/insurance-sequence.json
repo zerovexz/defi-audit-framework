@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/insurance-sequence.json",
+    "sha256": "fc1c4b6f645c73afd91d90dba3a042d8b603d1ee7cecd0154c3a7515f415c497"
+  },
+  "description": "Local package against explicitly supplied reviewed observation interface.",
+  "packages": {
+    "package": {
+      "manifest_sha256": "7f299c98fb7c386fe50c661fd567b4be5edea027906ef12185e0132fc48f1e62",
+      "mode": "execute",
+      "source": "assessments/shared-insurance-sequence"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Requirements and input domains beyond the supplied reviewed observation interface."
+  ]
+}

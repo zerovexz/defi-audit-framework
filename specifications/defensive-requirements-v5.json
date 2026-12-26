@@ -1,0 +1,102 @@
+{
+  "schema": 5,
+  "version": "5.0.0",
+  "updates": {
+    "native-admitted-schema-compatibility": {
+      "engines": [
+        "native-admitted",
+        "go",
+        "rust",
+        "fraction"
+      ],
+      "limitations": "Data-only manifests use the approved three-account u64 wire format and fixed Go/Rust processors. Arbitrary package build or custom processors are outside this scope."
+    },
+    "separate-proof-parameter-provenance": {
+      "engines": [
+        "reference-proof",
+        "gnark"
+      ],
+      "limitations": "Two public educational vectors carry independently generated, pinned verifying keys. Their production setup security and ceremony participation are unverified."
+    }
+  },
+  "new_requirements": [
+    {
+      "module": "I",
+      "id": "ring-fenced-liquidity-feasibility",
+      "title": "Ring-fenced settlement reserve feasibility",
+      "categories": [
+        "liquidity-risk",
+        "settlement-recovery"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-008"
+      ],
+      "languages": [
+        "JSON",
+        "Python"
+      ],
+      "assumptions": "Each local reserve has a declared haircut and payment obligation. Each can draw from a bounded unencumbered pool. Account surpluses remain ring-fenced.",
+      "interfaces": "Two nonnegative reserve and obligation rows, a haircut for each and a shared pool bound.",
+      "expected": "The minimum required draw equals the sum of each positive reserve shortfall. Settlement is feasible only when that sum fits inside the shared pool.",
+      "engines": [
+        "scipy",
+        "fraction"
+      ],
+      "provenance": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linprog.html",
+      "limitations": "Continuous local two-account model with fixed inputs. No chain execution, on-chain quantization, calibrated tail distribution or risk optimization.",
+      "support": "documented"
+    },
+    {
+      "module": "E",
+      "id": "vyper-package-input-binding",
+      "title": "Approved Vyper share profile rechecks admitted bytes",
+      "categories": [
+        "vault-accounting"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-006"
+      ],
+      "languages": [
+        "Vyper"
+      ],
+      "assumptions": "Pinned Vyper toolchain, one explicitly approved source file, no imports, a fixed three-input share preview interface and independent observers.",
+      "interfaces": "Manifest digest, source file digest, exact compiled ABI and creation code deployed in offline Forge.",
+      "expected": "Compile the approved source and verify the whole-unit conversion and residual rounding policy. Reject unsupported manifests, incompatible types and changed files.",
+      "engines": [
+        "vyper-admitted",
+        "forge"
+      ],
+      "provenance": "https://eips.ethereum.org/EIPS/eip-4626",
+      "limitations": "Only share-preview-v1 is implemented. No generic Vyper repository build, imports, or ERC-4626 compliance claim.",
+      "support": "documented"
+    },
+    {
+      "module": "F",
+      "id": "quote-backed-credit-atomicity",
+      "title": "Debt issuance depends on an admissible valuation",
+      "categories": [
+        "credit-operations"
+      ],
+      "taxonomy": [
+        "DF-003",
+        "DF-008",
+        "DF-009"
+      ],
+      "languages": [
+        "Solidity"
+      ],
+      "assumptions": "One positive supported collateral size, a fixed loan-to-value fraction and identified quotes with an approved freshness bound.",
+      "interfaces": "Quote policy and credit ledger read a bound, return known policy errors, and expose recorded debt.",
+      "expected": "Only an eligible quote in the declared denomination may authorize debt. Issuance must fit within the exact floored cap and rejection must preserve recorded debt.",
+      "engines": [
+        "forge",
+        "fraction"
+      ],
+      "provenance": "https://docs.chain.link/data-feeds/api-reference",
+      "limitations": "Project-owned single-borrower valuation and issuance. Neither production oracle eligibility nor liquidation, interest or liquidity behavior is exercised.",
+      "support": "documented"
+    }
+  ]
+}

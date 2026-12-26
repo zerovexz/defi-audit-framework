@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "runtime_sha256": "2536f5745159fb6834ba20c49856ff7f9c2bc2919410ed1383d6452c952b272c",
+  "source_sha256": {
+    "original": "ef31b48cae3749f91622f3b5e9c85e6f30d5ec03abf06349bc1f0c34de73dd6d",
+    "debit": "c9800686d65bf17653040c96bff5ed0c33a1a74224c7345d60e7e7f66fd30cab",
+    "credit": "2b4c215617cb5700465ff5fee5eceb04dcba1839c082e7dcdb91afd8e144b224"
+  },
+  "suite_sha256": "bbd7d43df07f49d71a98d939176312bd7901a76cf97f298694b37e27cf077de2",
+  "weak": {
+    "debit": {
+      "outcome": "killed",
+      "exit": 1,
+      "returns": [["test_debit", "debit", 13], ["test_zero_credit", "credit", 9]],
+      "reports": [["test_debit", "assertion", {"exception": "AssertionError", "message": "KILL:test_debit", "function": "test_debit", "file": "arithmetic_suite.py"}], ["test_zero_credit", "pass"]]
+    },
+    "credit": {
+      "outcome": "survived",
+      "exit": 0,
+      "returns": [["test_debit", "debit", 5], ["test_zero_credit", "credit", 9]],
+      "reports": [["test_debit", "pass"], ["test_zero_credit", "pass"]]
+    }
+  },
+  "strong": {
+    "debit": {
+      "outcome": "killed",
+      "exit": 1,
+      "returns": [["test_debit", "debit", 13], ["test_zero_credit", "credit", 9], ["test_positive_credit", "credit", 13]],
+      "reports": [["test_debit", "assertion", {"exception": "AssertionError", "message": "KILL:test_debit", "function": "test_debit", "file": "arithmetic_suite.py"}], ["test_zero_credit", "pass"], ["test_positive_credit", "pass"]]
+    },
+    "credit": {
+      "outcome": "killed",
+      "exit": 1,
+      "returns": [["test_debit", "debit", 5], ["test_zero_credit", "credit", 9], ["test_positive_credit", "credit", 5]],
+      "reports": [["test_debit", "pass"], ["test_zero_credit", "pass"], ["test_positive_credit", "assertion", {"exception": "AssertionError", "message": "KILL:test_positive_credit", "function": "test_positive_credit", "file": "arithmetic_suite.py"}]]
+    }
+  },
+  "baseline": {
+    "weak": ["test_debit", "test_zero_credit"],
+    "strong": ["test_debit", "test_zero_credit", "test_positive_credit"]
+  },
+  "baseline_returns": {
+    "weak": [["test_debit", "debit", 5], ["test_zero_credit", "credit", 9]],
+    "strong": [["test_debit", "debit", 5], ["test_zero_credit", "credit", 9], ["test_positive_credit", "credit", 13]]
+  }
+}

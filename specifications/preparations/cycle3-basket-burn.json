@@ -1,0 +1,34 @@
+{
+  "alias": "basket",
+  "description": "Approved educational two-asset basket cycle3-basket-burn.",
+  "files": {
+    "documentation": [],
+    "sources": [
+      "contracts/Asset.sol",
+      "contracts/Basket.sol"
+    ],
+    "tests": [
+      "checks/Observe.t.sol"
+    ]
+  },
+  "interface": {
+    "path": "specifications/interfaces/cycle3-basket-burn.json",
+    "sha256": "124a29e66976ed0eff4fec3f0d87ce3a782ab3e84bb4127f00a6e4f9b770caea"
+  },
+  "name": "cycle3-basket-burn",
+  "profile": "recorded-relations",
+  "project": "cycle3-basket-burn",
+  "route": "solidity",
+  "schema": 1,
+  "settings": {
+    "compiler": "0.8.30",
+    "evm_revision": "cancun",
+    "optimizer": false,
+    "via_ir": false
+  },
+  "source": "assessments/cycle3-basket-burn",
+  "source_root": "contracts",
+  "unassessed": [
+    "Independent source/specification review, market price trust, live tokens and general liveness are not established."
+  ]
+}

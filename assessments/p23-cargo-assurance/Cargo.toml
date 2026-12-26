@@ -1,0 +1,3 @@
+[workspace]
+members = ["amounts", "credit-assurance"]
+resolver = "2"

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "unlock_at": 200,
+  "opening": {
+    "liquid": 30,
+    "term": 70,
+    "shares": [
+      60,
+      40
+    ]
+  },
+  "cases": [
+    {
+      "id": "open",
+      "time": 100,
+      "owner": null,
+      "amount": 0,
+      "liquid_only": true,
+      "accepted": true,
+      "liquid_paid": 0,
+      "term_paid": 0
+    },
+    {
+      "id": "liquid-payment",
+      "time": 100,
+      "owner": 0,
+      "amount": 20,
+      "liquid_only": true,
+      "accepted": true,
+      "liquid_paid": 20,
+      "term_paid": 0
+    },
+    {
+      "id": "locked-term-refusal",
+      "time": 100,
+      "owner": 1,
+      "amount": 30,
+      "liquid_only": false,
+      "accepted": false,
+      "liquid_paid": 0,
+      "term_paid": 0
+    },
+    {
+      "id": "liquid-scope-refusal",
+      "time": 200,
+      "owner": 1,
+      "amount": 15,
+      "liquid_only": true,
+      "accepted": false,
+      "liquid_paid": 0,
+      "term_paid": 0
+    },
+    {
+      "id": "priority-unwind",
+      "time": 200,
+      "owner": 1,
+      "amount": 30,
+      "liquid_only": false,
+      "accepted": true,
+      "liquid_paid": 10,
+      "term_paid": 20
+    },
+    {
+      "id": "first-exit",
+      "time": 200,
+      "owner": 0,
+      "amount": 40,
+      "liquid_only": false,
+      "accepted": true,
+      "liquid_paid": 0,
+      "term_paid": 40
+    },
+    {
+      "id": "last-exit",
+      "time": 200,
+      "owner": 1,
+      "amount": 10,
+      "liquid_only": false,
+      "accepted": true,
+      "liquid_paid": 0,
+      "term_paid": 10
+    }
+  ]
+}

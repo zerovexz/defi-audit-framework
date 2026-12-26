@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "compiler": "0.8.30",
+  "build": "solc",
+  "source_root": "contracts",
+  "sources": {
+    "contracts/Delegation.sol": "7355fc4353d126becef8608330c5905f6dc98fdb51b0b617c3fcd6d8e6536712",
+    "contracts/RateBook.sol": "5477ba7ee4b7db1185997f7f0e13cdcb8f1708b792886069d3f61933492c5527",
+    "contracts/ReserveBook.sol": "45fdac9558aaff59c3b468cf68b17f000bc66f37e9d6b4c718556988d39a1200",
+    "contracts/oz/access/AccessControl.sol": "93c8ebfe7b36ef4d180f1660a5a741125691957726209720af476fdd5c7bac43",
+    "contracts/oz/access/IAccessControl.sol": "140304b7e99d517c57a13f391dfd3b550ca633a507f7b2af130f391b6cd89cc5",
+    "contracts/oz/utils/Context.sol": "847fda5460fee70f56f4200f59b82ae622bb03c79c77e67af010e31b7e2cc5b6",
+    "contracts/oz/utils/introspection/ERC165.sol": "61a2b12c96857aaa35f48aeda67a4281637a42494c0b3795be0ae976aa7b3793",
+    "contracts/oz/utils/introspection/IERC165.sol": "9055c2994b37dea1a41b7b7926dcb510f05dbe2540b0aafc5fbee9558fffd0ca"
+  },
+  "tests": {
+    "checks/Observe.t.sol": "02ab57c66835ae81896153c56e2eccd09fbdb37c5bc019ed4229ab4ad6dd345c"
+  },
+  "review": "recorded_relations",
+  "documentation": {
+    "README.md": "e262302bfa926b7faff68532fe05f2e709b9d410832267d6f6b19b59c5d957f0",
+    "specification.json": "781e8a0fd1230577af0cebb7081c002e5cf74d175a2b3f624cf36644b4cd0667",
+    "OZ-LICENSE": "13cd784a6c31361f0e0c6aa3b410a1cb9a079868b7314c13e3eb8a75351746b9"
+  },
+  "category": "role-lifecycle",
+  "specification": "specification.json",
+  "scan": null
+}

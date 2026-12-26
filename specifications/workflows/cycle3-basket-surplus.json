@@ -1,0 +1,18 @@
+{
+  "assertions": {
+    "path": "specifications/assurance/cycle3-basket-surplus.json",
+    "sha256": "342e9517ac0bd6a171b9289220ec77cf759768e97ee3cb02540c947c98bb1c88"
+  },
+  "description": "Approved educational two-asset basket cycle3-basket-surplus.",
+  "packages": {
+    "basket": {
+      "manifest_sha256": "01fab7cfe5a381134b688c0a4ab5675663bdf9e46a4d7d0a73bdc5561de3fa4b",
+      "mode": "execute",
+      "source": "assessments/cycle3-basket-surplus"
+    }
+  },
+  "schema": 1,
+  "unassessed": [
+    "Independent source/specification review, market price trust, live tokens and general liveness are not established."
+  ]
+}

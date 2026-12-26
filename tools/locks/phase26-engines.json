@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "platform": "linux-x86_64",
+  "releases": [
+    {
+      "filename": "dafny.zip",
+      "url": "https://github.com/dafny-lang/dafny/releases/download/v4.11.0/dafny-4.11.0-x64-ubuntu-22.04.zip",
+      "sha256": "a46a9ff7cdd720f7955854c78e95df13f4cfe6b80691b05f8654fe19e8267179",
+      "local_runtime": "dafny-4.11.0.tar.gz",
+      "runtime_sha256": "6d44ff7189c1ada8088a8538b723db20ad10f93d7d477f40845f78d16b4b6fab"
+    },
+    {
+      "filename": "ortools.whl",
+      "url": "https://files.pythonhosted.org/packages/49/0f/6d6d722102a0ceccf4a5038e2bc91d023da84a6dba98482a4634df3d27ab/ortools-9.15.6755-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "033836c0eb33bc72697a299e0caedbb25fc9d1cee0b13832d69cb30405f57b3e",
+      "local_runtime": "ortools-flow-9.15.6755.tar.gz",
+      "runtime_sha256": "1f1ea37ed0aa7fc1ff83a126f268e436033566d49b3cdb9e7d33c643fffbb3ef"
+    },
+    {
+      "filename": "quint-linux-amd64",
+      "url": "https://github.com/quint-co/quint/releases/download/v0.35.0/quint-linux-amd64",
+      "sha256": "97168714b661bda7383383f1104e1482d2fc5bda245ac8f49d292c17464c0b39",
+      "local_runtime": "quint-0.35.0",
+      "runtime_sha256": "97168714b661bda7383383f1104e1482d2fc5bda245ac8f49d292c17464c0b39"
+    },
+    {
+      "filename": "why3.deb",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/universe/w/why3/why3_1.6.0-1build7_amd64.deb",
+      "sha256": "d43c16c9340084b33fe4f47b4622ea03cb773f6d53820a268ee34634a0d3a3af",
+      "local_runtime": "why3-1.6.0.tar.gz",
+      "runtime_sha256": "addc5ee4d2fcc7bdb4ed89323ae94284fcb93d54c7523b7f74b6da793ca21c55",
+      "source_version": "1.6.0-1build7"
+    },
+    {
+      "filename": "geth-tools.tar.gz",
+      "url": "https://gethstore.blob.core.windows.net/builds/geth-alltools-linux-amd64-1.17.11-8f1cb155.tar.gz",
+      "sha256": "19e4491eb330572db19152b125360063a7dc7286684c6575831c0b356a0c3e0e",
+      "local_runtime": "geth-evm-1.17.11",
+      "runtime_sha256": "80059f4a313234c29efdf86b3eacb3b8abf20c432cb50a1d867f8e0f37f29ed8",
+      "revision": "8f1cb1550562e2066276b9b815af025758e03926",
+      "publisher_fingerprint": "FDE5A1A044FA13D2F7ADA019A61A13569BA28146"
+    },
+    {
+      "filename": "quint-node-0.35.0.json",
+      "url": "https://registry.npmjs.org/@informalsystems/quint/-/quint-0.35.0.tgz",
+      "lock_sha256": "fa5d325745270c086cb975462ca10176e5ad516bec1c02b812bee6801c189fc7",
+      "local_runtime": "quint-node-0.35.0.tar.gz",
+      "runtime_sha256": "78d8d263c8313c2444dbf25140f603c9c6cdaa07b60c386dc415476e0181a1c9",
+      "dependencies": 79
+    }
+  ]
+}

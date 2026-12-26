@@ -1,0 +1,21 @@
+{
+  "build": "solc",
+  "category": "raw-measurements",
+  "compiler": "0.8.30",
+  "documentation": {
+    "recording-schema.json": "974a5c575065b016518bf84f9e940ec2b3ff523d28fbb2997eab8e9e09ba2bbc"
+  },
+  "review": "recorded_relations",
+  "scan": null,
+  "schema": 2,
+  "source_root": "contracts",
+  "sources": {
+    "contracts/Facility.sol": "b015f0689bac89587c4824d7ee9b94b05c0a3281711f19a86162edd647ad119c",
+    "contracts/components/Borrower.sol": "acaa42e12be4f85a2c03647ffb0c2d8c10b2a93240a00225bb49a07420b395d1",
+    "contracts/components/CashLedger.sol": "00ae1a0b4103c2fb7dd662e0c6f6a78926d96bb39e78e3197f4b82ac3a517e8c"
+  },
+  "specification": "recording-schema.json",
+  "tests": {
+    "checks/GeneratedObserver.t.sol": "2c7e25140d723fc8ae05250d4d6b8ede4a1041b8efe294cab74893fb0a07f8c7"
+  }
+}

@@ -1,0 +1,1384 @@
+{
+  "checks": [
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-01"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 12000
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-01",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-02"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 12000
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-02",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-03"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-x",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-03",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-04"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 14996
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-04",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-05"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 14996
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-05",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-06"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-x",
+          "value": 0
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-06",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-07"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 14996
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-07",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-08"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 14996
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-08",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-09"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-y",
+          "value": 10099
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-09",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-10"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 14996
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-10",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-11"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 14996
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-11",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-12"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-x",
+          "value": 10892
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-12",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-13"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 14994
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-13",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-14"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 14993
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-14",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-15"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-x",
+          "value": 1
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-15",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-16"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 17494
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-16",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-17"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 17492
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-17",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-18"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-x",
+          "value": 1
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-18",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-19"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 17494
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-19",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-20"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 17492
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-20",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-21"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-y",
+          "value": 9401
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-21",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-22"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 17494
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-22",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-23"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 17492
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-23",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-24"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-x",
+          "value": 2
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-24",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-25"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 17494
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-25",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-26"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 17492
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-26",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-27"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-x",
+          "value": 2
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-27",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-28"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 14502
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-28",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-29"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 14499
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-29",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-30"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-x",
+          "value": 2
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-30",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-31"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 14502
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-31",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-32"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 14499
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-32",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-33"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-x",
+          "value": 1
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-33",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-34"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 14502
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-34",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-35"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 14499
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-35",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-36"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-x",
+          "value": 1
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-36",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-37"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 14502
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-37",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-38"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 14499
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-38",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-39"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-x",
+          "value": 10685
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-39",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-40"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 14502
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-40",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-41"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 14499
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-41",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-42"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-y",
+          "value": 9299
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-42",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-43"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 14502
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-43",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-44"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 14499
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-44",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-45"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-y",
+          "value": 9299
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-45",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-46"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 14502
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-46",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-47"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 14499
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-47",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-48"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-x",
+          "value": 1
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-48",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-49"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 14502
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-49",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-50"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 14499
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-50",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-51"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-x",
+          "value": 1
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-51",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-52"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 14502
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-52",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-53"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 14499
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-53",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-54"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-x",
+          "value": 1
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-54",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-55"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "invariant-unit",
+          "value": 14502
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-55",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-56"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "share-unit",
+          "value": 14499
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-56",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    },
+    {
+      "assert": {
+        "left": {
+          "fact": "measurement-57"
+        },
+        "relation": "equal",
+        "right": {
+          "unit": "asset-x",
+          "value": 1
+        }
+      },
+      "assumptions": "Two ordinary assets, positive reserves, A100/Ann200 and exact independently bracketed roots.",
+      "id": "measurement-57",
+      "limit": "Finite educational liquidity transitions; full23-field/action grading is separate.",
+      "package": "pool",
+      "purpose": "assessment",
+      "requirement": "stableswap-liquidity-shock",
+      "when": null
+    }
+  ],
+  "description": "Stable-pool liquidity shock projections.",
+  "packages": {
+    "pool": {
+      "input_sha256": "190d495fb88b494a9d129a786d4ae832a67ffe3fc94ca3f2d626b74b7d6aaa5f",
+      "manifest_sha256": "24f473f42da62b43623c490dcace1db7d7d52f71c7bbda08478495d7bcf7e5da",
+      "measurements": {
+        "measurement-01": {
+          "origin": "independent_reference",
+          "property": "STABLE-01",
+          "unit": "invariant-unit"
+        },
+        "measurement-02": {
+          "origin": "independent_reference",
+          "property": "STABLE-02",
+          "unit": "share-unit"
+        },
+        "measurement-03": {
+          "origin": "independent_reference",
+          "property": "STABLE-03",
+          "unit": "asset-x"
+        },
+        "measurement-04": {
+          "origin": "independent_reference",
+          "property": "STABLE-04",
+          "unit": "invariant-unit"
+        },
+        "measurement-05": {
+          "origin": "independent_reference",
+          "property": "STABLE-05",
+          "unit": "share-unit"
+        },
+        "measurement-06": {
+          "origin": "independent_reference",
+          "property": "STABLE-06",
+          "unit": "asset-x"
+        },
+        "measurement-07": {
+          "origin": "independent_reference",
+          "property": "STABLE-07",
+          "unit": "invariant-unit"
+        },
+        "measurement-08": {
+          "origin": "independent_reference",
+          "property": "STABLE-08",
+          "unit": "share-unit"
+        },
+        "measurement-09": {
+          "origin": "independent_reference",
+          "property": "STABLE-09",
+          "unit": "asset-y"
+        },
+        "measurement-10": {
+          "origin": "independent_reference",
+          "property": "STABLE-10",
+          "unit": "invariant-unit"
+        },
+        "measurement-11": {
+          "origin": "independent_reference",
+          "property": "STABLE-11",
+          "unit": "share-unit"
+        },
+        "measurement-12": {
+          "origin": "independent_reference",
+          "property": "STABLE-12",
+          "unit": "asset-x"
+        },
+        "measurement-13": {
+          "origin": "independent_reference",
+          "property": "STABLE-13",
+          "unit": "invariant-unit"
+        },
+        "measurement-14": {
+          "origin": "independent_reference",
+          "property": "STABLE-14",
+          "unit": "share-unit"
+        },
+        "measurement-15": {
+          "origin": "independent_reference",
+          "property": "STABLE-15",
+          "unit": "asset-x"
+        },
+        "measurement-16": {
+          "origin": "independent_reference",
+          "property": "STABLE-16",
+          "unit": "invariant-unit"
+        },
+        "measurement-17": {
+          "origin": "independent_reference",
+          "property": "STABLE-17",
+          "unit": "share-unit"
+        },
+        "measurement-18": {
+          "origin": "independent_reference",
+          "property": "STABLE-18",
+          "unit": "asset-x"
+        },
+        "measurement-19": {
+          "origin": "independent_reference",
+          "property": "STABLE-19",
+          "unit": "invariant-unit"
+        },
+        "measurement-20": {
+          "origin": "independent_reference",
+          "property": "STABLE-20",
+          "unit": "share-unit"
+        },
+        "measurement-21": {
+          "origin": "independent_reference",
+          "property": "STABLE-21",
+          "unit": "asset-y"
+        },
+        "measurement-22": {
+          "origin": "independent_reference",
+          "property": "STABLE-22",
+          "unit": "invariant-unit"
+        },
+        "measurement-23": {
+          "origin": "independent_reference",
+          "property": "STABLE-23",
+          "unit": "share-unit"
+        },
+        "measurement-24": {
+          "origin": "independent_reference",
+          "property": "STABLE-24",
+          "unit": "asset-x"
+        },
+        "measurement-25": {
+          "origin": "independent_reference",
+          "property": "STABLE-25",
+          "unit": "invariant-unit"
+        },
+        "measurement-26": {
+          "origin": "independent_reference",
+          "property": "STABLE-26",
+          "unit": "share-unit"
+        },
+        "measurement-27": {
+          "origin": "independent_reference",
+          "property": "STABLE-27",
+          "unit": "asset-x"
+        },
+        "measurement-28": {
+          "origin": "independent_reference",
+          "property": "STABLE-28",
+          "unit": "invariant-unit"
+        },
+        "measurement-29": {
+          "origin": "independent_reference",
+          "property": "STABLE-29",
+          "unit": "share-unit"
+        },
+        "measurement-30": {
+          "origin": "independent_reference",
+          "property": "STABLE-30",
+          "unit": "asset-x"
+        },
+        "measurement-31": {
+          "origin": "independent_reference",
+          "property": "STABLE-31",
+          "unit": "invariant-unit"
+        },
+        "measurement-32": {
+          "origin": "independent_reference",
+          "property": "STABLE-32",
+          "unit": "share-unit"
+        },
+        "measurement-33": {
+          "origin": "independent_reference",
+          "property": "STABLE-33",
+          "unit": "asset-x"
+        },
+        "measurement-34": {
+          "origin": "independent_reference",
+          "property": "STABLE-34",
+          "unit": "invariant-unit"
+        },
+        "measurement-35": {
+          "origin": "independent_reference",
+          "property": "STABLE-35",
+          "unit": "share-unit"
+        },
+        "measurement-36": {
+          "origin": "independent_reference",
+          "property": "STABLE-36",
+          "unit": "asset-x"
+        },
+        "measurement-37": {
+          "origin": "independent_reference",
+          "property": "STABLE-37",
+          "unit": "invariant-unit"
+        },
+        "measurement-38": {
+          "origin": "independent_reference",
+          "property": "STABLE-38",
+          "unit": "share-unit"
+        },
+        "measurement-39": {
+          "origin": "independent_reference",
+          "property": "STABLE-39",
+          "unit": "asset-x"
+        },
+        "measurement-40": {
+          "origin": "independent_reference",
+          "property": "STABLE-40",
+          "unit": "invariant-unit"
+        },
+        "measurement-41": {
+          "origin": "independent_reference",
+          "property": "STABLE-41",
+          "unit": "share-unit"
+        },
+        "measurement-42": {
+          "origin": "independent_reference",
+          "property": "STABLE-42",
+          "unit": "asset-y"
+        },
+        "measurement-43": {
+          "origin": "independent_reference",
+          "property": "STABLE-43",
+          "unit": "invariant-unit"
+        },
+        "measurement-44": {
+          "origin": "independent_reference",
+          "property": "STABLE-44",
+          "unit": "share-unit"
+        },
+        "measurement-45": {
+          "origin": "independent_reference",
+          "property": "STABLE-45",
+          "unit": "asset-y"
+        },
+        "measurement-46": {
+          "origin": "independent_reference",
+          "property": "STABLE-46",
+          "unit": "invariant-unit"
+        },
+        "measurement-47": {
+          "origin": "independent_reference",
+          "property": "STABLE-47",
+          "unit": "share-unit"
+        },
+        "measurement-48": {
+          "origin": "independent_reference",
+          "property": "STABLE-48",
+          "unit": "asset-x"
+        },
+        "measurement-49": {
+          "origin": "independent_reference",
+          "property": "STABLE-49",
+          "unit": "invariant-unit"
+        },
+        "measurement-50": {
+          "origin": "independent_reference",
+          "property": "STABLE-50",
+          "unit": "share-unit"
+        },
+        "measurement-51": {
+          "origin": "independent_reference",
+          "property": "STABLE-51",
+          "unit": "asset-x"
+        },
+        "measurement-52": {
+          "origin": "independent_reference",
+          "property": "STABLE-52",
+          "unit": "invariant-unit"
+        },
+        "measurement-53": {
+          "origin": "independent_reference",
+          "property": "STABLE-53",
+          "unit": "share-unit"
+        },
+        "measurement-54": {
+          "origin": "independent_reference",
+          "property": "STABLE-54",
+          "unit": "asset-x"
+        },
+        "measurement-55": {
+          "origin": "independent_reference",
+          "property": "STABLE-55",
+          "unit": "invariant-unit"
+        },
+        "measurement-56": {
+          "origin": "independent_reference",
+          "property": "STABLE-56",
+          "unit": "share-unit"
+        },
+        "measurement-57": {
+          "origin": "independent_reference",
+          "property": "STABLE-57",
+          "unit": "asset-x"
+        }
+      },
+      "project": "adv-stable-output-down",
+      "route": "solidity"
+    }
+  },
+  "schema": 2
+}

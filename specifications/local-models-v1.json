@@ -1,0 +1,880 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "author": "Project synthetic reference fixtures",
+  "specifications": [
+    {
+      "id": "A-ROLE",
+      "module": "A",
+      "title": "Role and execution-boundary predicate",
+      "rule": "authorize",
+      "assumptions": "Declarative initialized state, bounded call depth and declared dependency success; no EVM callback execution.",
+      "corrected": {
+        "role": "operator",
+        "allowed_roles": [
+          "operator"
+        ],
+        "initialized": true,
+        "call_depth": 1,
+        "maximum_depth": 2,
+        "dependency_ok": true
+      },
+      "incorrect": {
+        "role": "viewer",
+        "allowed_roles": [
+          "operator"
+        ],
+        "initialized": true,
+        "call_depth": 1,
+        "maximum_depth": 2,
+        "dependency_ok": true
+      }
+    },
+    {
+      "id": "B-TRANSFER",
+      "module": "B",
+      "title": "Allowance, returned status and fee accounting",
+      "rule": "token",
+      "assumptions": "Finite ordinary balance transition in shared units; recognized return profiles are explicit.",
+      "corrected": {
+        "before": 100,
+        "after": 80,
+        "return_kind": "empty",
+        "accepted_returns": [
+          "true",
+          "empty"
+        ],
+        "allowance": 20,
+        "received": 19,
+        "fee": 1
+      },
+      "incorrect": {
+        "before": 100,
+        "after": 80,
+        "return_kind": "false",
+        "accepted_returns": [
+          "true",
+          "empty"
+        ],
+        "allowance": 20,
+        "received": 19,
+        "fee": 1
+      }
+    },
+    {
+      "id": "B-RECONCILE",
+      "module": "B",
+      "title": "Delivered units reconcile to debited units",
+      "rule": "token",
+      "assumptions": "The test permits an empty success value and one unit of declared fee.",
+      "corrected": {
+        "before": 100,
+        "after": 80,
+        "return_kind": "empty",
+        "accepted_returns": [
+          "true",
+          "empty"
+        ],
+        "allowance": 20,
+        "received": 19,
+        "fee": 1
+      },
+      "incorrect": {
+        "before": 100,
+        "after": 80,
+        "return_kind": "empty",
+        "accepted_returns": [
+          "true",
+          "empty"
+        ],
+        "allowance": 20,
+        "received": 18,
+        "fee": 1
+      }
+    },
+    {
+      "id": "C-LAYOUT",
+      "module": "C",
+      "title": "Append-only elementary storage layout",
+      "rule": "solc_layout",
+      "assumptions": "Pinned compiler metadata and elementary slots only. Initialization, proxy authority and migration are separate.",
+      "corrected": null,
+      "incorrect": null
+    },
+    {
+      "id": "D-BIND",
+      "module": "D",
+      "title": "Authenticated domain, nonce and expiration",
+      "rule": "message_binding",
+      "assumptions": "HMAC-SHA256 with a public test key, restricted to an offline synthetic message; no ECDSA or ERC-1271.",
+      "corrected": {
+        "statement": {
+          "domain": "local-ledger",
+          "nonce": 7,
+          "until": 20,
+          "units": 12
+        },
+        "domain": "local-ledger",
+        "nonce": 7,
+        "now": 20,
+        "tag": "4dad6869bef7b8ddbac6c7b7d04a90d9b136bd12ed44940d4387b464563b2804"
+      },
+      "incorrect": {
+        "statement": {
+          "domain": "local-ledger",
+          "nonce": 7,
+          "until": 20,
+          "units": 12
+        },
+        "domain": "foreign-ledger",
+        "nonce": 7,
+        "now": 20,
+        "tag": "4dad6869bef7b8ddbac6c7b7d04a90d9b136bd12ed44940d4387b464563b2804"
+      }
+    },
+    {
+      "id": "D-EXPIRY",
+      "module": "D",
+      "title": "Authenticated data still expires",
+      "rule": "message_binding",
+      "assumptions": "Boundary time is inclusive under the selected local policy.",
+      "corrected": {
+        "statement": {
+          "domain": "local-ledger",
+          "nonce": 7,
+          "until": 20,
+          "units": 12
+        },
+        "domain": "local-ledger",
+        "nonce": 7,
+        "now": 20,
+        "tag": "4dad6869bef7b8ddbac6c7b7d04a90d9b136bd12ed44940d4387b464563b2804"
+      },
+      "incorrect": {
+        "statement": {
+          "domain": "local-ledger",
+          "nonce": 7,
+          "until": 20,
+          "units": 12
+        },
+        "domain": "local-ledger",
+        "nonce": 7,
+        "now": 21,
+        "tag": "4dad6869bef7b8ddbac6c7b7d04a90d9b136bd12ed44940d4387b464563b2804"
+      }
+    },
+    {
+      "id": "E-ROUND",
+      "module": "E",
+      "title": "Signed floor of scaled quantity",
+      "rule": "rounded",
+      "assumptions": "Reference uses mathematical floor. Solidity signed division rounds toward zero and requires an explicit policy mapping.",
+      "corrected": {
+        "units": -7,
+        "multiplier": 3,
+        "divisor": 4,
+        "observed": -6
+      },
+      "incorrect": {
+        "units": -7,
+        "multiplier": 3,
+        "divisor": 4,
+        "observed": -5
+      }
+    },
+    {
+      "id": "F-CREDIT",
+      "module": "F",
+      "title": "Collateral, market cap and withdrawal reserve policy",
+      "rule": "credit",
+      "assumptions": "Common-denomination balances and fixed collateral margin; no liquidation or market execution.",
+      "corrected": {
+        "debt": 80,
+        "collateral": 120,
+        "margin_bps": 15000,
+        "cap": 100,
+        "liquid_reserves": 30,
+        "withdrawal": 30
+      },
+      "incorrect": {
+        "debt": 80,
+        "collateral": 119,
+        "margin_bps": 15000,
+        "cap": 100,
+        "liquid_reserves": 30,
+        "withdrawal": 30
+      }
+    },
+    {
+      "id": "G-WEIGHTED",
+      "module": "G",
+      "title": "Weighted product preservation",
+      "rule": "weighted",
+      "assumptions": "Exact integer weights 2:1, settlement input/outcome snapshots and no pool strategy.",
+      "corrected": {
+        "before": [
+          10,
+          8
+        ],
+        "after": [
+          12,
+          6
+        ]
+      },
+      "incorrect": {
+        "before": [
+          10,
+          8
+        ],
+        "after": [
+          12,
+          5
+        ]
+      }
+    },
+    {
+      "id": "G-NONLINEAR",
+      "module": "G",
+      "title": "Bounded nonlinear integer quote convergence",
+      "rule": "curve_root",
+      "assumptions": "Toy monotone quadratic on nonnegative integers. No stable-swap or concentrated-liquidity claim.",
+      "corrected": {
+        "max": 100,
+        "k": 4,
+        "target": 45,
+        "observed": 5
+      },
+      "incorrect": {
+        "max": 100,
+        "k": 4,
+        "target": 45,
+        "observed": 6
+      }
+    },
+    {
+      "id": "H-FEED",
+      "module": "H",
+      "title": "Fresh normalized fallback valuation",
+      "rule": "oracle",
+      "assumptions": "Synthetic feed order, a fixed freshness window and ordinary decimal units.",
+      "corrected": {
+        "now": 20,
+        "sequencer_ready": true,
+        "max_age": 4,
+        "amount": 2,
+        "expected_num": 6,
+        "expected_den": 1,
+        "feeds": [
+          {
+            "available": true,
+            "price": 200,
+            "timestamp": 12,
+            "decimals": 2
+          },
+          {
+            "available": true,
+            "price": 300,
+            "timestamp": 17,
+            "decimals": 2
+          }
+        ]
+      },
+      "incorrect": {
+        "now": 20,
+        "sequencer_ready": true,
+        "max_age": 4,
+        "amount": 2,
+        "expected_num": 6,
+        "expected_den": 1,
+        "feeds": [
+          {
+            "available": true,
+            "price": 200,
+            "timestamp": 12,
+            "decimals": 2
+          },
+          {
+            "available": true,
+            "price": 300,
+            "timestamp": 14,
+            "decimals": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "H-DEPENDENCY",
+      "module": "H",
+      "title": "Price decision is gated when the sequencer is unavailable",
+      "rule": "oracle",
+      "assumptions": "The boolean is a fixture assumption. No live sequencer or feed is consulted.",
+      "corrected": {
+        "now": 20,
+        "sequencer_ready": true,
+        "max_age": 4,
+        "amount": 2,
+        "expected_num": 6,
+        "expected_den": 1,
+        "feeds": [
+          {
+            "available": true,
+            "price": 200,
+            "timestamp": 12,
+            "decimals": 2
+          },
+          {
+            "available": true,
+            "price": 300,
+            "timestamp": 17,
+            "decimals": 2
+          }
+        ]
+      },
+      "incorrect": {
+        "now": 20,
+        "sequencer_ready": false,
+        "max_age": 4,
+        "amount": 2,
+        "expected_num": 6,
+        "expected_den": 1,
+        "feeds": [
+          {
+            "available": true,
+            "price": 200,
+            "timestamp": 12,
+            "decimals": 2
+          },
+          {
+            "available": true,
+            "price": 300,
+            "timestamp": 17,
+            "decimals": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "I-STRESS",
+      "module": "I",
+      "title": "Correlated haircut solvency and withdrawal stress",
+      "rule": "stress",
+      "assumptions": "Two simultaneous synthetic collateral haircuts with static liabilities and immediately available liquidity.",
+      "corrected": {
+        "positions": [
+          {
+            "assets": 100,
+            "remaining_bps": 7000,
+            "liquid": 20
+          },
+          {
+            "assets": 50,
+            "remaining_bps": 8000,
+            "liquid": 10
+          }
+        ],
+        "liabilities": 100,
+        "withdrawals": 30
+      },
+      "incorrect": {
+        "positions": [
+          {
+            "assets": 100,
+            "remaining_bps": 5000,
+            "liquid": 20
+          },
+          {
+            "assets": 50,
+            "remaining_bps": 8000,
+            "liquid": 10
+          }
+        ],
+        "liabilities": 100,
+        "withdrawals": 30
+      }
+    },
+    {
+      "id": "I-LIQUID",
+      "module": "I",
+      "title": "Liquid backing for modeled outflows",
+      "rule": "stress",
+      "assumptions": "Positive marked equity and available withdrawal liquidity are checked separately.",
+      "corrected": {
+        "positions": [
+          {
+            "assets": 100,
+            "remaining_bps": 7000,
+            "liquid": 20
+          },
+          {
+            "assets": 50,
+            "remaining_bps": 8000,
+            "liquid": 10
+          }
+        ],
+        "liabilities": 100,
+        "withdrawals": 30
+      },
+      "incorrect": {
+        "positions": [
+          {
+            "assets": 100,
+            "remaining_bps": 7000,
+            "liquid": 20
+          },
+          {
+            "assets": 50,
+            "remaining_bps": 8000,
+            "liquid": 10
+          }
+        ],
+        "liabilities": 100,
+        "withdrawals": 31
+      }
+    },
+    {
+      "id": "J-BACKING",
+      "module": "J",
+      "title": "Mint and redemption backing",
+      "rule": "backing",
+      "assumptions": "Synthetic same-unit backing and one fixed ratio. Peg behavior excluded.",
+      "corrected": {
+        "supply": 100,
+        "reserves": 130,
+        "mint": 10,
+        "redeem": 20,
+        "deposit": 13,
+        "payout": 26,
+        "minimum_bps": 12500
+      },
+      "incorrect": {
+        "supply": 100,
+        "reserves": 130,
+        "mint": 10,
+        "redeem": 20,
+        "deposit": 13,
+        "payout": 35,
+        "minimum_bps": 12500
+      }
+    },
+    {
+      "id": "K-MARGIN",
+      "module": "K",
+      "title": "Position margin and funding reconciliation",
+      "rule": "margin",
+      "assumptions": "Known synthetic P&L, fixed maintenance rate, no price formation or liquidation model.",
+      "corrected": {
+        "positions": [
+          {
+            "collateral": 20,
+            "pnl": -2,
+            "funding": 2,
+            "exposure": 100,
+            "margin_bps": 1000
+          },
+          {
+            "collateral": 10,
+            "pnl": 0,
+            "funding": 1,
+            "exposure": -80,
+            "margin_bps": 1000
+          }
+        ],
+        "insurance_allocated": 0
+      },
+      "incorrect": {
+        "positions": [
+          {
+            "collateral": 20,
+            "pnl": -15,
+            "funding": 2,
+            "exposure": 100,
+            "margin_bps": 1000
+          },
+          {
+            "collateral": 10,
+            "pnl": 0,
+            "funding": 1,
+            "exposure": -80,
+            "margin_bps": 1000
+          }
+        ],
+        "insurance_allocated": 0
+      }
+    },
+    {
+      "id": "L-LIABILITY",
+      "module": "L",
+      "title": "Rewards checkpoint and liabilities",
+      "rule": "reward",
+      "assumptions": "One synthetic checkpoint, already allocated dust and outstanding vested balance.",
+      "corrected": {
+        "old_checkpoint": 10,
+        "new_checkpoint": 15,
+        "epoch_end": 20,
+        "funded": 70,
+        "paid": 40,
+        "unclaimed": 20,
+        "unallocated": 10
+      },
+      "incorrect": {
+        "old_checkpoint": 10,
+        "new_checkpoint": 15,
+        "epoch_end": 20,
+        "funded": 70,
+        "paid": 40,
+        "unclaimed": 21,
+        "unallocated": 10
+      }
+    },
+    {
+      "id": "M-TIMELOCK",
+      "module": "M",
+      "title": "Quorum, authorized execution and minimum delay",
+      "rule": "governance",
+      "assumptions": "Synthetic vote tally and roles are inputs. No vote acquisition or live proposal handling.",
+      "corrected": {
+        "approved_votes": 11,
+        "quorum": 10,
+        "now": 20,
+        "approved_at": 10,
+        "delay": 10,
+        "executor": "governor",
+        "authorized_executor": "governor",
+        "executed": false
+      },
+      "incorrect": {
+        "approved_votes": 11,
+        "quorum": 10,
+        "now": 19,
+        "approved_at": 10,
+        "delay": 10,
+        "executor": "governor",
+        "authorized_executor": "governor",
+        "executed": false
+      }
+    },
+    {
+      "id": "N-ATOMIC",
+      "module": "N",
+      "title": "Failed composition leaves both ledgers unchanged",
+      "rule": "composition",
+      "assumptions": "Synthetic dependency abort with observed state snapshots.",
+      "corrected": {
+        "before": [
+          70,
+          30
+        ],
+        "after": [
+          70,
+          30
+        ],
+        "committed": false
+      },
+      "incorrect": {
+        "before": [
+          70,
+          30
+        ],
+        "after": [
+          60,
+          30
+        ],
+        "committed": false
+      }
+    },
+    {
+      "id": "N-CONSERVE",
+      "module": "N",
+      "title": "Successful composition conserves aggregate assets",
+      "rule": "composition",
+      "assumptions": "Two synthetic ledgers measured at a single transaction boundary.",
+      "corrected": {
+        "before": [
+          70,
+          30
+        ],
+        "after": [
+          50,
+          50
+        ],
+        "committed": true
+      },
+      "incorrect": {
+        "before": [
+          70,
+          30
+        ],
+        "after": [
+          50,
+          49
+        ],
+        "committed": true
+      }
+    },
+    {
+      "id": "O-SETTLE",
+      "module": "O",
+      "title": "Ordered and final escrow-backed message accounting",
+      "rule": "bridge",
+      "assumptions": "Authentication and finality are Boolean test inputs. No actual chain, consensus, proof protocol or asset address.",
+      "corrected": {
+        "escrow": 20,
+        "supply": 0,
+        "sequence": 0,
+        "asset": "test-unit",
+        "domain": "local-b",
+        "messages": [
+          {
+            "verified": true,
+            "finalized": true,
+            "asset": "test-unit",
+            "domain": "local-b",
+            "sequence": 1,
+            "amount": 7
+          },
+          {
+            "verified": true,
+            "finalized": true,
+            "asset": "test-unit",
+            "domain": "local-b",
+            "sequence": 1,
+            "amount": 7
+          },
+          {
+            "verified": true,
+            "finalized": false,
+            "asset": "test-unit",
+            "domain": "local-b",
+            "sequence": 2,
+            "amount": 7
+          }
+        ],
+        "observed_acceptance": [
+          true,
+          false,
+          false
+        ],
+        "observed_supply": 7
+      },
+      "incorrect": {
+        "escrow": 20,
+        "supply": 0,
+        "sequence": 0,
+        "asset": "test-unit",
+        "domain": "local-b",
+        "messages": [
+          {
+            "verified": true,
+            "finalized": true,
+            "asset": "test-unit",
+            "domain": "local-b",
+            "sequence": 1,
+            "amount": 7
+          },
+          {
+            "verified": true,
+            "finalized": true,
+            "asset": "test-unit",
+            "domain": "local-b",
+            "sequence": 1,
+            "amount": 7
+          },
+          {
+            "verified": true,
+            "finalized": false,
+            "asset": "test-unit",
+            "domain": "local-b",
+            "sequence": 2,
+            "amount": 7
+          }
+        ],
+        "observed_acceptance": [
+          true,
+          true,
+          false
+        ],
+        "observed_supply": 14
+      }
+    },
+    {
+      "id": "P-TRANSFER",
+      "module": "P",
+      "title": "Native checked transfers and rollback",
+      "rule": "native",
+      "assumptions": "Two Go uint64 balances and atomic no-op on cancellation. Python exact reference is independent of Go arithmetic.",
+      "corrected": {
+        "before": [
+          70,
+          30
+        ],
+        "observed": [
+          55,
+          45
+        ],
+        "amount": 15,
+        "commit": true
+      },
+      "incorrect": {
+        "before": [
+          70,
+          30
+        ],
+        "observed": [
+          55,
+          30
+        ],
+        "amount": 15,
+        "commit": true
+      }
+    },
+    {
+      "id": "P-ROLLBACK",
+      "module": "P",
+      "title": "Native rollback preserves both values",
+      "rule": "native",
+      "assumptions": "Synthetic failed transaction. There is no native-chain binding.",
+      "corrected": {
+        "before": [
+          70,
+          30
+        ],
+        "observed": [
+          70,
+          30
+        ],
+        "amount": 15,
+        "commit": false
+      },
+      "incorrect": {
+        "before": [
+          70,
+          30
+        ],
+        "observed": [
+          55,
+          45
+        ],
+        "amount": 15,
+        "commit": false
+      }
+    },
+    {
+      "id": "Q-PUBLIC",
+      "module": "Q",
+      "title": "Commitment binds a domain and public inputs",
+      "rule": "public_input",
+      "assumptions": "SHA-256 binding only. This does not verify a SNARK or circuit constraints.",
+      "corrected": {
+        "domain": "local-proof",
+        "public_inputs": [
+          3,
+          7
+        ],
+        "commitment": "6a3f4d114d054c5161ea36ff2668f2980de58dd6576caae187a4c3a501b05d76"
+      },
+      "incorrect": {
+        "domain": "local-proof",
+        "public_inputs": [
+          3,
+          8
+        ],
+        "commitment": "6a3f4d114d054c5161ea36ff2668f2980de58dd6576caae187a4c3a501b05d76"
+      }
+    },
+    {
+      "id": "R-RECOVERY",
+      "module": "R",
+      "title": "FIFO withdrawals settle following dependency recovery",
+      "rule": "settlement",
+      "assumptions": "Fixed event order on integer ticks and a bounded queue. No operational liveness guarantee.",
+      "corrected": {
+        "initial": 4,
+        "events": [
+          [
+            1,
+            "outage",
+            0
+          ],
+          [
+            2,
+            "withdraw",
+            5
+          ],
+          [
+            3,
+            "fund",
+            4
+          ],
+          [
+            4,
+            "withdraw",
+            2
+          ],
+          [
+            6,
+            "recover",
+            0
+          ]
+        ],
+        "observed": {
+          "balance": 1,
+          "pending": [],
+          "paid": [
+            [
+              6,
+              5
+            ],
+            [
+              6,
+              2
+            ]
+          ]
+        }
+      },
+      "incorrect": {
+        "initial": 4,
+        "events": [
+          [
+            1,
+            "outage",
+            0
+          ],
+          [
+            2,
+            "withdraw",
+            5
+          ],
+          [
+            3,
+            "fund",
+            4
+          ],
+          [
+            4,
+            "withdraw",
+            2
+          ],
+          [
+            6,
+            "recover",
+            0
+          ]
+        ],
+        "observed": {
+          "balance": 1,
+          "pending": [],
+          "paid": [
+            [
+              3,
+              5
+            ],
+            [
+              6,
+              2
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}
