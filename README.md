@@ -1,15 +1,20 @@
 # DeFi Audit Framework
 
-A local toolkit for assessing authorized DeFi code against written financial and security requirements. It coordinates source intake, approved execution, and evidence reporting from one PowerShell CLI. The included educational examples cover areas such as vault accounting, lending, settlement, and storage compatibility.
+One command line tool that runs a bunch of security checks on DeFi code and saves what
+each one said.
+
+**ChatGPT built it, I directed it**, over a lot of sessions. Only use it on code you're
+allowed to test.
 
 ## What it does
 
-- Inventories local source packages and checks which analysis routes fit their language, dependencies, and specification.
-- Binds the reviewed source, recorder, and specification to an approval digest before running tools.
-- Combines compatible compiler, runtime, static, property-based, and mathematical checks for the selected profile.
-- Exports JSON and Markdown with original observations, tool errors, and requirements that remain unassessed.
+- Looks at the code and works out which checks fit it
+- Shows you the plan first, and only runs exactly what you approved
+- Runs compilers, static checks, property tests and math checks
+- Saves the results as JSON and Markdown, including what failed and what it didn't check
 
-The framework evaluates stated properties for the inputs and scenarios exercised. Evidence from a model, a compiler, and an implementation run carries different weight. See [Evidence interfaces](docs/EVIDENCE_INTERFACES.md) for how those outcomes are recorded.
+Not every result means the same thing. A check on a model is weaker than running the real
+code. [Evidence interfaces](docs/EVIDENCE_INTERFACES.md) explains how it keeps them apart.
 
 ## Quick start
 
@@ -23,7 +28,7 @@ python -I -S -B src/foundation.py smoke
 
 `audit engines` lists the configured adapters and whether their files are present. The smoke check verifies a synthetic ledger and writes a local record under `runs/`.
 
-## Preview an educational custody assessment
+## Try it on the example
 
 The included example uses a project-owned Solidity custody fixture and a reviewed observation recipe. Previewing it registers the local scope and creates a plan without running a compiler or recorder.
 
@@ -68,10 +73,9 @@ These two suites passed from a clean extraction, along with scope registration, 
 
 ## Credits
 
-Built with ChatGPT, directed by zerovexz, over many sessions. Packaged for
-GitHub by ChatGPT. Before this publish, Claude checked the package for
-secrets, ran the commands this README names, and removed one line that only
-worked on the original author's own machine.
+Built and packaged by ChatGPT, directed by zerovexz. Before it went up, Claude checked it
+for secrets, ran the commands in this README and removed one line that only worked on my
+PC.
 
 ## Licensing
 
