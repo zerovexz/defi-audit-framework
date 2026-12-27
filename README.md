@@ -3,8 +3,7 @@
 One command line tool that runs a bunch of security checks on DeFi code and saves what
 each one said.
 
-**ChatGPT built it, I directed it**, over a lot of sessions. Only use it on code you're
-allowed to test.
+Only use it on code you're allowed to test.
 
 ## What it does
 
